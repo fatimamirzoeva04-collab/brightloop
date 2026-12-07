@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brightloop Office Wall</title>
+<meta name="claude:search" content="A dark TV-wall dashboard for Brightloop, a fictional software company, that rotates through four screens: customers and cash by month, July churn by plan, who stays after the first month, and support topics ranked by satisfaction. Each screen leads with one huge number and a headline sentence, with charts, ranked rows and trend lines, a clock, and a crawling ticker of headlines. Like an office status board or a newsroom data wall.">
+
+<meta name="description" content="Brightloop TV-wall dashboard: customers and cash, churn, who stays, and support satisfaction. Data through 31 July 2026.">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* ---------- base ---------- */
+  :root { --s: 1; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--wall-bg);
+    color: var(--wall-ink);
+    font-family: var(--font-sans);
+    font-stretch: var(--wdth-body);
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--wall-accent); color: var(--white); }
+  .label {
+    font-size: 19px; font-weight: 600; font-stretch: var(--wdth-label);
+    letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--wall-muted);
+  }
+  .mono { font-family: var(--font-mono); font-stretch: 85%; letter-spacing: var(--tracking-mono); font-variant-numeric: tabular-nums; }
+  .num { font-variant-numeric: tabular-nums; }
+  .up { color: var(--wall-up); }
+  .down { color: var(--wall-down); }
+  .n { color: var(--wall-muted); font-weight: 500; white-space: nowrap; }
+
+  /* ---------- 1920x1080 stage, scaled to fit any screen ---------- */
+  .stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1920px; height: 1080px;
+    transform: translate(-50%, -50%) scale(var(--s));
+    display: grid;
+    grid-template-rows: 104px 1fr 92px;
+    padding: 0 40px;
+    overflow: hidden;
+  }
+
+  /* ---------- header ---------- */
+  .top {
+    display: grid; grid-template-columns: 430px 1fr auto auto; align-items: center; gap: 40px;
+    border-bottom: 3px double var(--wall-rule);
+  }
+  .brand b {
+    display: block; font-size: 40px; font-weight: 900; font-stretch: var(--wdth-display);
+    letter-spacing: -0.02em; line-height: 1; text-transform: uppercase;
+  }
+  .brand span { display: block; margin-top: 8px; font-size: 19px; color: var(--wall-muted); font-stretch: 90%; }
+  .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-self: stretch; }
+  .tab {
+    display: flex; flex-direction: column; justify-content: center; gap: 10px;
+    padding: 0 4px; color: var(--wall-muted); cursor: pointer; background: none; border: 0; font: inherit; text-align: left;
+  }
+  .tab .t { font-size: 21px; font-weight: 700; font-stretch: 90%; white-space: nowrap; }
+  .tab .bar { height: 4px; background: var(--wall-rule); position: relative; overflow: hidden; }
+  .tab .bar i { position: absolute; inset: 0; width: 0; background: var(--wall-accent-mark); }
+  .tab.on { color: var(--wall-ink); }
+  .tab.on .bar i { animation: fill var(--dwell, 12s) linear forwards; }
+  .tab.done .bar i { width: 100%; background: var(--wall-neutral-mark); }
+  .paused .tab.on .bar i { animation-play-state: paused; }
+  @keyframes fill { to { width: 100%; } }
+  .datadate { text-align: right; padding-left: 32px; border-left: 1px solid var(--wall-rule); }
+  .datadate .label { display: block; color: var(--wall-muted); font-size: 16px; }
+  .datadate .mono { display: block; margin-top: 6px; font-size: 22px; color: var(--wall-ink); }
+  .clock { text-align: right; padding-left: 32px; border-left: 1px solid var(--wall-rule); }
+  .clock .time { display: block; font-size: 54px; line-height: 1; font-weight: 500; font-stretch: 80%; }
+  .clock .day { display: block; margin-top: 6px; font-size: 16px; color: var(--wall-muted); }
+
+  /* ---------- sections ---------- */
+  .sections { position: relative; }
+  .section {
+    position: absolute; inset: 0;
+    display: grid; grid-template-rows: auto 1fr auto;
+    opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility 0s linear .6s;
+  }
+  .section.on { opacity: 1; visibility: visible; transition: opacity .6s ease; }
+  .first-paint .section { transition: none; }
+  .headline { padding: 22px 0 18px; border-bottom: 1px solid var(--wall-rule); }
+  .headline .label { display: flex; gap: 14px; align-items: center; }
+  .headline .label .k { color: var(--white); background: var(--wall-accent); padding: 3px 12px 2px; letter-spacing: .12em; }
+  .headline h1 {
+    margin-top: 10px; font-size: 44px; line-height: 1.12; font-weight: 800; font-stretch: 100%;
+    letter-spacing: -0.012em; color: var(--wall-ink-2); max-width: 1800px;
+  }
+  .headline h1 b { color: var(--wall-ink); font-weight: 900; }
+  .body { display: grid; gap: 48px; padding: 22px 0 14px; min-height: 0; grid-template-rows: minmax(0, 1fr); }
+  .body.c3 { grid-template-columns: 480px 1fr 680px; }
+  .body.c2 { grid-template-columns: 480px 1fr; }
+  .col { min-width: 0; display: flex; flex-direction: column; }
+  .col + .col { border-left: 1px solid var(--wall-rule); padding-left: 48px; margin-left: -1px; }
+  .scope {
+    padding: 10px 0 12px; border-top: 1px solid var(--wall-rule);
+    font-size: 17px; line-height: 1.4; color: var(--wall-muted);
+  }
+  .scope b { font-weight: 600; font-stretch: var(--wdth-label); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--wall-ink-2); margin-right: 10px; }
+
+  /* hero column */
+  .hero-label { margin-bottom: 6px; }
+  .hero {
+    font-size: 190px; line-height: .92; font-weight: 900; font-stretch: 82%;
+    letter-spacing: -0.025em; white-space: nowrap; overflow: visible; width: 100%;
+  }
+  .hero small { font-size: .32em; font-weight: 700; letter-spacing: 0; color: var(--wall-muted); margin-left: 8px; }
+  .hero-sub { margin-top: 18px; font-size: 30px; line-height: 1.25; font-weight: 600; color: var(--wall-ink); }
+  .hero-detail { margin-top: 12px; font-size: 21px; line-height: 1.45; color: var(--wall-muted); }
+  .callout {
+    margin-top: auto; padding: 22px 24px 24px; background: var(--wall-2);
+    border-left: 5px solid var(--wall-accent);
+  }
+  .callout .label { color: var(--wall-ink-2); }
+  .callout p { margin-top: 8px; font-size: 25px; line-height: 1.32; font-weight: 600; color: var(--wall-ink); }
+  .callout p .n { font-weight: 500; }
+
+  /* chart blocks */
+  .chart-title { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; margin-bottom: 10px; }
+  .chart-title .label { white-space: nowrap; }
+  .chart-title .note { font-size: 17px; color: var(--wall-muted); }
+  .chart { width: 100%; }
+  .chart svg { display: block; overflow: visible; }
+  .chart text { font-family: var(--font-sans); fill: var(--wall-muted); }
+  .chart .tick { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .chart .val { font-size: 20px; font-weight: 700; fill: var(--wall-ink); }
+  .chart .val2 { font-size: 17px; font-weight: 500; fill: var(--wall-muted); }
+  .chart .cat { font-size: 21px; font-weight: 700; fill: var(--wall-ink-2); }
+  .block + .block { margin-top: 26px; }
+  .legend { display: flex; gap: 26px; font-size: 19px; color: var(--wall-ink-2); margin: 2px 0 12px; }
+  .legend i { display: inline-block; width: 16px; height: 16px; border-radius: 3px; margin-right: 8px; vertical-align: -2px; }
+
+  /* ranked rows */
+  .rows { width: 100%; }
+  .rows .hdr, .rows .row { display: grid; align-items: center; column-gap: 14px; }
+  .rows .hdr { padding: 0 12px 10px; border-bottom: 1px solid var(--wall-rule); }
+  .rows .hdr .label { font-size: 16px; white-space: nowrap; }
+  .rows .row { padding: 0 12px; height: 84px; border-bottom: 1px solid var(--wall-rule); }
+  .body.c2 .rows .row { height: 100px; }
+  .rows .row.lit { background: var(--wall-2); }
+  .rows .row.total { border-top: 1px solid var(--wall-ink-2); border-bottom: 0; margin-top: 10px; }
+  .rows .rk { font-size: 22px; color: var(--wall-muted); font-variant-numeric: tabular-nums; }
+  .rows .nm { font-size: 28px; font-weight: 800; font-stretch: 90%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rows .v { font-size: 30px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rows .v .n { display: block; font-size: 17px; font-weight: 500; margin-top: 2px; }
+  .rows .r { text-align: right; }
+  .spark svg { display: block; overflow: visible; }
+
+  /* rating strip (support) */
+  .strip { position: relative; height: 26px; }
+  .strip .trk { position: absolute; left: 0; right: 0; top: 12px; height: 2px; background: var(--wall-rule); }
+  .strip .tk { position: absolute; top: 7px; width: 1px; height: 12px; background: var(--wall-neutral-mark); }
+  .strip .dot { position: absolute; top: 4px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: var(--wall-accent-mark); box-shadow: 0 0 0 3px var(--wall-bg); }
+  .row.lit .strip .dot { box-shadow: 0 0 0 3px var(--wall-2); }
+
+  /* ---------- ticker ---------- */
+  .ticker { display: grid; grid-template-columns: 300px 1fr; border-top: 3px double var(--wall-rule); margin: 0 -40px; }
+  .ticker .tl { background: var(--wall-accent); color: var(--white); padding: 16px 0 0 40px; }
+  .ticker .tl b { display: block; font-size: 22px; font-weight: 800; font-stretch: var(--wdth-label); letter-spacing: .14em; }
+  .ticker .tl span { display: block; margin-top: 4px; font-size: 16px; opacity: .85; }
+  .crawl { overflow: hidden; position: relative; display: flex; align-items: center; }
+  .crawl .track { display: flex; white-space: nowrap; will-change: transform; }
+  .crawl .item { display: inline-flex; align-items: center; font-size: 30px; font-weight: 700; color: var(--wall-ink); padding-right: 44px; }
+  .crawl .item .n { font-size: 26px; margin-left: 10px; }
+  .crawl .item::after { content: ""; width: 12px; height: 12px; background: var(--wall-accent-mark); transform: rotate(45deg); margin-left: 44px; }
+  @keyframes crawl { from { transform: translateX(0); } to { transform: translateX(var(--crawl-dist)); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .section, .section.on { transition: none; }
+    .crawl .track { animation: none !important; flex-direction: column; }
+    .crawl .item::after { display: none; }
+  }
+
+  /* ---------- phone / narrow: one readable column, every section stacked ---------- */
+  @media (max-width: 759px) {
+    html, body { height: auto; }
+    body { overflow: visible; }
+    .stage { position: static; width: auto; height: auto; transform: none; display: block; padding: 0 16px 120px; }
+    .top { grid-template-columns: 1fr auto; gap: 12px 16px; padding: 16px 0 14px; }
+    .brand { min-width: 0; }
+    .brand b { font-size: 22px; }
+    .brand span { font-size: 14px; margin-top: 6px; }
+    .tabs { display: none; }
+    .datadate { grid-column: 1 / -1; grid-row: 2; text-align: left; border-left: 0; padding-left: 0; display: flex; gap: 10px; align-items: baseline; }
+    .datadate .label { font-size: 13px; }
+    .datadate .mono { font-size: 15px; margin-top: 0; }
+    .clock { grid-column: 2; grid-row: 1; padding-left: 14px; align-self: start; }
+    .clock .time { font-size: 26px; }
+    .clock .day { font-size: 12px; white-space: nowrap; }
+    .sections { position: static; }
+    .section { position: static; opacity: 1; visibility: visible; display: block; margin-top: 36px; }
+    .section:first-child { margin-top: 4px; }
+    .section + .section { border-top: 3px double var(--wall-rule); padding-top: 8px; }
+    .headline { padding: 18px 0 16px; }
+    .headline .label { font-size: 14px; }
+    .headline h1 { font-size: 23px; line-height: 1.25; }
+    .body, .body.c3, .body.c2 { display: block; padding: 18px 0 8px; }
+    .col + .col { border-left: 0; padding-left: 0; margin-left: 0; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--wall-rule); }
+    .label { font-size: 14px; }
+    .hero { font-size: 84px; }
+    .hero-sub { font-size: 20px; margin-top: 12px; }
+    .hero-detail { font-size: 16px; }
+    .callout { margin-top: 20px; padding: 16px 16px 18px; }
+    .callout p { font-size: 18px; }
+    .chart-title { flex-direction: column; gap: 4px; }
+    .chart-title .note { font-size: 14px; }
+    .chart .tick, .chart .val2 { font-size: 13px; }
+    .chart .val { font-size: 15px; }
+    .chart .cat { font-size: 16px; }
+    .legend { font-size: 15px; gap: 18px; flex-wrap: wrap; }
+    .legend i { width: 13px; height: 13px; }
+    .rows .hdr { padding: 0 8px 8px; }
+    .rows .hdr .label { font-size: 12px; }
+    .rows .hdr, .rows .row { column-gap: 10px; }
+    .rows .row, .body.c2 .rows .row { padding: 10px 8px; height: auto; min-height: 64px; }
+    .rows .nm { font-size: 18px; font-stretch: 85%; }
+    .rows .rk { font-size: 15px; }
+    .rows .v { font-size: 19px; }
+    .rows .v .n { font-size: 13px; }
+    .rows .hide-sm { display: none; }
+    .scope { font-size: 14px; padding: 12px 0 0; border-top: 1px solid var(--wall-rule); }
+    .ticker { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; grid-template-columns: 1fr; background: var(--wall-bg); z-index: 5; }
+    .ticker .tl { display: none; }
+    .crawl { height: 54px; }
+    .crawl .item { font-size: 18px; padding-right: 28px; }
+    .crawl .item .n { font-size: 16px; }
+    .crawl .item::after { width: 8px; height: 8px; margin-left: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <header class="top">
+    <div class="brand"><b>Brightloop</b><span>Office wall · for Sam Okafor, general manager</span></div>
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <div class="datadate"><span class="label">Data through</span><span class="mono" id="datadate"></span></div>
+    <div class="clock" aria-live="off"><span class="time mono" id="clock">--:--</span><span class="day" id="today"></span></div>
+  </header>
+
+  <main class="sections" id="sections"></main>
+
+  <footer class="ticker">
+    <div class="tl"><b>HEADLINES</b><span id="tickerSrc"></span></div>
+    <div class="crawl" aria-label="Headlines"><div class="track" id="track"></div></div>
+  </footer>
+</div>
+
+<!-- All numbers come from working/dashboard_data.sql; working/build_dashboard.ps1 pastes them in here. -->
+<script id="dash-data" type="application/json">{"data_through":"2026-07-31","billing_dupes_removed":14,"billing_dupe_cash":1826.0,"monthly":[{"month":"2025-08","customers_end":400,"signups":400,"cancels":0,"charges":400,"charges_paid":400,"charges_failed":0,"charges_refunded":0,"billed":29635.9,"cash":29635.9,"cash_by_plan":{"Starter":5336.0,"Growth":11265.4,"Premium":13034.5},"customers_by_plan":{"Starter":187,"Growth":145,"Premium":68}},{"month":"2025-09","customers_end":522,"signups":149,"cancels":27,"charges":549,"charges_paid":542,"charges_failed":1,"charges_refunded":6,"billed":40891.0,"cash":40407.8,"cash_by_plan":{"Starter":6989.0,"Growth":15886.9,"Premium":17531.9},"customers_by_plan":{"Starter":226,"Growth":206,"Premium":90}},{"month":"2025-10","customers_end":636,"signups":149,"cancels":35,"charges":671,"charges_paid":656,"charges_failed":9,"charges_refunded":6,"billed":51242.8,"cash":50131.4,"cash_by_plan":{"Starter":8079.4,"Growth":20002.8,"Premium":22049.2},"customers_by_plan":{"Starter":266,"Growth":254,"Premium":116}},{"month":"2025-11","customers_end":743,"signups":153,"cancels":46,"charges":789,"charges_paid":766,"charges_failed":10,"charges_refunded":13,"billed":62541.4,"cash":60984.3,"cash_by_plan":{"Starter":8984.2,"Growth":23921.2,"Premium":28078.9},"customers_by_plan":{"Starter":288,"Growth":309,"Premium":146}},{"month":"2025-12","customers_end":859,"signups":157,"cancels":41,"charges":900,"charges_paid":866,"charges_failed":20,"charges_refunded":14,"billed":72059.5,"cash":69800.9,"cash_by_plan":{"Starter":9935.4,"Growth":27468.3,"Premium":32397.2},"customers_by_plan":{"Starter":334,"Growth":359,"Premium":166}},{"month":"2026-01","customers_end":973,"signups":154,"cancels":40,"charges":1013,"charges_paid":969,"charges_failed":35,"charges_refunded":9,"billed":81578.1,"cash":77415.3,"cash_by_plan":{"Starter":11281.0,"Growth":30573.0,"Premium":35561.3},"customers_by_plan":{"Starter":390,"Growth":390,"Premium":193}},{"month":"2026-02","customers_end":1102,"signups":185,"cancels":56,"charges":1158,"charges_paid":1141,"charges_failed":8,"charges_refunded":9,"billed":94594.7,"cash":93539.6,"cash_by_plan":{"Starter":13073.2,"Growth":35273.5,"Premium":45192.9},"customers_by_plan":{"Starter":421,"Growth":453,"Premium":228}},{"month":"2026-03","customers_end":1232,"signups":185,"cancels":55,"charges":1287,"charges_paid":1261,"charges_failed":11,"charges_refunded":15,"billed":107377.4,"cash":105413.2,"cash_by_plan":{"Starter":13844.6,"Growth":39729.1,"Premium":51839.5},"customers_by_plan":{"Starter":458,"Growth":504,"Premium":270}},{"month":"2026-04","customers_end":1365,"signups":196,"cancels":63,"charges":1428,"charges_paid":1397,"charges_failed":13,"charges_refunded":18,"billed":121174.9,"cash":118035.5,"cash_by_plan":{"Starter":15468.6,"Growth":42667.9,"Premium":59899.0},"customers_by_plan":{"Starter":507,"Growth":546,"Premium":312}},{"month":"2026-05","customers_end":1516,"signups":198,"cancels":47,"charges":1563,"charges_paid":1531,"charges_failed":15,"charges_refunded":17,"billed":136468.3,"cash":133694.0,"cash_by_plan":{"Starter":16263.2,"Growth":47044.5,"Premium":70386.3},"customers_by_plan":{"Starter":552,"Growth":601,"Premium":363}},{"month":"2026-06","customers_end":1651,"signups":189,"cancels":54,"charges":1705,"charges_paid":1669,"charges_failed":21,"charges_refunded":15,"billed":149309.0,"cash":146536.1,"cash_by_plan":{"Starter":17840.8,"Growth":50567.9,"Premium":78127.4},"customers_by_plan":{"Starter":609,"Growth":641,"Premium":401}},{"month":"2026-07","customers_end":1813,"signups":214,"cancels":52,"charges":1865,"charges_paid":1837,"charges_failed":15,"charges_refunded":13,"billed":162423.9,"cash":160155.5,"cash_by_plan":{"Starter":19830.2,"Growth":55750.3,"Premium":84575.0},"customers_by_plan":{"Starter":675,"Growth":706,"Premium":432}}],"churn":[{"month":"2025-08","plan":"All","start":0,"cancelled":0},{"month":"2025-09","plan":"All","start":400,"cancelled":27},{"month":"2025-10","plan":"All","start":522,"cancelled":35},{"month":"2025-11","plan":"All","start":636,"cancelled":46},{"month":"2025-12","plan":"All","start":743,"cancelled":41},{"month":"2026-01","plan":"All","start":859,"cancelled":40},{"month":"2026-02","plan":"All","start":973,"cancelled":56},{"month":"2026-03","plan":"All","start":1102,"cancelled":55},{"month":"2026-04","plan":"All","start":1232,"cancelled":63},{"month":"2026-05","plan":"All","start":1365,"cancelled":47},{"month":"2026-06","plan":"All","start":1516,"cancelled":54},{"month":"2026-07","plan":"All","start":1651,"cancelled":52},{"month":"2025-08","plan":"Starter","start":0,"cancelled":0},{"month":"2025-09","plan":"Starter","start":187,"cancelled":22},{"month":"2025-10","plan":"Starter","start":226,"cancelled":25},{"month":"2025-11","plan":"Starter","start":266,"cancelled":38},{"month":"2025-12","plan":"Starter","start":288,"cancelled":28},{"month":"2026-01","plan":"Starter","start":334,"cancelled":19},{"month":"2026-02","plan":"Starter","start":390,"cancelled":43},{"month":"2026-03","plan":"Starter","start":421,"cancelled":38},{"month":"2026-04","plan":"Starter","start":458,"cancelled":43},{"month":"2026-05","plan":"Starter","start":507,"cancelled":27},{"month":"2026-06","plan":"Starter","start":552,"cancelled":28},{"month":"2026-07","plan":"Starter","start":609,"cancelled":29},{"month":"2025-08","plan":"Growth","start":0,"cancelled":0},{"month":"2025-09","plan":"Growth","start":145,"cancelled":3},{"month":"2025-10","plan":"Growth","start":206,"cancelled":9},{"month":"2025-11","plan":"Growth","start":254,"cancelled":8},{"month":"2025-12","plan":"Growth","start":309,"cancelled":11},{"month":"2026-01","plan":"Growth","start":359,"cancelled":20},{"month":"2026-02","plan":"Growth","start":390,"cancelled":9},{"month":"2026-03","plan":"Growth","start":453,"cancelled":16},{"month":"2026-04","plan":"Growth","start":504,"cancelled":14},{"month":"2026-05","plan":"Growth","start":546,"cancelled":15},{"month":"2026-06","plan":"Growth","start":601,"cancelled":21},{"month":"2026-07","plan":"Growth","start":641,"cancelled":17},{"month":"2025-08","plan":"Premium","start":0,"cancelled":0},{"month":"2025-09","plan":"Premium","start":68,"cancelled":2},{"month":"2025-10","plan":"Premium","start":90,"cancelled":1},{"month":"2025-11","plan":"Premium","start":116,"cancelled":0},{"month":"2025-12","plan":"Premium","start":146,"cancelled":2},{"month":"2026-01","plan":"Premium","start":166,"cancelled":1},{"month":"2026-02","plan":"Premium","start":193,"cancelled":4},{"month":"2026-03","plan":"Premium","start":228,"cancelled":1},{"month":"2026-04","plan":"Premium","start":270,"cancelled":6},{"month":"2026-05","plan":"Premium","start":312,"cancelled":5},{"month":"2026-06","plan":"Premium","start":363,"cancelled":5},{"month":"2026-07","plan":"Premium","start":401,"cancelled":6}],"july_signup_and_cancel":0,"july_reasons":[{"reason":"Missing integrations","n":28,"Starter":22,"Growth":6,"Premium":0},{"reason":"Not using it enough","n":8,"Starter":1,"Growth":6,"Premium":1},{"reason":"Switched to competitor","n":7,"Starter":3,"Growth":1,"Premium":3},{"reason":"Too expensive","n":7,"Starter":3,"Growth":2,"Premium":2},{"reason":"Went out of business","n":2,"Starter":0,"Growth":2,"Premium":0}],"stays":[{"plan":"All","rep_yes_n":1259,"rep_yes_cancel":309,"rep_no_n":273,"rep_no_cancel":171,"int_yes_n":302,"int_yes_cancel":52,"int_no_n":1230,"int_no_cancel":428},{"plan":"Starter","rep_yes_n":494,"rep_yes_cancel":189,"rep_no_n":177,"rep_no_cancel":124,"int_yes_n":95,"int_yes_cancel":19,"int_no_n":576,"int_no_cancel":294},{"plan":"Growth","rep_yes_n":516,"rep_yes_cancel":96,"rep_no_n":64,"rep_no_cancel":41,"int_yes_n":138,"int_yes_cancel":28,"int_no_n":442,"int_no_cancel":109},{"plan":"Premium","rep_yes_n":249,"rep_yes_cancel":24,"rep_no_n":32,"rep_no_cancel":6,"int_yes_n":69,"int_yes_cancel":5,"int_no_n":212,"int_no_cancel":25}],"support":[{"category":"integrations","tickets":696,"rated":467,"avg_sat":2.75,"low":222,"high":150,"still_open":7,"avg_days":5.1,"trend":[{"month":"2025-08","rated":16,"avg_sat":2.88,"tickets":21},{"month":"2025-09","rated":23,"avg_sat":2.74,"tickets":34},{"month":"2025-10","rated":27,"avg_sat":2.15,"tickets":41},{"month":"2025-11","rated":34,"avg_sat":2.68,"tickets":53},{"month":"2025-12","rated":32,"avg_sat":2.56,"tickets":40},{"month":"2026-01","rated":45,"avg_sat":2.8,"tickets":60},{"month":"2026-02","rated":34,"avg_sat":2.53,"tickets":56},{"month":"2026-03","rated":45,"avg_sat":2.84,"tickets":66},{"month":"2026-04","rated":52,"avg_sat":2.79,"tickets":77},{"month":"2026-05","rated":53,"avg_sat":2.72,"tickets":82},{"month":"2026-06","rated":60,"avg_sat":2.87,"tickets":80},{"month":"2026-07","rated":46,"avg_sat":3.09,"tickets":86}]},{"category":"billing","tickets":184,"rated":132,"avg_sat":3.93,"low":17,"high":104,"still_open":2,"avg_days":3.3,"trend":[{"month":"2025-08","rated":0,"avg_sat":null,"tickets":0},{"month":"2025-09","rated":2,"avg_sat":4.5,"tickets":5},{"month":"2025-10","rated":8,"avg_sat":4.13,"tickets":10},{"month":"2025-11","rated":5,"avg_sat":4.0,"tickets":9},{"month":"2025-12","rated":11,"avg_sat":4.0,"tickets":12},{"month":"2026-01","rated":17,"avg_sat":3.53,"tickets":23},{"month":"2026-02","rated":8,"avg_sat":4.0,"tickets":12},{"month":"2026-03","rated":11,"avg_sat":3.73,"tickets":15},{"month":"2026-04","rated":18,"avg_sat":3.89,"tickets":25},{"month":"2026-05","rated":17,"avg_sat":4.0,"tickets":22},{"month":"2026-06","rated":22,"avg_sat":4.09,"tickets":27},{"month":"2026-07","rated":13,"avg_sat":4.0,"tickets":24}]},{"category":"onboarding","tickets":737,"rated":517,"avg_sat":4.05,"low":53,"high":388,"still_open":7,"avg_days":4.2,"trend":[{"month":"2025-08","rated":57,"avg_sat":4.23,"tickets":76},{"month":"2025-09","rated":53,"avg_sat":3.83,"tickets":75},{"month":"2025-10","rated":38,"avg_sat":4.05,"tickets":55},{"month":"2025-11","rated":39,"avg_sat":4.13,"tickets":51},{"month":"2025-12","rated":31,"avg_sat":3.55,"tickets":47},{"month":"2026-01","rated":46,"avg_sat":4.24,"tickets":60},{"month":"2026-02","rated":40,"avg_sat":4.22,"tickets":55},{"month":"2026-03","rated":38,"avg_sat":4.05,"tickets":68},{"month":"2026-04","rated":48,"avg_sat":4.0,"tickets":71},{"month":"2026-05","rated":44,"avg_sat":4.0,"tickets":60},{"month":"2026-06","rated":42,"avg_sat":4.05,"tickets":62},{"month":"2026-07","rated":41,"avg_sat":4.12,"tickets":57}]},{"category":"bug","tickets":373,"rated":254,"avg_sat":4.1,"low":23,"high":196,"still_open":8,"avg_days":3.1,"trend":[{"month":"2025-08","rated":4,"avg_sat":3.75,"tickets":8},{"month":"2025-09","rated":10,"avg_sat":4.1,"tickets":12},{"month":"2025-10","rated":15,"avg_sat":3.8,"tickets":20},{"month":"2025-11","rated":21,"avg_sat":4.1,"tickets":31},{"month":"2025-12","rated":9,"avg_sat":4.11,"tickets":15},{"month":"2026-01","rated":17,"avg_sat":4.12,"tickets":28},{"month":"2026-02","rated":16,"avg_sat":4.31,"tickets":28},{"month":"2026-03","rated":30,"avg_sat":4.23,"tickets":39},{"month":"2026-04","rated":35,"avg_sat":3.94,"tickets":47},{"month":"2026-05","rated":36,"avg_sat":4.17,"tickets":43},{"month":"2026-06","rated":32,"avg_sat":4.09,"tickets":47},{"month":"2026-07","rated":29,"avg_sat":4.17,"tickets":55}]},{"category":"how-to","tickets":575,"rated":389,"avg_sat":4.1,"low":40,"high":300,"still_open":19,"avg_days":4.9,"trend":[{"month":"2025-08","rated":5,"avg_sat":3.8,"tickets":9},{"month":"2025-09","rated":14,"avg_sat":3.93,"tickets":19},{"month":"2025-10","rated":20,"avg_sat":4.45,"tickets":24},{"month":"2025-11","rated":29,"avg_sat":4.24,"tickets":50},{"month":"2025-12","rated":13,"avg_sat":4.62,"tickets":18},{"month":"2026-01","rated":31,"avg_sat":4.1,"tickets":47},{"month":"2026-02","rated":37,"avg_sat":3.81,"tickets":56},{"month":"2026-03","rated":39,"avg_sat":4.08,"tickets":50},{"month":"2026-04","rated":27,"avg_sat":4.41,"tickets":39},{"month":"2026-05","rated":60,"avg_sat":3.98,"tickets":79},{"month":"2026-06","rated":61,"avg_sat":4.18,"tickets":89},{"month":"2026-07","rated":53,"avg_sat":3.91,"tickets":95}]}],"support_all":{"tickets":2565,"rated":1759,"avg_sat":3.71,"low":355,"still_open":43}}</script>
+
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('dash-data').textContent);
+  const DWELL = 12000;
+  const NS = 'http://www.w3.org/2000/svg';
+  const css = getComputedStyle(document.documentElement);
+  const C = {
+    mark: css.getPropertyValue('--wall-accent-mark').trim(),
+    neutral: css.getPropertyValue('--wall-neutral-mark').trim(),
+    grid: css.getPropertyValue('--wall-grid').trim(),
+    rule: css.getPropertyValue('--wall-rule').trim(),
+    bg: css.getPropertyValue('--wall-bg').trim(),
+  };
+
+  // ---------- formatting ----------
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const MONL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const int = n => Math.round(n).toLocaleString('en-US');
+  const usd = n => '$' + int(n);
+  const usdK = n => n >= 1e6 ? '$' + (n / 1e6).toFixed(2) + 'M' : n >= 1000 ? '$' + (n / 1000).toFixed(n >= 1e5 ? 0 : 1) + 'K' : '$' + int(n);
+  const pctv = (n, d) => d ? 100 * n / d : null;
+  const pct = (n, d, dp = 1) => d ? (100 * n / d).toFixed(dp) + '%' : '–';
+  // Every percentage travels with its count.
+  const pc = (n, d, dp = 1) => `${pct(n, d, dp)} <span class="n">(${int(n)} of ${int(d)})</span>`;
+  const signed = (x, f) => (x > 0 ? '+' : x < 0 ? '−' : '±') + f(Math.abs(x));
+  const mShort = m => MON[+m.slice(5) - 1];
+  const mLong = m => MONL[+m.slice(5) - 1];
+  const dLong = iso => { const d = new Date(iso + 'T12:00:00Z'); return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+  const dShort = iso => { const d = new Date(iso + 'T12:00:00Z'); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+
+  // ---------- data shortcuts ----------
+  const M = D.monthly;
+  const last = M[M.length - 1], prev = M[M.length - 2];
+  const LM = last.month, PM = prev.month;
+  const PLANS = ['Starter', 'Growth', 'Premium'];
+  const churnOf = (plan, month) => D.churn.find(r => r.plan === plan && r.month === month);
+  const stay = Object.fromEntries(D.stays.map(r => [r.plan, r]));
+  const sup = D.support, supAll = D.support_all;
+
+  // ---------- svg helpers ----------
+  const S = (tag, attrs = {}, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const tip = (el, text) => { S('title', {}, el).textContent = text; return el; };
+  // Charts draw only once their box has a real width; resize and font-load redraw them.
+  const ready = box => box.clientWidth >= 120;
+  const svgIn = (box, w, h) => { box.innerHTML = ''; return S('svg', { width: w, height: h, viewBox: `0 0 ${w} ${h}`, role: 'img' }, box); };
+  const niceMax = v => { const p = Math.pow(10, Math.floor(Math.log10(v))); const m = v / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p; };
+  // Column with 4px rounded top, square at the baseline.
+  const colPath = (x, y, w, h, r = 4) => { r = Math.min(r, h, w / 2); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; };
+  const barPath = (x, y, w, h, r = 4) => { r = Math.min(r, w, h / 2); return `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h - r}Q${x + w},${y + h} ${x + w - r},${y + h}H${x}Z`; };
+  const mobile = () => matchMedia('(max-width: 759px)').matches;
+  // On a phone, label every third month plus the last so month names don't run together.
+  const showTick = (i, n) => !mobile() || i % 3 === 0 || i === n - 1;
+
+  // ---------- charts ----------
+  function columns(box, items, { height, fmt, fmtTick, label }) {
+    if (!ready(box)) return;
+    const w = box.clientWidth, h = height, padL = 70, padB = 40, padT = 34;
+    const svg = svgIn(box, w, h), max = niceMax(Math.max(...items.map(d => d.value)));
+    const ph = h - padB - padT, slot = (w - padL) / items.length, bw = Math.min(24 * (mobile() ? 1 : 1.5), slot * 0.62);
+    for (let i = 0; i <= 4; i++) {
+      const y = padT + ph - ph * i / 4;
+      S('line', { x1: padL, x2: w, y1: y, y2: y, stroke: i ? C.grid : C.rule, 'stroke-width': 1 }, svg);
+      S('text', { x: padL - 12, y: y + 6, 'text-anchor': 'end', class: 'tick' }, svg).textContent = fmtTick(max * i / 4);
+    }
+    items.forEach((d, i) => {
+      const x = padL + slot * i + (slot - bw) / 2, bh = ph * d.value / max, y = padT + ph - bh;
+      tip(S('path', { d: colPath(x, y, bw, bh), fill: C.mark }, svg), `${d.full}: ${fmt(d.value)}`);
+      if (showTick(i, items.length)) S('text', { x: x + bw / 2, y: h - 10, 'text-anchor': 'middle', class: 'tick' }, svg).textContent = d.tick;
+      if (label(d, i)) S('text', { x: x + bw / 2, y: y - 10, 'text-anchor': 'middle', class: 'val' }, svg).textContent = fmt(d.value);
+    });
+  }
+
+  function line(box, items, { height, fmt, fmtTick, label }) {
+    if (!ready(box)) return;
+    const w = box.clientWidth, h = height, padL = 70, padR = 14, padB = 40, padT = 34;
+    const svg = svgIn(box, w, h), max = niceMax(Math.max(...items.map(d => d.value)));
+    const ph = h - padB - padT, step = (w - padL - padR) / items.length;
+    const X = i => padL + step * i + step / 2, Y = v => padT + ph - ph * v / max;
+    for (let i = 0; i <= 4; i++) {
+      const y = padT + ph - ph * i / 4;
+      S('line', { x1: padL, x2: w, y1: y, y2: y, stroke: i ? C.grid : C.rule, 'stroke-width': 1 }, svg);
+      S('text', { x: padL - 12, y: y + 6, 'text-anchor': 'end', class: 'tick' }, svg).textContent = fmtTick(max * i / 4);
+    }
+    const pts = items.map((d, i) => [X(i), Y(d.value)]);
+    S('path', { d: `M${pts[0][0]},${Y(0)}L` + pts.map(p => p.join(',')).join('L') + `L${pts[pts.length - 1][0]},${Y(0)}Z`, fill: C.mark, 'fill-opacity': .1 }, svg);
+    S('path', { d: 'M' + pts.map(p => p.join(',')).join('L'), fill: 'none', stroke: C.mark, 'stroke-width': 2.5, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+    items.forEach((d, i) => {
+      if (showTick(i, items.length)) S('text', { x: X(i), y: h - 10, 'text-anchor': 'middle', class: 'tick' }, svg).textContent = d.tick;
+      const g = tip(S('g', {}, svg), `${d.full}: ${fmt(d.value)}`);
+      S('rect', { x: X(i) - step / 2, y: padT, width: step, height: ph, fill: 'transparent' }, g);
+      if (label(d, i)) {
+        S('circle', { cx: X(i), cy: Y(d.value), r: 6, fill: C.mark, stroke: C.bg, 'stroke-width': 3 }, g);
+        S('text', { x: X(i), y: Y(d.value) - 16, 'text-anchor': i === 0 ? 'start' : i === items.length - 1 ? 'end' : 'middle', class: 'val' }, g).textContent = fmt(d.value);
+      }
+    });
+  }
+
+  function spark(box, values, { domain, height = 44 } = {}) {
+    if (box.clientWidth < 20) return;
+    const w = box.clientWidth, h = height, pad = 6;
+    const svg = svgIn(box, w, h);
+    const vals = values.filter(v => v != null);
+    const lo = domain ? domain[0] : Math.min(...vals), hi = domain ? domain[1] : Math.max(...vals);
+    const X = i => pad + (w - 2 * pad) * i / (values.length - 1);
+    const Y = v => h - pad - (h - 2 * pad) * (hi === lo ? .5 : (v - lo) / (hi - lo));
+    S('line', { x1: pad, x2: w - pad, y1: h - pad, y2: h - pad, stroke: C.grid, 'stroke-width': 1 }, svg);
+    let d = '', pen = false;
+    values.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? 'L' : 'M') + X(i) + ',' + Y(v); pen = true; });
+    S('path', { d, fill: 'none', stroke: C.mark, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+    const li = values.length - 1;
+    if (values[li] != null) S('circle', { cx: X(li), cy: Y(values[li]), r: 4.5, fill: C.mark, stroke: C.bg, 'stroke-width': 2 }, svg);
+  }
+
+  // Horizontal bars: share of a total, label "n of d · pct" past the bar end.
+  // Name sits above each bar so the bars get the full column width.
+  function hbars(box, items, { total }) {
+    if (!ready(box)) return;
+    const w = box.clientWidth, sm = mobile(), valW = sm ? 140 : 190;
+    const rh = sm ? 74 : 104, h = items.length * rh;
+    const svg = svgIn(box, w, h), max = Math.max(...items.map(d => d.n));
+    const bw = w - valW;
+    items.forEach((d, i) => {
+      const y = i * rh, len = Math.max(2, bw * d.n / max);
+      const cy = y + (sm ? 40 : 46);
+      S('text', { x: 0, y: y + (sm ? 18 : 22), class: 'cat' }, svg).textContent = d.name;
+      tip(S('path', { d: barPath(0, cy - 12, len, 24), fill: C.mark }, svg), `${d.name}: ${d.n} of ${total}`);
+      const t = S('text', { x: len + 14, y: cy + 7, class: 'val' }, svg);
+      t.textContent = `${d.n} of ${total}`;
+      S('tspan', { class: 'val2', dx: 10 }, t).textContent = pct(d.n, total);
+      if (d.sub) S('text', { x: 0, y: cy + (sm ? 30 : 38), class: 'val2' }, svg).textContent = d.sub;
+    });
+  }
+
+  // Paired bars per group: the risk group (violet) over the comparison group (grey), each "pct · n of d".
+  function paired(box, groups, { keys }) {
+    if (!ready(box)) return;
+    const w = box.clientWidth, sm = mobile(), labW = sm ? 0 : 150, valW = sm ? 150 : 220;
+    const gh = sm ? 108 : 112, h = groups.length * gh;
+    const svg = svgIn(box, w, h), bw = w - labW - valW;
+    groups.forEach((g, gi) => {
+      const y0 = gi * gh;
+      S('line', { x1: 0, x2: w, y1: y0 + gh - 8, y2: y0 + gh - 8, stroke: C.rule, 'stroke-width': 1 }, svg);
+      S('text', { x: 0, y: sm ? y0 + 20 : y0 + 46, class: 'cat' }, svg).textContent = g.name;
+      keys.forEach((k, ki) => {
+        const [n, d] = g[k.key], v = pctv(n, d) || 0, len = Math.max(2, bw * v / 100);
+        const cy = (sm ? y0 + 34 : y0 + 14) + ki * 34;
+        S('line', { x1: labW, x2: labW + bw, y1: cy + 11, y2: cy + 11, stroke: C.grid, 'stroke-width': 1 }, svg);
+        tip(S('path', { d: barPath(labW, cy, len, 22), fill: k.color }, svg), `${g.name}, ${k.name}: ${pct(n, d)} (${n} of ${d}) cancelled`);
+        const t = S('text', { x: labW + len + 12, y: cy + 18, class: 'val' }, svg);
+        t.textContent = pct(n, d);
+        S('tspan', { class: 'val2', dx: 10 }, t).textContent = `${int(n)} of ${int(d)}`;
+      });
+    });
+  }
+
+  // ---------- section content ----------
+  const cashMax = Math.max(...M.map(m => m.cash));
+  const julyIsBest = last.cash === cashMax;
+  const cashDelta = last.cash - prev.cash;
+  const netCust = last.customers_end - prev.customers_end;
+  const juneChurn = churnOf('All', PM), julyChurn = churnOf('All', LM);
+  const planChurn = PLANS.map(p => ({ plan: p, ...churnOf(p, LM) })).sort((a, b) => pctv(b.cancelled, b.start) - pctv(a.cancelled, a.start));
+  const hiC = planChurn[0], loC = planChurn[planChurn.length - 1];
+  const reasons = D.july_reasons;
+  const topReason = reasons[0];
+  const sA = stay.All;
+  const worstTopic = sup[0], others = sup.slice(1);
+  const minOtherAvg = Math.min(...others.map(t => t.avg_sat));
+  const slowest = sup.reduce((a, b) => (b.avg_days > a.avg_days ? b : a));
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  const topicName = c => ({ 'how-to': 'How-to', bug: 'Bugs', billing: 'Billing', onboarding: 'Onboarding', integrations: 'Integrations' }[c] || cap(c));
+  const span3 = (a, b) => D.churn.filter(r => r.plan === a && r.month >= b);
+  // Shared scale for the support trend lines: from the lowest monthly average (rounded down) to 5.
+  const satLo = Math.floor(Math.min(...sup.flatMap(t => t.trend.filter(m => m.rated).map(m => m.avg_sat))));
+
+  const SECTIONS = [
+    {
+      id: 'cash', tab: 'Customers & cash', kicker: `Customers and cash · by month`,
+      headline: `${julyIsBest ? `${mLong(LM)} was Brightloop’s biggest month yet: ` : `${mLong(LM)}: `}<b>${usd(last.cash)} collected</b>, ${signed(pctv(cashDelta, prev.cash), v => v.toFixed(1) + '%')} on ${mLong(PM)}, from <b>${int(last.customers_end)} customers</b> at month end`,
+      body: `
+        <div class="col">
+          <div class="label hero-label">Cash collected · ${mLong(LM)} ${LM.slice(0, 4)}</div>
+          <div class="hero" data-fit>${usd(last.cash)}</div>
+          <div class="hero-sub"><span class="${cashDelta >= 0 ? 'up' : 'down'}">${signed(cashDelta, usd)} (${signed(pctv(cashDelta, prev.cash), v => v.toFixed(1) + '%')})</span> vs ${mLong(PM)} <span class="n">${usd(prev.cash)}</span></div>
+          <div class="hero-detail">${pc(last.charges_paid, last.charges)} of ${mLong(LM)} charges went through · ${int(last.charges_failed)} failed · ${int(last.charges_refunded)} refunded · ${usd(last.billed - last.cash)} billed but not kept</div>
+          <div class="callout"><div class="label">Customers at month end</div>
+            <p>${int(last.customers_end)} on ${dShort(D.data_through)}, <span class="${netCust >= 0 ? 'up' : 'down'}">${signed(netCust, int)}</span> in ${mLong(LM)}: ${int(last.signups)} joined, ${int(last.cancels)} cancelled. <span class="n">Up from ${int(M[0].customers_end)} in ${mLong(M[0].month)} ${M[0].month.slice(0, 4)}.</span></p></div>
+        </div>
+        <div class="col">
+          <div class="block"><div class="chart-title"><span class="label">Cash collected by month</span><span class="note">each customer-month counted once</span></div><div class="chart" id="c-cash"></div></div>
+          <div class="block"><div class="chart-title"><span class="label">Customers at month end</span></div><div class="chart" id="c-cust"></div></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Cash by plan · ranked by ${mShort(LM)}</span></div>
+          <div class="rows" id="r-plans"></div>
+        </div>`,
+      scope: `<b>Scope</b>Cash = what Brightloop kept (amount_paid): failed and refunded charges count as $0. ${int(D.billing_dupes_removed)} duplicate March 2026 charges (${usd(D.billing_dupe_cash)}) are counted once. Customers at month end = signed up and not cancelled by the last day of the month.`,
+      draw() {
+        const items = M.map(m => ({ value: m.cash, tick: mShort(m.month), full: `${mLong(m.month)} ${m.month.slice(0, 4)}` }));
+        columns(document.getElementById('c-cash'), items, { height: mobile() ? 220 : 262, fmt: usdK, fmtTick: usdK, label: (d, i) => i === items.length - 1 || (i === 0 && !mobile()) });
+        const ci = M.map(m => ({ value: m.customers_end, tick: mShort(m.month), full: `${mLong(m.month)} ${m.month.slice(0, 4)}` }));
+        line(document.getElementById('c-cust'), ci, { height: mobile() ? 190 : 200, fmt: int, fmtTick: v => v >= 1000 ? (v / 1000) + 'K' : int(v), label: (d, i) => i === 0 || i === ci.length - 1 });
+        const ranked = PLANS.map(p => ({ p, cash: last.cash_by_plan[p], prev: prev.cash_by_plan[p], cust: last.customers_by_plan[p] })).sort((a, b) => b.cash - a.cash);
+        const cols = mobile() ? '22px 1fr 70px 110px' : '28px 120px 1fr 110px 170px';
+        const vsPrev = (now, before) => `<span class="n"><span class="${now - before >= 0 ? 'up' : 'down'}">${signed(now - before, usd)}</span> vs ${mShort(PM)}</span>`;
+        const rows = document.getElementById('r-plans');
+        rows.innerHTML = `<div class="hdr" style="grid-template-columns:${cols}"><span></span><span class="label">Plan</span><span class="label hide-sm">Cash, 12 months</span><span class="label r">Customers</span><span class="label r">${mShort(LM)} cash</span></div>` +
+          ranked.map((r, i) => `<div class="row ${i === 0 ? 'lit' : ''}" style="grid-template-columns:${cols}"><span class="rk">${i + 1}</span><span class="nm">${r.p}</span><span class="spark hide-sm" data-spark="${r.p}"></span><span class="v">${int(r.cust)}</span><span class="v">${usd(r.cash)}${vsPrev(r.cash, r.prev)}</span></div>`).join('') +
+          `<div class="row total" style="grid-template-columns:${cols}"><span class="rk"></span><span class="nm">All plans</span><span class="spark hide-sm" data-spark="All"></span><span class="v">${int(last.customers_end)}</span><span class="v">${usd(last.cash)}${vsPrev(last.cash, prev.cash)}</span></div>`;
+        rows.querySelectorAll('[data-spark]').forEach(el => { const p = el.dataset.spark; spark(el, M.map(m => p === 'All' ? m.cash : m.cash_by_plan[p])); });
+      },
+    },
+    {
+      id: 'churn', tab: `${mShort(LM)} churn by plan`, kicker: `Churn · ${mLong(LM)} ${LM.slice(0, 4)}`,
+      headline: `${hiC.plan} customers are leaving fastest: <b>${pct(hiC.cancelled, hiC.start)} of ${hiC.plan}</b> (${int(hiC.cancelled)} of ${int(hiC.start)}) cancelled in ${mLong(LM)}, ${(pctv(hiC.cancelled, hiC.start) / pctv(loC.cancelled, loC.start)).toFixed(1)}× the ${loC.plan} rate of ${pct(loC.cancelled, loC.start)} (${int(loC.cancelled)} of ${int(loC.start)})`,
+      body: `
+        <div class="col">
+          <div class="label hero-label">Customers who cancelled in ${mLong(LM)}</div>
+          <div class="hero" data-fit>${pct(julyChurn.cancelled, julyChurn.start)}</div>
+          <div class="hero-sub">${int(julyChurn.cancelled)} of the ${int(julyChurn.start)} customers who started ${mLong(LM)}</div>
+          <div class="hero-detail">${pctv(julyChurn.cancelled, julyChurn.start) <= pctv(juneChurn.cancelled, juneChurn.start) ? '<span class="up">Down</span>' : '<span class="down">Up</span>'} from ${pc(juneChurn.cancelled, juneChurn.start)} in ${mLong(PM)}</div>
+          <div class="callout"><div class="label">Top reason in ${mLong(LM)}</div>
+            <p>${topReason.reason}: ${pc(topReason.n, julyChurn.cancelled)} of ${mLong(LM)}’s cancellations. ${int(topReason.Starter)} of the ${int(topReason.n)} were on Starter.</p></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Why they left in ${mLong(LM)}</span><span class="note">reason picked when cancelling</span></div>
+          <div class="chart" id="c-reasons"></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Monthly churn by plan · ranked by ${mShort(LM)}</span></div>
+          <div class="rows" id="r-churn"></div>
+        </div>`,
+      scope: `<b>Scope</b>Churn = customers active on 1 ${mShort(LM)} who cancelled during ${mLong(LM)}. ${int(D.july_signup_and_cancel)} customers both joined and left in ${mLong(LM)}. Trend lines run ${mShort(M[1].month)} ${M[1].month.slice(0, 4)} – ${mShort(LM)} ${LM.slice(0, 4)}, each on its own scale; ${mShort(M[0].month)} ${M[0].month.slice(0, 4)} is left out because no customer had started it yet.`,
+      draw() {
+        hbars(document.getElementById('c-reasons'), reasons.map(r => ({ name: r.reason, n: r.n, sub: PLANS.map(p => `${r[p]} ${p}`).join(' · ') })), { total: julyChurn.cancelled });
+        const cols = mobile() ? '22px 1fr 100px' : '28px 120px 1fr 130px 150px';
+        const rows = document.getElementById('r-churn');
+        const window3 = p => { const rs = span3(p, M[M.length - 3].month); const c = rs.reduce((s, r) => s + r.cancelled, 0), st = rs.reduce((s, r) => s + r.start, 0); return [c, st]; };
+        const rowHtml = (r, i, total) => { const [c3, s3] = window3(r.plan); return `<div class="row ${total ? 'total' : i === 0 ? 'lit' : ''}" style="grid-template-columns:${cols}"><span class="rk">${total ? '' : i + 1}</span><span class="nm">${total ? 'All plans' : r.plan}</span><span class="spark hide-sm" data-spark="${r.plan}"></span><span class="v">${pct(r.cancelled, r.start)}<span class="n">${int(r.cancelled)} of ${int(r.start)}</span></span><span class="v hide-sm" style="font-size:24px">${pct(c3, s3)}<span class="n">${int(c3)} of ${int(s3)}</span></span></div>`; };
+        rows.innerHTML = `<div class="hdr" style="grid-template-columns:${cols}"><span></span><span class="label">Plan</span><span class="label hide-sm">${mShort(M[1].month)}–${mShort(LM)}</span><span class="label r">${mShort(LM)}</span><span class="label r hide-sm">${mShort(M[M.length - 3].month)}–${mShort(LM)}</span></div>` +
+          planChurn.map((r, i) => rowHtml(r, i, false)).join('') + rowHtml({ plan: 'All', ...julyChurn }, 0, true);
+        rows.querySelectorAll('[data-spark]').forEach(el => { const p = el.dataset.spark; spark(el, M.slice(1).map(m => { const r = churnOf(p, m.month); return pctv(r.cancelled, r.start); })); });
+      },
+    },
+    {
+      id: 'stays', tab: 'Who stays', kicker: 'Who stays · the first month',
+      headline: `Customers who built <b>no report</b> in their first month cancelled <b>${(pctv(sA.rep_no_cancel, sA.rep_no_n) / pctv(sA.rep_yes_cancel, sA.rep_yes_n)).toFixed(1)}× as often</b> as those who did. <b>No integration</b> in month one: ${(pctv(sA.int_no_cancel, sA.int_no_n) / pctv(sA.int_yes_cancel, sA.int_yes_n)).toFixed(1)}× as often`,
+      body: `
+        <div class="col">
+          <div class="label hero-label">Built no report in month one · cancelled since</div>
+          <div class="hero" data-fit>${pct(sA.rep_no_cancel, sA.rep_no_n)}</div>
+          <div class="hero-sub">${int(sA.rep_no_cancel)} of ${int(sA.rep_no_n)} customers</div>
+          <div class="hero-detail">vs ${pc(sA.rep_yes_cancel, sA.rep_yes_n)} of customers who built at least one report</div>
+          <div class="callout"><div class="label">Integrations in month one</div>
+            <p>No integration connected: ${pc(sA.int_no_cancel, sA.int_no_n)} cancelled. One or more: ${pc(sA.int_yes_cancel, sA.int_yes_n)}.</p></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Cancelled since, by first-month reports</span></div>
+          <div class="legend"><span><i style="background:${C.mark}"></i>Built none</span><span><i style="background:${C.neutral}"></i>Built 1 or more</span></div>
+          <div class="chart" id="c-rep"></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Cancelled since, by first-month integrations</span></div>
+          <div class="legend"><span><i style="background:${C.mark}"></i>None connected</span><span><i style="background:${C.neutral}"></i>1 or more connected</span></div>
+          <div class="chart" id="c-int"></div>
+        </div>`,
+      scope: `<b>Scope</b>Customers who signed up 1 Aug 2025 – 31 Mar 2026 (${int(sA.rep_yes_n + sA.rep_no_n)}), so each had at least four months in which to cancel; cancellations counted through ${dShort(D.data_through)}. First month = the signup month, which is a partial month. This shows who stays, not why: building a report may mark committed customers rather than make them stay.`,
+      draw() {
+        const groups = ['All', ...PLANS].map(p => ({ name: p === 'All' ? 'All plans' : p, no: [stay[p].rep_no_cancel, stay[p].rep_no_n], yes: [stay[p].rep_yes_cancel, stay[p].rep_yes_n], ino: [stay[p].int_no_cancel, stay[p].int_no_n], iyes: [stay[p].int_yes_cancel, stay[p].int_yes_n] }));
+        paired(document.getElementById('c-rep'), groups, { keys: [{ key: 'no', name: 'built none', color: C.mark }, { key: 'yes', name: 'built 1 or more', color: C.neutral }] });
+        paired(document.getElementById('c-int'), groups, { keys: [{ key: 'ino', name: 'no integration', color: C.mark }, { key: 'iyes', name: '1 or more integrations', color: C.neutral }] });
+      },
+    },
+    {
+      id: 'support', tab: 'Support topics', kicker: 'Support · ranked by satisfaction',
+      headline: `<b>${topicName(worstTopic.category)}</b> leaves customers least happy: an average of <b>${worstTopic.avg_sat.toFixed(2)} out of 5</b> from ${int(worstTopic.rated)} ratings, while every other topic averages ${(Math.floor(minOtherAvg * 10) / 10).toFixed(1)} or better`,
+      body: `
+        <div class="col">
+          <div class="label hero-label">${topicName(worstTopic.category)} · average satisfaction</div>
+          <div class="hero" data-fit>${worstTopic.avg_sat.toFixed(2)}<small>/ 5</small></div>
+          <div class="hero-sub">${pc(worstTopic.low, worstTopic.rated)} rated it 1 or 2</div>
+          <div class="hero-detail">${int(worstTopic.rated)} of ${int(worstTopic.tickets)} ${topicName(worstTopic.category).toLowerCase()} tickets were rated · all topics average ${supAll.avg_sat.toFixed(2)} from ${int(supAll.rated)} ratings</div>
+          <div class="callout"><div class="label">Slowest to close</div>
+            <p>${topicName(slowest.category)} tickets take ${slowest.avg_days.toFixed(1)} days on average to close. ${int(supAll.still_open)} of ${int(supAll.tickets)} tickets were still open on ${dShort(D.data_through)}.</p></div>
+        </div>
+        <div class="col">
+          <div class="chart-title"><span class="label">Support topics · lowest satisfaction first</span><span class="note">rating 1 (bad) to 5 (great) · unrated tickets left out of averages</span></div>
+          <div class="rows" id="r-support"></div>
+        </div>`,
+      wide: true,
+      scope: `<b>Scope</b>All ${int(supAll.tickets)} support tickets opened ${dShort(M[0].month + '-01')} – ${dShort(D.data_through)}; ${int(supAll.rated)} have a satisfaction rating. Trend = average rating of tickets opened each month, ${mShort(M[0].month)} – ${mShort(LM)}, all rows on the same ${satLo}–5 scale.`,
+      draw() {
+        const sm = mobile();
+        const cols = sm ? '18px 1fr 64px 92px' : '28px 220px 1fr 220px 110px 150px 110px 110px';
+        const rows = document.getElementById('r-support');
+        rows.innerHTML = `<div class="hdr" style="grid-template-columns:${cols}"><span></span><span class="label">Topic</span><span class="label hide-sm">Avg rating by month</span><span class="label hide-sm">On the 1–5 scale</span><span class="label r">Avg</span><span class="label r">Rated 1–2</span><span class="label r hide-sm">Tickets</span><span class="label r hide-sm">Days to close</span></div>` +
+          sup.map((t, i) => `<div class="row ${i === 0 ? 'lit' : ''}" style="grid-template-columns:${cols}"><span class="rk">${i + 1}</span><span class="nm">${topicName(t.category)}</span><span class="spark hide-sm" data-spark="${t.category}"></span><span class="strip hide-sm">${[1, 2, 3, 4, 5].map(v => `<span class="tk" style="left:${(v - 1) / 4 * 100}%"></span>`).join('')}<span class="trk"></span><span class="dot" style="left:${(t.avg_sat - 1) / 4 * 100}%" title="${t.avg_sat}"></span></span><span class="v">${t.avg_sat.toFixed(2)}<span class="n">${int(t.rated)} rated</span></span><span class="v">${pct(t.low, t.rated)}<span class="n">${int(t.low)} of ${int(t.rated)}</span></span><span class="v hide-sm">${int(t.tickets)}<span class="n">${int(t.still_open)} open</span></span><span class="v hide-sm">${t.avg_days.toFixed(1)}</span></div>`).join('');
+        rows.querySelectorAll('[data-spark]').forEach(el => { const t = sup.find(x => x.category === el.dataset.spark); spark(el, t.trend.map(m => m.rated ? m.avg_sat : null), { domain: [satLo, 5], height: 56 }); });
+      },
+    },
+  ];
+
+  // ---------- ticker headlines, written from the numbers ----------
+  const H = [
+    `${usd(last.cash)} collected in ${mLong(LM)}, ${signed(pctv(cashDelta, prev.cash), v => v.toFixed(1) + '%')} on ${mLong(PM)}<span class="n">${usd(prev.cash)} in ${mShort(PM)}</span>`,
+    `${int(last.customers_end)} customers at the end of ${mLong(LM)}<span class="n">up from ${int(M[0].customers_end)} in ${mShort(M[0].month)} ${M[0].month.slice(0, 4)}</span>`,
+    `${pct(julyChurn.cancelled, julyChurn.start)} of customers cancelled in ${mLong(LM)}<span class="n">${int(julyChurn.cancelled)} of ${int(julyChurn.start)}</span>`,
+    `${hiC.plan} churn ${pct(hiC.cancelled, hiC.start)} in ${mShort(LM)} vs ${loC.plan} ${pct(loC.cancelled, loC.start)}<span class="n">${int(hiC.cancelled)} of ${int(hiC.start)} · ${int(loC.cancelled)} of ${int(loC.start)}</span>`,
+    `“${topReason.reason}” behind ${pct(topReason.n, julyChurn.cancelled)} of ${mLong(LM)} cancellations<span class="n">${int(topReason.n)} of ${int(julyChurn.cancelled)}</span>`,
+    `No report in month one: ${pct(sA.rep_no_cancel, sA.rep_no_n)} have cancelled, vs ${pct(sA.rep_yes_cancel, sA.rep_yes_n)} who built one<span class="n">${int(sA.rep_no_cancel)} of ${int(sA.rep_no_n)} · ${int(sA.rep_yes_cancel)} of ${int(sA.rep_yes_n)}</span>`,
+    `${topicName(worstTopic.category)} tickets average ${worstTopic.avg_sat.toFixed(2)} of 5; ${pct(worstTopic.low, worstTopic.rated)} rated 1–2<span class="n">${int(worstTopic.low)} of ${int(worstTopic.rated)} ratings</span>`,
+    `${pct(last.charges_failed, last.charges)} of ${mLong(LM)} charges failed<span class="n">${int(last.charges_failed)} of ${int(last.charges)}</span>`,
+    `March billing held ${int(D.billing_dupes_removed)} duplicate charges, counted once here<span class="n">left in, they add ${usd(D.billing_dupe_cash)}</span>`,
+  ];
+
+  // ---------- build ----------
+  const secHost = document.getElementById('sections'), tabHost = document.getElementById('tabs');
+  SECTIONS.forEach((s, i) => {
+    const el = document.createElement('section');
+    el.className = 'section'; el.id = 's-' + s.id; el.setAttribute('aria-label', s.tab);
+    el.innerHTML = `<div class="headline"><div class="label"><span class="k">${i + 1} / ${SECTIONS.length}</span>${s.kicker}</div><h1>${s.headline}</h1></div>
+      <div class="body ${s.wide ? 'c2' : 'c3'}">${s.body}</div><div class="scope">${s.scope}</div>`;
+    secHost.appendChild(el);
+    const tb = document.createElement('button');
+    tb.className = 'tab'; tb.type = 'button';
+    tb.innerHTML = `<span class="t">${s.tab}</span><span class="bar"><i></i></span>`;
+    tb.addEventListener('click', () => show(i, true));
+    tabHost.appendChild(tb);
+  });
+  document.getElementById('datadate').textContent = dLong(D.data_through);
+  document.getElementById('tickerSrc').textContent = `from data through ${dShort(D.data_through)}`;
+  const track = document.getElementById('track');
+  const itemsHtml = H.map(h => `<span class="item">${h}</span>`).join('');
+  track.innerHTML = itemsHtml + itemsHtml; // two copies so the crawl loops seamlessly
+
+  function fitHeroes() {
+    document.querySelectorAll('[data-fit]').forEach(el => {
+      const max = mobile() ? 84 : 190;
+      let size = max; el.style.fontSize = size + 'px';
+      while (el.scrollWidth > el.clientWidth + 1 && size > 32) { size -= 4; el.style.fontSize = size + 'px'; }
+    });
+  }
+  function drawAll() { SECTIONS.forEach(s => s.draw()); fitHeroes(); }
+  function startCrawl() {
+    const half = track.scrollWidth / 2, pxPerSec = mobile() ? 60 : 110;
+    track.style.setProperty('--crawl-dist', -half + 'px');
+    track.style.animation = 'none'; void track.offsetWidth;
+    track.style.animation = `crawl ${half / pxPerSec}s linear infinite`;
+  }
+
+  // ---------- fit the 1920x1080 stage to the screen ----------
+  function fit() {
+    const s = mobile() ? 1 : Math.min(innerWidth / 1920, innerHeight / 1080);
+    document.documentElement.style.setProperty('--s', s);
+  }
+
+  // ---------- rotation ----------
+  const params = new URLSearchParams(location.search);
+  let cur = -1, timer = null, paused = params.has('pause');
+  const tabs = [...tabHost.children], secs = [...secHost.children];
+  function show(i, manual) {
+    cur = (i + SECTIONS.length) % SECTIONS.length;
+    secs.forEach((s, k) => s.classList.toggle('on', k === cur));
+    tabs.forEach((t, k) => { t.classList.toggle('on', k === cur); t.classList.toggle('done', k < cur); });
+    const bar = tabs[cur].querySelector('i'); bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = '';
+    clearTimeout(timer);
+    if (!paused && !mobile()) timer = setTimeout(() => show(cur + 1), DWELL);
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') show(cur + 1, true);
+    else if (e.key === 'ArrowLeft') show(cur - 1, true);
+    else if (e.key === ' ') { paused = !paused; document.body.classList.toggle('paused', paused); show(cur, true); e.preventDefault(); }
+    else if (e.key === 'f') document.documentElement.requestFullscreen?.()?.catch(() => {});
+  });
+  document.addEventListener('dblclick', () => document.documentElement.requestFullscreen?.()?.catch(() => {}));
+  document.body.classList.toggle('paused', paused);
+  document.documentElement.style.setProperty('--dwell', DWELL / 1000 + 's');
+
+  // ---------- clock ----------
+  function tick() {
+    const now = new Date();
+    document.getElementById('clock').textContent = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    document.getElementById('today').textContent = `Today ${DAYS[now.getDay()]} ${now.getDate()} ${MON[now.getMonth()]}`;
+  }
+  tick(); setInterval(tick, 1000);
+
+  let rt;
+  addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { fit(); drawAll(); startCrawl(); show(cur); }, 150); });
+  document.body.classList.add('first-paint'); // no fade on the very first section
+  fit(); drawAll(); show(+(params.get('section') || 1) - 1); startCrawl();
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove('first-paint')));
+  document.fonts?.ready.then(() => { drawAll(); startCrawl(); });
+})();
+</script>
+</body>
+</html>

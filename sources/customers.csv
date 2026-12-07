@@ -1,0 +1,2330 @@
+customer_id,signup_date,plan,monthly_price,seats,acquisition_channel,cancel_date,cancel_reason
+BL-10001,2025-08-09,Growth,79,6,Organic search,,
+BL-10002,2025-08-19,Growth,79,7,Organic search,2025-10-26,Missing integrations
+BL-10003,2025-08-07,Starter,29,2,Organic search,2026-02-15,Missing integrations
+BL-10004,2025-08-18,Premium,199,17,Referral,,
+BL-10005,2025-08-12,Growth,79,8,Referral,,
+BL-10006,2025-08-25,Growth,79,3,Events,,
+BL-10007,2025-08-18,Starter,29,3,Organic search,2026-05-04,Missing integrations
+BL-10008,2025-08-20,Starter,29,1,Paid ads,2026-04-29,Missing integrations
+BL-10009,2025-08-04,Starter,29,2,Paid ads,,
+BL-10010,2025-08-18,Starter,29,3,Paid ads,2025-12-12,Not using it enough
+BL-10011,2025-08-02,Premium,199,15,Referral,,
+BL-10012,2025-08-18,Starter,29,3,Organic search,2026-06-18,Missing integrations
+BL-10013,2025-08-21,Starter,29,1,Organic search,2025-12-08,Missing integrations
+BL-10014,2025-08-24,Growth,79,10,Paid ads,2026-05-21,Went out of business
+BL-10015,2025-08-11,Starter,29,1,Referral,,
+BL-10016,2025-08-30,Premium,199,15,Outbound sales,,
+BL-10017,2025-08-23,Premium,199,23,Paid ads,,
+BL-10018,2025-08-20,Starter,29,1,Organic search,,
+BL-10019,2025-08-13,Growth,79,5,Organic search,,
+BL-10020,2025-08-12,Premium,199,17,Events,2026-03-27,Missing integrations
+BL-10021,2025-08-29,Premium,199,12,Organic search,,
+BL-10022,2025-08-27,Starter,29,2,Paid ads,2025-09-11,Switched to competitor
+BL-10023,2025-08-24,Growth,79,10,Organic search,2025-11-03,Went out of business
+BL-10024,2025-08-02,Growth,79,8,Organic search,,
+BL-10025,2025-08-20,Premium,199,12,Referral,,
+BL-10026,2025-08-23,Starter,29,1,Organic search,2025-10-16,Missing integrations
+BL-10027,2025-08-10,Premium,199,15,Referral,,
+BL-10028,2025-08-19,Premium,199,16,Organic search,,
+BL-10029,2025-08-31,Premium,199,14,Paid ads,,
+BL-10030,2025-08-31,Starter,29,2,Referral,2026-02-10,Missing integrations
+BL-10031,2025-08-11,Growth,79,10,Paid ads,,
+BL-10032,2025-08-26,Starter,29,1,Referral,2025-10-16,Too expensive
+BL-10033,2025-08-29,Growth,79,6,Referral,,
+BL-10034,2025-08-30,Growth,79,4,Paid ads,,
+BL-10035,2025-08-16,Premium,199,22,Paid ads,,
+BL-10036,2025-08-23,Starter,29,1,Organic search,2025-10-14,Missing integrations
+BL-10037,2025-08-27,Growth,79,9,Organic search,2025-12-29,Not using it enough
+BL-10038,2025-08-12,Starter,29,2,Organic search,2026-07-11,Too expensive
+BL-10039,2025-08-27,Growth,79,10,Paid ads,,
+BL-10040,2025-08-29,Growth,79,9,Referral,,
+BL-10041,2025-08-27,Starter,29,1,Organic search,,
+BL-10042,2025-08-19,Starter,29,1,Referral,,
+BL-10043,2025-08-19,Premium,199,9,Paid ads,,
+BL-10044,2025-08-31,Starter,29,3,Paid ads,2026-06-29,Missing integrations
+BL-10045,2025-08-22,Growth,79,9,Paid ads,,
+BL-10046,2025-08-18,Starter,29,1,Referral,,
+BL-10047,2025-08-23,Growth,79,10,Referral,,
+BL-10048,2025-08-04,Growth,79,6,Organic search,,
+BL-10049,2025-08-16,Starter,29,2,Organic search,2026-02-16,Missing integrations
+BL-10050,2025-08-05,Growth,79,7,Organic search,,
+BL-10051,2025-08-31,Growth,79,4,Organic search,2026-04-15,Switched to competitor
+BL-10052,2025-08-10,Growth,79,7,Organic search,,
+BL-10053,2025-08-06,Premium,199,17,Organic search,,
+BL-10054,2025-08-01,Growth,79,4,Paid ads,2026-01-25,Switched to competitor
+BL-10055,2025-08-25,Starter,29,1,Organic search,,
+BL-10056,2025-08-10,Starter,29,3,Paid ads,,
+BL-10057,2025-08-12,Starter,29,3,Organic search,,
+BL-10058,2025-08-18,Starter,29,2,Paid ads,2025-09-27,Not using it enough
+BL-10059,2025-08-27,Growth,79,5,Organic search,,
+BL-10060,2025-08-26,Premium,199,21,Organic search,2025-12-24,Switched to competitor
+BL-10061,2025-08-16,Growth,79,5,Outbound sales,,
+BL-10062,2025-08-30,Starter,29,2,Referral,2026-02-17,Went out of business
+BL-10063,2025-08-28,Starter,29,2,Organic search,2025-11-05,Missing integrations
+BL-10064,2025-08-16,Growth,79,7,Organic search,,
+BL-10065,2025-08-30,Starter,29,2,Paid ads,2025-12-21,Switched to competitor
+BL-10066,2025-08-10,Starter,29,1,Organic search,2025-09-26,Missing integrations
+BL-10067,2025-08-08,Starter,29,3,Referral,,
+BL-10068,2025-08-15,Growth,79,7,Events,,
+BL-10069,2025-08-19,Starter,29,2,Paid ads,2026-05-20,Switched to competitor
+BL-10070,2025-08-25,Premium,199,15,Outbound sales,,
+BL-10071,2025-08-24,Starter,29,1,Paid ads,2025-09-10,Missing integrations
+BL-10072,2025-08-26,Starter,29,3,Organic search,,
+BL-10073,2025-08-08,Starter,29,3,Paid ads,2026-03-18,Missing integrations
+BL-10074,2025-08-09,Starter,29,3,Paid ads,,
+BL-10075,2025-08-04,Growth,79,5,Paid ads,2025-09-02,Too expensive
+BL-10076,2025-08-29,Growth,79,5,Organic search,,
+BL-10077,2025-08-07,Starter,29,2,Paid ads,2026-04-09,Missing integrations
+BL-10078,2025-08-15,Starter,29,1,Events,2025-12-26,Missing integrations
+BL-10079,2025-08-07,Premium,199,10,Paid ads,,
+BL-10080,2025-08-28,Growth,79,3,Organic search,2026-01-09,Missing integrations
+BL-10081,2025-08-24,Growth,79,4,Paid ads,2026-03-26,Went out of business
+BL-10082,2025-08-21,Growth,79,3,Referral,,
+BL-10083,2025-08-20,Growth,79,7,Referral,,
+BL-10084,2025-08-04,Growth,79,8,Referral,,
+BL-10085,2025-08-11,Growth,79,4,Paid ads,2026-02-10,Switched to competitor
+BL-10086,2025-08-07,Starter,29,1,Paid ads,2025-11-28,Missing integrations
+BL-10087,2025-08-08,Starter,29,2,Organic search,2026-02-22,Not using it enough
+BL-10088,2025-08-23,Starter,29,2,Organic search,2026-02-24,Too expensive
+BL-10089,2025-08-07,Starter,29,2,Paid ads,2026-03-02,Missing integrations
+BL-10090,2025-08-03,Growth,79,7,Organic search,,
+BL-10091,2025-08-02,Starter,29,1,Outbound sales,,
+BL-10092,2025-08-13,Growth,79,3,Referral,,
+BL-10093,2025-08-12,Growth,79,4,Paid ads,,
+BL-10094,2025-08-12,Starter,29,3,Paid ads,2025-11-04,Missing integrations
+BL-10095,2025-08-25,Starter,29,3,Paid ads,2025-09-25,Too expensive
+BL-10096,2025-08-19,Growth,79,10,Paid ads,,
+BL-10097,2025-08-15,Starter,29,2,Organic search,2025-09-12,Not using it enough
+BL-10098,2025-08-28,Starter,29,1,Events,,
+BL-10099,2025-08-29,Starter,29,2,Organic search,2025-12-23,Missing integrations
+BL-10100,2025-08-06,Starter,29,2,Paid ads,2026-04-04,Missing integrations
+BL-10101,2025-08-28,Starter,29,3,Organic search,,
+BL-10102,2025-08-11,Growth,79,5,Paid ads,,
+BL-10103,2025-08-05,Growth,79,5,Organic search,,
+BL-10104,2025-08-26,Premium,199,13,Paid ads,,
+BL-10105,2025-08-22,Premium,199,22,Organic search,,
+BL-10106,2025-08-28,Starter,29,1,Events,2026-07-02,Missing integrations
+BL-10107,2025-08-03,Starter,29,2,Referral,2026-03-30,Not using it enough
+BL-10108,2025-08-23,Growth,79,10,Organic search,2025-10-03,Missing integrations
+BL-10109,2025-08-31,Starter,29,3,Organic search,,
+BL-10110,2025-08-23,Growth,79,5,Paid ads,2025-10-12,Missing integrations
+BL-10111,2025-08-03,Starter,29,3,Paid ads,2025-10-17,Missing integrations
+BL-10112,2025-08-01,Growth,79,9,Paid ads,2025-10-13,Went out of business
+BL-10113,2025-08-26,Starter,29,1,Organic search,2026-03-18,Missing integrations
+BL-10114,2025-08-22,Growth,79,10,Events,,
+BL-10115,2025-08-16,Starter,29,2,Events,2025-09-21,Missing integrations
+BL-10116,2025-08-28,Starter,29,3,Paid ads,2025-10-12,Missing integrations
+BL-10117,2025-08-31,Starter,29,2,Referral,,
+BL-10118,2025-08-10,Starter,29,2,Referral,,
+BL-10119,2025-08-17,Growth,79,5,Referral,,
+BL-10120,2025-08-25,Premium,199,10,Referral,,
+BL-10121,2025-08-10,Starter,29,3,Outbound sales,,
+BL-10122,2025-08-29,Starter,29,2,Paid ads,2026-03-07,Switched to competitor
+BL-10123,2025-08-12,Starter,29,3,Referral,,
+BL-10124,2025-08-03,Starter,29,2,Referral,,
+BL-10125,2025-08-30,Starter,29,3,Organic search,,
+BL-10126,2025-08-06,Growth,79,8,Paid ads,2025-12-02,Went out of business
+BL-10127,2025-08-07,Growth,79,9,Organic search,,
+BL-10128,2025-08-11,Starter,29,3,Referral,,
+BL-10129,2025-08-31,Starter,29,2,Organic search,,
+BL-10130,2025-08-13,Growth,79,10,Organic search,,
+BL-10131,2025-08-12,Growth,79,3,Paid ads,,
+BL-10132,2025-08-11,Starter,29,3,Paid ads,2026-02-05,Switched to competitor
+BL-10133,2025-08-05,Premium,199,24,Paid ads,,
+BL-10134,2025-08-04,Starter,29,2,Referral,2026-01-16,Missing integrations
+BL-10135,2025-08-19,Growth,79,6,Outbound sales,,
+BL-10136,2025-08-17,Starter,29,3,Organic search,2025-12-05,Missing integrations
+BL-10137,2025-08-16,Growth,79,9,Outbound sales,,
+BL-10138,2025-08-10,Growth,79,7,Organic search,,
+BL-10139,2025-08-05,Starter,29,2,Paid ads,2025-09-23,Missing integrations
+BL-10140,2025-08-24,Premium,199,23,Paid ads,,
+BL-10141,2025-08-16,Starter,29,1,Referral,,
+BL-10142,2025-08-21,Starter,29,3,Paid ads,2025-12-30,Missing integrations
+BL-10143,2025-08-30,Premium,199,9,Organic search,2026-04-19,Missing integrations
+BL-10144,2025-08-15,Premium,199,25,Referral,,
+BL-10145,2025-08-07,Starter,29,1,Paid ads,2026-03-05,Missing integrations
+BL-10146,2025-08-13,Premium,199,15,Organic search,,
+BL-10147,2025-08-25,Premium,199,17,Events,,
+BL-10148,2025-08-27,Growth,79,6,Events,,
+BL-10149,2025-08-28,Growth,79,10,Organic search,,
+BL-10150,2025-08-27,Growth,79,3,Referral,,
+BL-10151,2025-08-21,Growth,79,9,Outbound sales,,
+BL-10152,2025-08-08,Starter,29,1,Organic search,,
+BL-10153,2025-08-20,Starter,29,1,Paid ads,2025-10-20,Missing integrations
+BL-10154,2025-08-02,Growth,79,6,Paid ads,2026-02-17,Went out of business
+BL-10155,2025-08-19,Starter,29,2,Outbound sales,,
+BL-10156,2025-08-18,Starter,29,2,Paid ads,2025-09-12,Went out of business
+BL-10157,2025-08-11,Growth,79,9,Paid ads,,
+BL-10158,2025-08-09,Growth,79,6,Referral,,
+BL-10159,2025-08-07,Growth,79,10,Paid ads,,
+BL-10160,2025-08-11,Starter,29,2,Organic search,,
+BL-10161,2025-08-08,Starter,29,3,Paid ads,2025-09-09,Missing integrations
+BL-10162,2025-08-10,Growth,79,5,Paid ads,,
+BL-10163,2025-08-05,Growth,79,10,Referral,2026-06-05,Not using it enough
+BL-10164,2025-08-01,Starter,29,1,Paid ads,2026-04-18,Missing integrations
+BL-10165,2025-08-18,Starter,29,2,Paid ads,2025-09-27,Too expensive
+BL-10166,2025-08-06,Starter,29,1,Outbound sales,2026-04-13,Missing integrations
+BL-10167,2025-08-10,Starter,29,3,Paid ads,2025-10-28,Too expensive
+BL-10168,2025-08-13,Starter,29,3,Referral,,
+BL-10169,2025-08-19,Premium,199,23,Paid ads,2026-05-07,Missing integrations
+BL-10170,2025-08-13,Growth,79,4,Paid ads,,
+BL-10171,2025-08-08,Starter,29,1,Organic search,2026-02-09,Switched to competitor
+BL-10172,2025-08-18,Growth,79,9,Organic search,,
+BL-10173,2025-08-01,Starter,29,2,Organic search,,
+BL-10174,2025-08-14,Premium,199,20,Organic search,,
+BL-10175,2025-08-26,Starter,29,1,Organic search,2026-04-13,Missing integrations
+BL-10176,2025-08-11,Growth,79,10,Events,,
+BL-10177,2025-08-19,Growth,79,6,Referral,,
+BL-10178,2025-08-27,Starter,29,3,Paid ads,2025-09-28,Switched to competitor
+BL-10179,2025-08-21,Starter,29,2,Referral,,
+BL-10180,2025-08-29,Growth,79,4,Referral,,
+BL-10181,2025-08-24,Starter,29,3,Organic search,,
+BL-10182,2025-08-24,Starter,29,1,Events,2026-06-23,Missing integrations
+BL-10183,2025-08-22,Premium,199,13,Paid ads,,
+BL-10184,2025-08-15,Growth,79,9,Events,,
+BL-10185,2025-08-21,Premium,199,18,Paid ads,,
+BL-10186,2025-08-06,Starter,29,2,Referral,,
+BL-10187,2025-08-15,Starter,29,3,Referral,2025-09-12,Went out of business
+BL-10188,2025-08-13,Growth,79,10,Organic search,,
+BL-10189,2025-08-16,Growth,79,4,Paid ads,,
+BL-10190,2025-08-02,Starter,29,2,Events,2025-11-28,Went out of business
+BL-10191,2025-08-26,Growth,79,8,Organic search,,
+BL-10192,2025-08-31,Starter,29,3,Paid ads,2025-11-25,Switched to competitor
+BL-10193,2025-08-28,Premium,199,12,Outbound sales,,
+BL-10194,2025-08-13,Growth,79,7,Paid ads,,
+BL-10195,2025-08-31,Growth,79,9,Referral,,
+BL-10196,2025-08-30,Premium,199,13,Organic search,2025-10-31,Too expensive
+BL-10197,2025-08-29,Premium,199,17,Outbound sales,,
+BL-10198,2025-08-01,Growth,79,6,Paid ads,2026-01-23,Too expensive
+BL-10199,2025-08-23,Starter,29,1,Events,,
+BL-10200,2025-08-20,Starter,29,3,Paid ads,2025-09-12,Switched to competitor
+BL-10201,2025-08-14,Growth,79,10,Organic search,,
+BL-10202,2025-08-25,Growth,79,3,Paid ads,2026-04-29,Not using it enough
+BL-10203,2025-08-08,Starter,29,2,Referral,2025-12-12,Went out of business
+BL-10204,2025-08-19,Starter,29,2,Events,2026-02-03,Missing integrations
+BL-10205,2025-08-31,Starter,29,2,Outbound sales,2026-02-18,Missing integrations
+BL-10206,2025-08-03,Starter,29,3,Organic search,,
+BL-10207,2025-08-04,Starter,29,2,Outbound sales,2025-10-22,Switched to competitor
+BL-10208,2025-08-23,Growth,79,5,Organic search,,
+BL-10209,2025-08-09,Starter,29,3,Events,2025-09-23,Went out of business
+BL-10210,2025-08-17,Growth,79,8,Referral,2026-06-28,Not using it enough
+BL-10211,2025-08-13,Starter,29,1,Referral,2025-11-26,Not using it enough
+BL-10212,2025-08-11,Growth,79,6,Referral,,
+BL-10213,2025-08-28,Growth,79,7,Organic search,2025-11-07,Missing integrations
+BL-10214,2025-08-08,Growth,79,10,Paid ads,2026-06-18,Too expensive
+BL-10215,2025-08-31,Premium,199,18,Events,2025-09-22,Too expensive
+BL-10216,2025-08-07,Growth,79,6,Referral,,
+BL-10217,2025-08-21,Growth,79,9,Paid ads,,
+BL-10218,2025-08-25,Starter,29,3,Organic search,,
+BL-10219,2025-08-20,Starter,29,1,Paid ads,2025-11-23,Missing integrations
+BL-10220,2025-08-22,Starter,29,2,Paid ads,2025-11-13,Not using it enough
+BL-10221,2025-08-04,Growth,79,10,Paid ads,,
+BL-10222,2025-08-03,Premium,199,14,Organic search,,
+BL-10223,2025-08-06,Starter,29,2,Paid ads,2026-01-20,Too expensive
+BL-10224,2025-08-29,Growth,79,10,Referral,,
+BL-10225,2025-08-30,Growth,79,8,Referral,,
+BL-10226,2025-08-09,Starter,29,3,Paid ads,2025-11-08,Too expensive
+BL-10227,2025-08-30,Premium,199,13,Referral,,
+BL-10228,2025-08-10,Premium,199,13,Referral,2026-02-20,Switched to competitor
+BL-10229,2025-08-30,Starter,29,2,Paid ads,2025-09-05,Too expensive
+BL-10230,2025-08-28,Premium,199,24,Paid ads,,
+BL-10231,2025-08-31,Growth,79,8,Organic search,,
+BL-10232,2025-08-30,Starter,29,3,Paid ads,2025-12-24,Missing integrations
+BL-10233,2025-08-21,Starter,29,1,Referral,2026-01-07,Missing integrations
+BL-10234,2025-08-04,Starter,29,3,Organic search,2025-09-13,Missing integrations
+BL-10235,2025-08-14,Starter,29,2,Organic search,,
+BL-10236,2025-08-13,Starter,29,1,Organic search,2026-04-21,Missing integrations
+BL-10237,2025-08-04,Premium,199,18,Organic search,,
+BL-10238,2025-08-10,Starter,29,3,Referral,,
+BL-10239,2025-08-12,Growth,79,9,Referral,,
+BL-10240,2025-08-18,Premium,199,9,Paid ads,,
+BL-10241,2025-08-22,Premium,199,12,Events,,
+BL-10242,2025-08-30,Premium,199,10,Organic search,,
+BL-10243,2025-08-31,Growth,79,4,Paid ads,2026-07-09,Too expensive
+BL-10244,2025-08-13,Growth,79,3,Paid ads,2025-12-16,Went out of business
+BL-10245,2025-08-27,Premium,199,17,Organic search,,
+BL-10246,2025-08-30,Starter,29,2,Referral,,
+BL-10247,2025-08-27,Starter,29,1,Events,2026-06-12,Missing integrations
+BL-10248,2025-08-16,Starter,29,3,Outbound sales,2026-03-02,Missing integrations
+BL-10249,2025-08-28,Growth,79,6,Outbound sales,2026-01-25,Went out of business
+BL-10250,2025-08-05,Growth,79,5,Referral,2025-10-09,Switched to competitor
+BL-10251,2025-08-23,Premium,199,16,Paid ads,,
+BL-10252,2025-08-20,Starter,29,2,Paid ads,2025-10-03,Missing integrations
+BL-10253,2025-08-09,Starter,29,2,Referral,2026-03-28,Switched to competitor
+BL-10254,2025-08-22,Growth,79,5,Paid ads,2026-03-23,Went out of business
+BL-10255,2025-08-23,Premium,199,15,Referral,,
+BL-10256,2025-08-30,Growth,79,5,Paid ads,,
+BL-10257,2025-08-19,Starter,29,3,Paid ads,2025-09-29,Missing integrations
+BL-10258,2025-08-17,Starter,29,2,Paid ads,2025-11-07,Missing integrations
+BL-10259,2025-08-15,Premium,199,12,Events,2026-04-09,Switched to competitor
+BL-10260,2025-08-06,Growth,79,10,Paid ads,2026-04-18,Missing integrations
+BL-10261,2025-08-11,Starter,29,3,Organic search,,
+BL-10262,2025-08-20,Starter,29,3,Paid ads,,
+BL-10263,2025-08-19,Starter,29,3,Paid ads,2025-12-29,Too expensive
+BL-10264,2025-08-20,Growth,79,3,Paid ads,2025-11-23,Missing integrations
+BL-10265,2025-08-09,Starter,29,2,Organic search,2025-12-14,Too expensive
+BL-10266,2025-08-20,Growth,79,5,Organic search,,
+BL-10267,2025-08-18,Starter,29,2,Organic search,2026-01-03,Not using it enough
+BL-10268,2025-08-05,Premium,199,10,Paid ads,,
+BL-10269,2025-08-14,Starter,29,3,Paid ads,2025-09-28,Switched to competitor
+BL-10270,2025-08-22,Starter,29,3,Events,,
+BL-10271,2025-08-21,Premium,199,13,Paid ads,,
+BL-10272,2025-08-27,Starter,29,3,Paid ads,2025-10-30,Missing integrations
+BL-10273,2025-08-03,Premium,199,16,Referral,,
+BL-10274,2025-08-16,Starter,29,2,Paid ads,2025-11-27,Missing integrations
+BL-10275,2025-08-21,Premium,199,13,Organic search,,
+BL-10276,2025-08-19,Starter,29,2,Referral,2026-02-13,Missing integrations
+BL-10277,2025-08-03,Growth,79,7,Organic search,,
+BL-10278,2025-08-04,Starter,29,3,Referral,2026-04-06,Missing integrations
+BL-10279,2025-08-14,Premium,199,11,Paid ads,,
+BL-10280,2025-08-15,Starter,29,3,Events,2025-12-24,Missing integrations
+BL-10281,2025-08-16,Premium,199,24,Events,,
+BL-10282,2025-08-13,Growth,79,8,Organic search,,
+BL-10283,2025-08-10,Starter,29,3,Paid ads,,
+BL-10284,2025-08-24,Growth,79,7,Referral,2025-11-04,Missing integrations
+BL-10285,2025-08-07,Starter,29,2,Paid ads,2025-10-10,Too expensive
+BL-10286,2025-08-26,Starter,29,2,Organic search,,
+BL-10287,2025-08-02,Growth,79,9,Paid ads,2026-02-09,Missing integrations
+BL-10288,2025-08-15,Premium,199,15,Events,,
+BL-10289,2025-08-13,Starter,29,1,Paid ads,2025-11-19,Not using it enough
+BL-10290,2025-08-30,Starter,29,1,Referral,2025-09-30,Missing integrations
+BL-10291,2025-08-20,Starter,29,3,Outbound sales,2025-12-23,Missing integrations
+BL-10292,2025-08-03,Starter,29,3,Organic search,,
+BL-10293,2025-08-04,Growth,79,8,Paid ads,,
+BL-10294,2025-08-12,Premium,199,24,Events,2026-07-03,Switched to competitor
+BL-10295,2025-08-22,Growth,79,9,Organic search,2026-06-23,Too expensive
+BL-10296,2025-08-26,Starter,29,2,Organic search,2026-04-22,Missing integrations
+BL-10297,2025-08-03,Starter,29,3,Paid ads,2025-11-30,Missing integrations
+BL-10298,2025-08-20,Starter,29,1,Paid ads,2026-01-06,Missing integrations
+BL-10299,2025-08-26,Starter,29,3,Referral,2026-05-28,Missing integrations
+BL-10300,2025-08-20,Starter,29,2,Organic search,,
+BL-10301,2025-08-26,Starter,29,3,Organic search,2026-04-04,Missing integrations
+BL-10302,2025-08-12,Growth,79,5,Outbound sales,,
+BL-10303,2025-08-11,Premium,199,15,Organic search,,
+BL-10304,2025-08-09,Growth,79,5,Organic search,,
+BL-10305,2025-08-29,Starter,29,3,Organic search,,
+BL-10306,2025-08-20,Premium,199,13,Events,,
+BL-10307,2025-08-22,Starter,29,1,Organic search,2026-02-21,Missing integrations
+BL-10308,2025-08-27,Growth,79,7,Paid ads,,
+BL-10309,2025-08-16,Starter,29,2,Events,2025-10-29,Missing integrations
+BL-10310,2025-08-21,Starter,29,2,Organic search,,
+BL-10311,2025-08-02,Premium,199,12,Organic search,,
+BL-10312,2025-08-10,Growth,79,4,Paid ads,,
+BL-10313,2025-08-20,Growth,79,4,Outbound sales,,
+BL-10314,2025-08-04,Growth,79,4,Paid ads,2026-06-17,Too expensive
+BL-10315,2025-08-25,Premium,199,20,Referral,,
+BL-10316,2025-08-24,Starter,29,1,Organic search,2025-11-21,Missing integrations
+BL-10317,2025-08-04,Premium,199,12,Referral,,
+BL-10318,2025-08-10,Growth,79,8,Referral,,
+BL-10319,2025-08-02,Growth,79,5,Paid ads,,
+BL-10320,2025-08-10,Starter,29,3,Paid ads,2025-10-25,Not using it enough
+BL-10321,2025-08-07,Growth,79,7,Referral,,
+BL-10322,2025-08-07,Growth,79,3,Referral,,
+BL-10323,2025-08-14,Growth,79,4,Organic search,,
+BL-10324,2025-08-25,Starter,29,2,Referral,,
+BL-10325,2025-08-09,Growth,79,6,Paid ads,,
+BL-10326,2025-08-08,Starter,29,3,Paid ads,2026-04-03,Too expensive
+BL-10327,2025-08-25,Growth,79,3,Paid ads,,
+BL-10328,2025-08-14,Starter,29,2,Paid ads,2025-10-12,Missing integrations
+BL-10329,2025-08-04,Growth,79,10,Organic search,2025-10-22,Missing integrations
+BL-10330,2025-08-20,Growth,79,7,Referral,,
+BL-10331,2025-08-22,Growth,79,6,Outbound sales,2026-06-14,Too expensive
+BL-10332,2025-08-17,Premium,199,25,Events,,
+BL-10333,2025-08-18,Starter,29,3,Referral,2025-11-04,Missing integrations
+BL-10334,2025-08-19,Growth,79,5,Paid ads,,
+BL-10335,2025-08-20,Premium,199,20,Referral,,
+BL-10336,2025-08-14,Growth,79,5,Outbound sales,2025-10-24,Missing integrations
+BL-10337,2025-08-24,Starter,29,1,Paid ads,2025-11-30,Not using it enough
+BL-10338,2025-08-13,Growth,79,4,Organic search,,
+BL-10339,2025-08-28,Starter,29,2,Outbound sales,,
+BL-10340,2025-08-30,Growth,79,8,Paid ads,2026-03-17,Not using it enough
+BL-10341,2025-08-16,Premium,199,25,Referral,2025-09-30,Too expensive
+BL-10342,2025-08-25,Growth,79,9,Organic search,,
+BL-10343,2025-08-17,Starter,29,3,Paid ads,,
+BL-10344,2025-08-01,Growth,79,5,Organic search,,
+BL-10345,2025-08-15,Growth,79,3,Outbound sales,,
+BL-10346,2025-08-25,Growth,79,10,Organic search,,
+BL-10347,2025-08-04,Growth,79,7,Paid ads,2025-12-22,Missing integrations
+BL-10348,2025-08-11,Starter,29,1,Paid ads,2025-11-26,Missing integrations
+BL-10349,2025-08-23,Premium,199,23,Paid ads,,
+BL-10350,2025-08-16,Growth,79,6,Organic search,2026-03-13,Too expensive
+BL-10351,2025-08-16,Starter,29,3,Events,,
+BL-10352,2025-08-09,Starter,29,3,Organic search,2025-10-21,Missing integrations
+BL-10353,2025-08-20,Growth,79,8,Events,,
+BL-10354,2025-08-03,Starter,29,1,Paid ads,2025-10-28,Missing integrations
+BL-10355,2025-08-02,Starter,29,3,Organic search,2026-02-08,Too expensive
+BL-10356,2025-08-07,Starter,29,3,Outbound sales,2025-11-26,Too expensive
+BL-10357,2025-08-29,Starter,29,2,Paid ads,2025-11-20,Missing integrations
+BL-10358,2025-08-10,Starter,29,1,Organic search,,
+BL-10359,2025-08-12,Starter,29,3,Paid ads,2025-12-06,Missing integrations
+BL-10360,2025-08-18,Growth,79,10,Paid ads,,
+BL-10361,2025-08-12,Growth,79,10,Paid ads,,
+BL-10362,2025-08-17,Premium,199,25,Outbound sales,,
+BL-10363,2025-08-11,Starter,29,2,Organic search,,
+BL-10364,2025-08-14,Starter,29,1,Events,2026-01-25,Too expensive
+BL-10365,2025-08-11,Starter,29,3,Paid ads,2025-12-22,Switched to competitor
+BL-10366,2025-08-20,Starter,29,3,Referral,2026-04-13,Missing integrations
+BL-10367,2025-08-23,Starter,29,1,Referral,,
+BL-10368,2025-08-14,Growth,79,9,Organic search,,
+BL-10369,2025-08-05,Starter,29,3,Paid ads,2025-10-02,Missing integrations
+BL-10370,2025-08-27,Growth,79,7,Organic search,2025-09-23,Not using it enough
+BL-10371,2025-08-11,Starter,29,1,Referral,,
+BL-10372,2025-08-07,Starter,29,3,Organic search,2025-10-21,Went out of business
+BL-10373,2025-08-22,Starter,29,3,Paid ads,2025-10-10,Not using it enough
+BL-10374,2025-08-13,Growth,79,4,Organic search,,
+BL-10375,2025-08-22,Growth,79,8,Organic search,,
+BL-10376,2025-08-13,Starter,29,3,Referral,,
+BL-10377,2025-08-19,Starter,29,3,Paid ads,2025-11-23,Switched to competitor
+BL-10378,2025-08-30,Growth,79,5,Organic search,,
+BL-10379,2025-08-24,Premium,199,16,Referral,,
+BL-10380,2025-08-28,Growth,79,10,Organic search,2026-05-09,Went out of business
+BL-10381,2025-08-07,Starter,29,1,Paid ads,2025-09-30,Went out of business
+BL-10382,2025-08-23,Starter,29,2,Paid ads,,
+BL-10383,2025-08-04,Growth,79,10,Organic search,,
+BL-10384,2025-08-10,Premium,199,22,Paid ads,,
+BL-10385,2025-08-11,Growth,79,10,Referral,,
+BL-10386,2025-08-03,Growth,79,9,Paid ads,2026-02-06,Went out of business
+BL-10387,2025-08-05,Growth,79,5,Paid ads,,
+BL-10388,2025-08-28,Starter,29,2,Referral,2025-10-29,Missing integrations
+BL-10389,2025-08-15,Starter,29,2,Paid ads,2025-11-29,Missing integrations
+BL-10390,2025-08-27,Growth,79,6,Paid ads,2025-09-05,Missing integrations
+BL-10391,2025-08-02,Starter,29,3,Organic search,,
+BL-10392,2025-08-12,Premium,199,9,Paid ads,,
+BL-10393,2025-08-20,Growth,79,3,Paid ads,,
+BL-10394,2025-08-05,Premium,199,23,Referral,2026-04-01,Too expensive
+BL-10395,2025-08-07,Growth,79,9,Paid ads,2026-01-07,Switched to competitor
+BL-10396,2025-08-10,Starter,29,3,Organic search,,
+BL-10397,2025-08-05,Growth,79,10,Organic search,,
+BL-10398,2025-08-11,Starter,29,2,Paid ads,2025-09-05,Missing integrations
+BL-10399,2025-08-21,Starter,29,3,Outbound sales,2026-05-14,Missing integrations
+BL-10400,2025-08-27,Premium,199,17,Referral,,
+BL-10401,2025-09-11,Premium,199,12,Referral,,
+BL-10402,2025-09-28,Starter,29,1,Events,2026-03-25,Missing integrations
+BL-10403,2025-09-07,Premium,199,17,Referral,,
+BL-10404,2025-09-23,Starter,29,2,Organic search,2026-03-01,Missing integrations
+BL-10405,2025-09-02,Growth,79,4,Organic search,,
+BL-10406,2025-09-25,Growth,79,10,Outbound sales,,
+BL-10407,2025-09-12,Premium,199,20,Organic search,,
+BL-10408,2025-09-17,Starter,29,1,Paid ads,2025-12-18,Too expensive
+BL-10409,2025-09-13,Growth,79,9,Paid ads,,
+BL-10410,2025-09-22,Growth,79,4,Organic search,,
+BL-10411,2025-09-27,Growth,79,9,Paid ads,,
+BL-10412,2025-09-15,Starter,29,1,Paid ads,,
+BL-10413,2025-09-28,Growth,79,5,Paid ads,2026-02-18,Not using it enough
+BL-10414,2025-09-28,Starter,29,1,Events,,
+BL-10415,2025-09-05,Premium,199,17,Events,,
+BL-10416,2025-09-26,Starter,29,3,Referral,,
+BL-10417,2025-09-14,Starter,29,3,Paid ads,2025-11-02,Too expensive
+BL-10418,2025-09-16,Growth,79,4,Organic search,,
+BL-10419,2025-09-21,Premium,199,25,Organic search,,
+BL-10420,2025-09-02,Growth,79,7,Organic search,,
+BL-10421,2025-09-09,Growth,79,7,Events,2026-01-04,Switched to competitor
+BL-10422,2025-09-22,Premium,199,22,Paid ads,,
+BL-10423,2025-09-14,Premium,199,20,Paid ads,,
+BL-10424,2025-09-25,Starter,29,3,Paid ads,,
+BL-10425,2025-09-18,Premium,199,19,Organic search,,
+BL-10426,2025-09-07,Growth,79,8,Paid ads,2026-01-01,Not using it enough
+BL-10427,2025-09-04,Starter,29,3,Organic search,2026-02-03,Missing integrations
+BL-10428,2025-09-07,Growth,79,4,Events,,
+BL-10429,2025-09-21,Growth,79,10,Outbound sales,,
+BL-10430,2025-09-09,Starter,29,1,Outbound sales,,
+BL-10431,2025-09-03,Growth,79,4,Organic search,,
+BL-10432,2025-09-25,Growth,79,10,Paid ads,,
+BL-10433,2025-09-10,Premium,199,20,Referral,,
+BL-10434,2025-09-10,Premium,199,20,Paid ads,,
+BL-10435,2025-09-10,Starter,29,2,Paid ads,2026-02-02,Missing integrations
+BL-10436,2025-09-07,Growth,79,10,Referral,2026-06-30,Went out of business
+BL-10437,2025-09-05,Starter,29,1,Paid ads,2025-11-10,Not using it enough
+BL-10438,2025-09-27,Starter,29,3,Paid ads,2025-10-27,Missing integrations
+BL-10439,2025-09-08,Growth,79,4,Paid ads,,
+BL-10440,2025-09-11,Growth,79,4,Paid ads,2026-05-04,Not using it enough
+BL-10441,2025-09-06,Growth,79,3,Referral,2025-12-30,Missing integrations
+BL-10442,2025-09-14,Growth,79,10,Events,,
+BL-10443,2025-09-12,Growth,79,9,Paid ads,2025-10-08,Missing integrations
+BL-10444,2025-09-20,Premium,199,19,Outbound sales,,
+BL-10445,2025-09-30,Growth,79,3,Organic search,,
+BL-10446,2025-09-03,Starter,29,1,Paid ads,,
+BL-10447,2025-09-16,Starter,29,3,Organic search,,
+BL-10448,2025-09-02,Starter,29,2,Paid ads,2025-10-28,Missing integrations
+BL-10449,2025-09-08,Starter,29,2,Paid ads,2026-05-28,Missing integrations
+BL-10450,2025-09-16,Premium,199,22,Organic search,,
+BL-10451,2025-09-02,Growth,79,9,Paid ads,2026-05-24,Too expensive
+BL-10452,2025-09-08,Starter,29,3,Referral,2025-11-22,Missing integrations
+BL-10453,2025-09-24,Growth,79,3,Events,2026-06-21,Missing integrations
+BL-10454,2025-09-02,Premium,199,17,Referral,,
+BL-10455,2025-09-04,Growth,79,9,Events,,
+BL-10456,2025-09-19,Growth,79,6,Outbound sales,,
+BL-10457,2025-09-27,Growth,79,7,Paid ads,,
+BL-10458,2025-09-06,Premium,199,16,Organic search,,
+BL-10459,2025-09-07,Growth,79,4,Organic search,2025-10-26,Missing integrations
+BL-10460,2025-09-14,Premium,199,18,Paid ads,,
+BL-10461,2025-09-10,Starter,29,1,Referral,,
+BL-10462,2025-09-11,Starter,29,3,Organic search,2026-02-11,Went out of business
+BL-10463,2025-09-06,Starter,29,3,Referral,2026-05-24,Missing integrations
+BL-10464,2025-09-10,Growth,79,10,Paid ads,,
+BL-10465,2025-09-04,Starter,29,2,Paid ads,2025-10-20,Not using it enough
+BL-10466,2025-09-02,Starter,29,3,Organic search,2026-03-18,Not using it enough
+BL-10467,2025-09-17,Growth,79,9,Outbound sales,,
+BL-10468,2025-09-28,Starter,29,3,Outbound sales,,
+BL-10469,2025-09-07,Growth,79,7,Organic search,,
+BL-10470,2025-09-05,Growth,79,6,Paid ads,2026-01-27,Too expensive
+BL-10471,2025-09-24,Growth,79,10,Referral,,
+BL-10472,2025-09-25,Growth,79,7,Organic search,,
+BL-10473,2025-09-09,Growth,79,5,Organic search,,
+BL-10474,2025-09-07,Growth,79,5,Organic search,,
+BL-10475,2025-09-05,Starter,29,3,Organic search,,
+BL-10476,2025-09-23,Premium,199,25,Events,,
+BL-10477,2025-09-11,Premium,199,13,Paid ads,,
+BL-10478,2025-09-25,Growth,79,10,Organic search,,
+BL-10479,2025-09-07,Growth,79,6,Outbound sales,,
+BL-10480,2025-09-19,Growth,79,3,Organic search,2026-03-24,Missing integrations
+BL-10481,2025-09-23,Starter,29,2,Paid ads,,
+BL-10482,2025-09-05,Starter,29,2,Organic search,2026-01-11,Missing integrations
+BL-10483,2025-09-24,Starter,29,2,Referral,,
+BL-10484,2025-09-22,Starter,29,1,Paid ads,2026-01-13,Missing integrations
+BL-10485,2025-09-30,Growth,79,5,Organic search,,
+BL-10486,2025-09-21,Starter,29,2,Paid ads,2026-03-15,Missing integrations
+BL-10487,2025-09-21,Starter,29,1,Referral,2025-10-24,Missing integrations
+BL-10488,2025-09-06,Starter,29,2,Paid ads,,
+BL-10489,2025-09-26,Growth,79,3,Paid ads,2025-11-14,Went out of business
+BL-10490,2025-09-28,Starter,29,2,Referral,2025-11-06,Missing integrations
+BL-10491,2025-09-23,Premium,199,13,Referral,,
+BL-10492,2025-09-16,Growth,79,9,Referral,,
+BL-10493,2025-09-12,Starter,29,2,Organic search,2025-11-08,Missing integrations
+BL-10494,2025-09-30,Growth,79,4,Paid ads,2026-02-22,Not using it enough
+BL-10495,2025-09-09,Growth,79,3,Outbound sales,,
+BL-10496,2025-09-20,Growth,79,7,Referral,,
+BL-10497,2025-09-03,Starter,29,3,Paid ads,2025-11-11,Missing integrations
+BL-10498,2025-09-14,Growth,79,6,Paid ads,,
+BL-10499,2025-09-21,Growth,79,5,Events,,
+BL-10500,2025-09-12,Growth,79,10,Paid ads,,
+BL-10501,2025-09-20,Growth,79,6,Organic search,,
+BL-10502,2025-09-26,Starter,29,2,Organic search,2026-03-28,Not using it enough
+BL-10503,2025-09-03,Starter,29,2,Organic search,,
+BL-10504,2025-09-17,Growth,79,7,Paid ads,,
+BL-10505,2025-09-09,Starter,29,2,Organic search,2025-12-18,Missing integrations
+BL-10506,2025-09-14,Premium,199,23,Referral,,
+BL-10507,2025-09-23,Growth,79,6,Outbound sales,2026-07-31,Too expensive
+BL-10508,2025-09-03,Premium,199,15,Organic search,,
+BL-10509,2025-09-30,Growth,79,8,Paid ads,,
+BL-10510,2025-09-21,Starter,29,1,Organic search,,
+BL-10511,2025-09-22,Growth,79,9,Events,,
+BL-10512,2025-09-29,Premium,199,15,Outbound sales,,
+BL-10513,2025-09-12,Growth,79,5,Organic search,,
+BL-10514,2025-09-16,Growth,79,9,Organic search,,
+BL-10515,2025-09-12,Growth,79,10,Outbound sales,,
+BL-10516,2025-09-16,Starter,29,2,Outbound sales,2026-03-09,Missing integrations
+BL-10517,2025-09-22,Starter,29,2,Outbound sales,2025-12-06,Missing integrations
+BL-10518,2025-09-29,Growth,79,10,Outbound sales,,
+BL-10519,2025-09-20,Starter,29,2,Events,,
+BL-10520,2025-09-16,Starter,29,2,Organic search,,
+BL-10521,2025-09-07,Starter,29,2,Referral,,
+BL-10522,2025-09-22,Starter,29,1,Paid ads,2025-11-22,Went out of business
+BL-10523,2025-09-30,Starter,29,1,Referral,2026-06-02,Too expensive
+BL-10524,2025-09-24,Premium,199,12,Referral,,
+BL-10525,2025-09-28,Premium,199,14,Organic search,,
+BL-10526,2025-09-27,Starter,29,2,Paid ads,,
+BL-10527,2025-09-15,Starter,29,3,Referral,,
+BL-10528,2025-09-27,Starter,29,1,Outbound sales,2025-12-03,Not using it enough
+BL-10529,2025-09-14,Growth,79,4,Paid ads,2026-04-24,Switched to competitor
+BL-10530,2025-09-13,Starter,29,1,Organic search,,
+BL-10531,2025-09-20,Starter,29,2,Paid ads,2025-11-18,Missing integrations
+BL-10532,2025-09-21,Starter,29,2,Organic search,,
+BL-10533,2025-09-05,Premium,199,8,Organic search,,
+BL-10534,2025-09-05,Starter,29,2,Paid ads,2025-11-29,Missing integrations
+BL-10535,2025-09-16,Growth,79,3,Outbound sales,2026-04-21,Not using it enough
+BL-10536,2025-09-16,Starter,29,3,Referral,2026-01-13,Missing integrations
+BL-10537,2025-09-22,Growth,79,10,Paid ads,2025-12-19,Too expensive
+BL-10538,2025-09-14,Starter,29,2,Events,,
+BL-10539,2025-09-28,Growth,79,10,Outbound sales,,
+BL-10540,2025-09-22,Starter,29,2,Paid ads,2025-10-07,Missing integrations
+BL-10541,2025-09-16,Growth,79,7,Paid ads,,
+BL-10542,2025-09-18,Starter,29,1,Organic search,,
+BL-10543,2025-09-26,Starter,29,2,Outbound sales,,
+BL-10544,2025-09-24,Starter,29,2,Referral,,
+BL-10545,2025-09-16,Starter,29,2,Events,,
+BL-10546,2025-09-29,Starter,29,2,Outbound sales,,
+BL-10547,2025-09-13,Growth,79,3,Referral,,
+BL-10548,2025-09-24,Growth,79,8,Referral,2025-11-09,Went out of business
+BL-10549,2025-09-13,Growth,79,10,Organic search,,
+BL-10550,2025-10-24,Starter,29,1,Paid ads,2026-06-29,Switched to competitor
+BL-10551,2025-10-25,Growth,79,7,Organic search,,
+BL-10552,2025-10-15,Starter,29,2,Paid ads,,
+BL-10553,2025-10-22,Growth,79,5,Paid ads,,
+BL-10554,2025-10-29,Starter,29,1,Organic search,,
+BL-10555,2025-10-16,Starter,29,3,Outbound sales,,
+BL-10556,2025-10-31,Growth,79,8,Paid ads,,
+BL-10557,2025-10-05,Starter,29,1,Organic search,2026-06-18,Missing integrations
+BL-10558,2025-10-19,Premium,199,17,Referral,,
+BL-10559,2025-10-11,Starter,29,1,Events,,
+BL-10560,2025-10-19,Premium,199,17,Paid ads,,
+BL-10561,2025-10-30,Premium,199,25,Organic search,,
+BL-10562,2025-10-01,Starter,29,2,Events,,
+BL-10563,2025-10-14,Starter,29,3,Referral,2026-02-02,Missing integrations
+BL-10564,2025-10-29,Starter,29,2,Organic search,2026-02-08,Switched to competitor
+BL-10565,2025-10-25,Growth,79,9,Referral,2026-07-18,Went out of business
+BL-10566,2025-10-18,Growth,79,5,Organic search,,
+BL-10567,2025-10-15,Starter,29,1,Outbound sales,2025-11-15,Went out of business
+BL-10568,2025-10-06,Growth,79,3,Paid ads,,
+BL-10569,2025-10-03,Starter,29,2,Paid ads,2025-11-23,Missing integrations
+BL-10570,2025-10-09,Starter,29,2,Paid ads,,
+BL-10571,2025-10-31,Starter,29,3,Organic search,2026-04-01,Too expensive
+BL-10572,2025-10-23,Starter,29,2,Events,2026-03-01,Not using it enough
+BL-10573,2025-10-04,Premium,199,19,Referral,,
+BL-10574,2025-10-25,Starter,29,2,Paid ads,,
+BL-10575,2025-10-07,Growth,79,9,Organic search,,
+BL-10576,2025-10-30,Growth,79,6,Organic search,2026-03-23,Switched to competitor
+BL-10577,2025-10-29,Growth,79,10,Paid ads,2025-11-14,Switched to competitor
+BL-10578,2025-10-31,Premium,199,18,Organic search,,
+BL-10579,2025-10-01,Starter,29,2,Referral,2026-02-24,Missing integrations
+BL-10580,2025-10-30,Growth,79,6,Outbound sales,2026-03-14,Not using it enough
+BL-10581,2025-10-11,Growth,79,7,Paid ads,,
+BL-10582,2025-10-04,Starter,29,1,Referral,,
+BL-10583,2025-10-02,Starter,29,3,Organic search,2025-11-28,Missing integrations
+BL-10584,2025-10-08,Starter,29,3,Paid ads,2026-05-21,Went out of business
+BL-10585,2025-10-11,Growth,79,6,Referral,2025-12-23,Missing integrations
+BL-10586,2025-10-19,Growth,79,5,Organic search,,
+BL-10587,2025-10-10,Premium,199,25,Paid ads,2026-04-19,Missing integrations
+BL-10588,2025-10-27,Starter,29,3,Organic search,,
+BL-10589,2025-10-19,Growth,79,8,Referral,2026-06-08,Switched to competitor
+BL-10590,2025-10-16,Growth,79,8,Organic search,2026-03-01,Missing integrations
+BL-10591,2025-10-10,Starter,29,2,Organic search,2026-02-01,Missing integrations
+BL-10592,2025-10-09,Starter,29,3,Organic search,,
+BL-10593,2025-10-07,Premium,199,17,Referral,,
+BL-10594,2025-10-07,Premium,199,14,Organic search,,
+BL-10595,2025-10-21,Starter,29,2,Organic search,,
+BL-10596,2025-10-17,Growth,79,8,Paid ads,,
+BL-10597,2025-10-08,Growth,79,6,Organic search,,
+BL-10598,2025-10-08,Starter,29,3,Paid ads,2025-11-17,Too expensive
+BL-10599,2025-10-14,Starter,29,2,Referral,,
+BL-10600,2025-10-30,Growth,79,6,Paid ads,2026-01-07,Too expensive
+BL-10601,2025-10-24,Growth,79,7,Organic search,,
+BL-10602,2025-10-27,Premium,199,8,Outbound sales,,
+BL-10603,2025-10-15,Growth,79,8,Paid ads,,
+BL-10604,2025-10-01,Starter,29,2,Outbound sales,,
+BL-10605,2025-10-11,Starter,29,3,Outbound sales,,
+BL-10606,2025-10-29,Growth,79,7,Referral,,
+BL-10607,2025-10-03,Starter,29,2,Paid ads,2025-11-17,Missing integrations
+BL-10608,2025-10-13,Starter,29,1,Outbound sales,,
+BL-10609,2025-10-19,Growth,79,7,Organic search,2026-03-05,Too expensive
+BL-10610,2025-10-08,Premium,199,24,Paid ads,,
+BL-10611,2025-10-27,Growth,79,5,Referral,,
+BL-10612,2025-10-29,Premium,199,25,Organic search,,
+BL-10613,2025-10-11,Starter,29,2,Paid ads,2026-03-23,Too expensive
+BL-10614,2025-10-13,Growth,79,6,Referral,2025-12-04,Switched to competitor
+BL-10615,2025-10-15,Starter,29,2,Paid ads,2025-12-22,Missing integrations
+BL-10616,2025-10-27,Premium,199,16,Organic search,,
+BL-10617,2025-10-07,Starter,29,3,Referral,2025-11-22,Missing integrations
+BL-10618,2025-10-21,Starter,29,3,Organic search,2026-04-01,Missing integrations
+BL-10619,2025-10-08,Starter,29,2,Organic search,2026-01-01,Went out of business
+BL-10620,2025-10-22,Starter,29,1,Organic search,,
+BL-10621,2025-10-18,Starter,29,2,Organic search,,
+BL-10622,2025-10-12,Premium,199,9,Paid ads,,
+BL-10623,2025-10-21,Premium,199,20,Paid ads,,
+BL-10624,2025-10-13,Growth,79,6,Paid ads,2026-01-01,Switched to competitor
+BL-10625,2025-10-24,Premium,199,21,Referral,,
+BL-10626,2025-10-11,Premium,199,12,Paid ads,2026-06-28,Went out of business
+BL-10627,2025-10-02,Starter,29,3,Organic search,,
+BL-10628,2025-10-05,Premium,199,14,Organic search,,
+BL-10629,2025-10-10,Starter,29,2,Paid ads,,
+BL-10630,2025-10-05,Growth,79,10,Referral,2025-11-13,Too expensive
+BL-10631,2025-10-10,Starter,29,3,Outbound sales,,
+BL-10632,2025-10-01,Starter,29,1,Outbound sales,,
+BL-10633,2025-10-30,Starter,29,1,Events,,
+BL-10634,2025-10-30,Growth,79,9,Paid ads,2026-01-27,Too expensive
+BL-10635,2025-10-22,Growth,79,5,Organic search,2026-06-25,Missing integrations
+BL-10636,2025-10-23,Growth,79,4,Referral,,
+BL-10637,2025-10-24,Starter,29,1,Events,2026-07-06,Switched to competitor
+BL-10638,2025-10-23,Starter,29,2,Organic search,,
+BL-10639,2025-10-02,Premium,199,13,Organic search,,
+BL-10640,2025-10-01,Starter,29,3,Organic search,2026-02-09,Switched to competitor
+BL-10641,2025-10-02,Starter,29,1,Paid ads,,
+BL-10642,2025-10-11,Growth,79,6,Referral,,
+BL-10643,2025-10-20,Premium,199,11,Organic search,,
+BL-10644,2025-10-27,Premium,199,18,Outbound sales,,
+BL-10645,2025-10-30,Starter,29,2,Outbound sales,,
+BL-10646,2025-10-26,Growth,79,4,Organic search,,
+BL-10647,2025-10-03,Growth,79,4,Paid ads,,
+BL-10648,2025-10-18,Starter,29,3,Organic search,,
+BL-10649,2025-10-21,Growth,79,9,Referral,,
+BL-10650,2025-10-19,Premium,199,8,Outbound sales,,
+BL-10651,2025-10-01,Growth,79,10,Organic search,,
+BL-10652,2025-10-17,Starter,29,3,Referral,,
+BL-10653,2025-10-24,Premium,199,15,Organic search,,
+BL-10654,2025-10-22,Growth,79,10,Referral,,
+BL-10655,2025-10-26,Growth,79,3,Paid ads,,
+BL-10656,2025-10-24,Growth,79,4,Organic search,,
+BL-10657,2025-10-21,Starter,29,2,Outbound sales,2026-03-08,Missing integrations
+BL-10658,2025-10-06,Starter,29,3,Paid ads,2026-03-15,Not using it enough
+BL-10659,2025-10-21,Growth,79,10,Organic search,2026-05-19,Went out of business
+BL-10660,2025-10-04,Growth,79,5,Paid ads,,
+BL-10661,2025-10-27,Growth,79,10,Referral,,
+BL-10662,2025-10-15,Growth,79,8,Organic search,,
+BL-10663,2025-10-31,Growth,79,3,Referral,,
+BL-10664,2025-10-17,Premium,199,14,Paid ads,,
+BL-10665,2025-10-14,Starter,29,1,Paid ads,2026-02-15,Missing integrations
+BL-10666,2025-10-23,Starter,29,1,Referral,,
+BL-10667,2025-10-26,Starter,29,2,Organic search,,
+BL-10668,2025-10-26,Growth,79,6,Organic search,,
+BL-10669,2025-10-12,Premium,199,17,Organic search,,
+BL-10670,2025-10-16,Growth,79,5,Events,,
+BL-10671,2025-10-14,Growth,79,10,Paid ads,,
+BL-10672,2025-10-14,Premium,199,18,Outbound sales,,
+BL-10673,2025-10-22,Starter,29,3,Outbound sales,2026-06-07,Not using it enough
+BL-10674,2025-10-23,Growth,79,8,Paid ads,,
+BL-10675,2025-10-08,Premium,199,13,Paid ads,,
+BL-10676,2025-10-04,Growth,79,7,Paid ads,,
+BL-10677,2025-10-20,Starter,29,2,Referral,2025-11-01,Too expensive
+BL-10678,2025-10-01,Starter,29,2,Referral,,
+BL-10679,2025-10-08,Starter,29,2,Paid ads,2026-04-15,Too expensive
+BL-10680,2025-10-24,Starter,29,2,Organic search,2025-11-29,Not using it enough
+BL-10681,2025-10-02,Starter,29,1,Organic search,,
+BL-10682,2025-10-11,Growth,79,9,Paid ads,2026-05-05,Too expensive
+BL-10683,2025-10-02,Starter,29,3,Paid ads,2026-02-16,Missing integrations
+BL-10684,2025-10-08,Growth,79,5,Paid ads,,
+BL-10685,2025-10-20,Starter,29,1,Paid ads,2026-02-04,Missing integrations
+BL-10686,2025-10-30,Starter,29,1,Outbound sales,2026-02-14,Missing integrations
+BL-10687,2025-10-08,Growth,79,8,Outbound sales,,
+BL-10688,2025-10-22,Starter,29,3,Organic search,,
+BL-10689,2025-10-05,Growth,79,8,Paid ads,,
+BL-10690,2025-10-02,Growth,79,6,Paid ads,,
+BL-10691,2025-10-23,Starter,29,2,Referral,,
+BL-10692,2025-10-26,Growth,79,3,Outbound sales,,
+BL-10693,2025-10-03,Growth,79,5,Paid ads,2026-05-19,Missing integrations
+BL-10694,2025-10-26,Growth,79,10,Events,,
+BL-10695,2025-10-09,Growth,79,5,Outbound sales,2026-05-12,Switched to competitor
+BL-10696,2025-10-31,Premium,199,25,Referral,,
+BL-10697,2025-10-22,Starter,29,3,Organic search,,
+BL-10698,2025-10-25,Growth,79,9,Events,,
+BL-10699,2025-11-10,Premium,199,8,Organic search,,
+BL-10700,2025-11-05,Starter,29,3,Paid ads,2026-01-04,Missing integrations
+BL-10701,2025-11-25,Starter,29,3,Events,2026-07-26,Missing integrations
+BL-10702,2025-11-23,Growth,79,4,Referral,,
+BL-10703,2025-11-27,Growth,79,3,Organic search,2026-06-14,Too expensive
+BL-10704,2025-11-30,Starter,29,3,Organic search,,
+BL-10705,2025-11-30,Growth,79,4,Organic search,,
+BL-10706,2025-11-04,Premium,199,16,Referral,2026-06-30,Not using it enough
+BL-10707,2025-11-05,Growth,79,9,Organic search,,
+BL-10708,2025-11-12,Starter,29,2,Paid ads,,
+BL-10709,2025-11-16,Growth,79,6,Paid ads,,
+BL-10710,2025-11-30,Growth,79,4,Outbound sales,,
+BL-10711,2025-11-27,Premium,199,15,Organic search,,
+BL-10712,2025-11-27,Growth,79,5,Organic search,,
+BL-10713,2025-11-10,Growth,79,10,Paid ads,2026-07-25,Missing integrations
+BL-10714,2025-11-14,Starter,29,3,Referral,,
+BL-10715,2025-11-05,Starter,29,3,Referral,,
+BL-10716,2025-11-27,Starter,29,2,Paid ads,2025-12-26,Missing integrations
+BL-10717,2025-11-04,Starter,29,1,Organic search,2026-07-30,Missing integrations
+BL-10718,2025-11-02,Growth,79,6,Paid ads,2026-05-11,Missing integrations
+BL-10719,2025-11-25,Starter,29,2,Outbound sales,,
+BL-10720,2025-11-25,Growth,79,5,Paid ads,2025-12-26,Too expensive
+BL-10721,2025-11-10,Growth,79,5,Events,,
+BL-10722,2025-11-17,Starter,29,3,Outbound sales,,
+BL-10723,2025-11-08,Growth,79,6,Paid ads,2026-06-25,Not using it enough
+BL-10724,2025-11-26,Growth,79,4,Outbound sales,,
+BL-10725,2025-11-09,Growth,79,10,Outbound sales,,
+BL-10726,2025-11-28,Starter,29,3,Referral,,
+BL-10727,2025-11-27,Growth,79,3,Organic search,,
+BL-10728,2025-11-27,Growth,79,10,Paid ads,,
+BL-10729,2025-11-24,Growth,79,10,Organic search,,
+BL-10730,2025-11-26,Starter,29,2,Events,2026-03-25,Too expensive
+BL-10731,2025-11-03,Starter,29,1,Paid ads,2025-12-13,Missing integrations
+BL-10732,2025-11-14,Premium,199,24,Referral,,
+BL-10733,2025-11-18,Premium,199,13,Referral,,
+BL-10734,2025-11-22,Growth,79,8,Organic search,2025-12-29,Too expensive
+BL-10735,2025-11-04,Starter,29,3,Events,2026-02-15,Went out of business
+BL-10736,2025-11-21,Premium,199,11,Paid ads,,
+BL-10737,2025-11-12,Growth,79,8,Outbound sales,2025-12-29,Too expensive
+BL-10738,2025-11-16,Premium,199,22,Organic search,,
+BL-10739,2025-11-14,Growth,79,9,Organic search,,
+BL-10740,2025-11-01,Premium,199,21,Organic search,,
+BL-10741,2025-11-18,Starter,29,2,Paid ads,2025-12-28,Missing integrations
+BL-10742,2025-11-30,Starter,29,2,Outbound sales,2026-04-12,Switched to competitor
+BL-10743,2025-11-22,Growth,79,7,Organic search,2026-04-30,Too expensive
+BL-10744,2025-11-12,Starter,29,3,Organic search,,
+BL-10745,2025-11-19,Premium,199,21,Events,,
+BL-10746,2025-11-26,Growth,79,9,Paid ads,,
+BL-10747,2025-11-23,Growth,79,4,Organic search,2026-01-24,Missing integrations
+BL-10748,2025-11-12,Growth,79,5,Paid ads,,
+BL-10749,2025-11-21,Starter,29,1,Outbound sales,,
+BL-10750,2025-11-27,Growth,79,6,Referral,,
+BL-10751,2025-11-06,Premium,199,17,Events,2025-12-06,Missing integrations
+BL-10752,2025-11-04,Growth,79,8,Events,,
+BL-10753,2025-11-12,Growth,79,4,Organic search,,
+BL-10754,2025-11-15,Growth,79,10,Paid ads,,
+BL-10755,2025-11-06,Growth,79,6,Paid ads,,
+BL-10756,2025-11-21,Growth,79,4,Referral,,
+BL-10757,2025-11-26,Starter,29,2,Organic search,2026-07-23,Missing integrations
+BL-10758,2025-11-26,Starter,29,2,Referral,,
+BL-10759,2025-11-29,Premium,199,21,Organic search,,
+BL-10760,2025-11-19,Growth,79,9,Paid ads,2026-01-01,Switched to competitor
+BL-10761,2025-11-30,Premium,199,22,Outbound sales,,
+BL-10762,2025-11-09,Premium,199,18,Paid ads,,
+BL-10763,2025-11-12,Premium,199,11,Organic search,2026-02-04,Not using it enough
+BL-10764,2025-11-08,Premium,199,13,Paid ads,2026-05-23,Went out of business
+BL-10765,2025-11-04,Starter,29,1,Paid ads,2026-01-11,Too expensive
+BL-10766,2025-11-23,Growth,79,5,Referral,,
+BL-10767,2025-11-08,Growth,79,10,Paid ads,,
+BL-10768,2025-11-24,Premium,199,14,Paid ads,,
+BL-10769,2025-11-17,Premium,199,18,Paid ads,,
+BL-10770,2025-11-25,Premium,199,20,Paid ads,,
+BL-10771,2025-11-06,Starter,29,2,Events,2025-12-22,Missing integrations
+BL-10772,2025-11-18,Starter,29,1,Organic search,,
+BL-10773,2025-11-07,Premium,199,20,Organic search,,
+BL-10774,2025-11-08,Premium,199,10,Paid ads,,
+BL-10775,2025-11-07,Growth,79,8,Organic search,2026-03-06,Too expensive
+BL-10776,2025-11-10,Growth,79,6,Referral,,
+BL-10777,2025-11-01,Starter,29,3,Paid ads,2026-02-28,Missing integrations
+BL-10778,2025-11-19,Starter,29,3,Events,,
+BL-10779,2025-11-09,Growth,79,10,Outbound sales,,
+BL-10780,2025-11-17,Growth,79,3,Organic search,,
+BL-10781,2025-11-30,Starter,29,2,Organic search,,
+BL-10782,2025-11-13,Growth,79,9,Events,,
+BL-10783,2025-11-04,Growth,79,3,Referral,,
+BL-10784,2025-11-02,Growth,79,6,Organic search,2026-06-09,Missing integrations
+BL-10785,2025-11-17,Premium,199,25,Paid ads,,
+BL-10786,2025-11-21,Starter,29,2,Events,,
+BL-10787,2025-11-07,Growth,79,7,Paid ads,,
+BL-10788,2025-11-15,Starter,29,3,Organic search,2026-07-18,Missing integrations
+BL-10789,2025-11-05,Growth,79,7,Organic search,,
+BL-10790,2025-11-25,Growth,79,10,Referral,,
+BL-10791,2025-11-19,Premium,199,24,Organic search,,
+BL-10792,2025-11-30,Starter,29,1,Referral,,
+BL-10793,2025-11-13,Starter,29,1,Paid ads,,
+BL-10794,2025-11-05,Growth,79,3,Organic search,,
+BL-10795,2025-11-22,Premium,199,16,Referral,,
+BL-10796,2025-11-29,Starter,29,3,Paid ads,2026-01-30,Missing integrations
+BL-10797,2025-11-15,Starter,29,2,Events,2025-12-06,Missing integrations
+BL-10798,2025-11-12,Premium,199,24,Paid ads,,
+BL-10799,2025-11-13,Growth,79,4,Referral,,
+BL-10800,2025-11-19,Starter,29,2,Referral,2026-03-24,Missing integrations
+BL-10801,2025-11-30,Starter,29,3,Organic search,,
+BL-10802,2025-11-03,Growth,79,3,Referral,,
+BL-10803,2025-11-21,Growth,79,6,Referral,,
+BL-10804,2025-11-04,Starter,29,1,Outbound sales,2025-12-05,Not using it enough
+BL-10805,2025-11-18,Starter,29,1,Referral,,
+BL-10806,2025-11-28,Starter,29,1,Events,,
+BL-10807,2025-11-01,Starter,29,1,Paid ads,,
+BL-10808,2025-11-20,Starter,29,3,Paid ads,,
+BL-10809,2025-11-05,Starter,29,1,Paid ads,2026-06-19,Not using it enough
+BL-10810,2025-11-02,Growth,79,8,Paid ads,,
+BL-10811,2025-11-16,Starter,29,2,Referral,2026-04-26,Switched to competitor
+BL-10812,2025-11-22,Growth,79,3,Events,,
+BL-10813,2025-11-07,Premium,199,18,Referral,,
+BL-10814,2025-11-24,Premium,199,15,Organic search,,
+BL-10815,2025-11-04,Growth,79,4,Referral,,
+BL-10816,2025-11-28,Starter,29,3,Paid ads,2026-04-12,Not using it enough
+BL-10817,2025-11-09,Growth,79,4,Paid ads,,
+BL-10818,2025-11-21,Premium,199,22,Paid ads,2026-01-27,Switched to competitor
+BL-10819,2025-11-27,Starter,29,1,Referral,2025-12-28,Too expensive
+BL-10820,2025-11-13,Growth,79,10,Events,,
+BL-10821,2025-11-09,Starter,29,3,Events,2026-01-24,Not using it enough
+BL-10822,2025-11-24,Starter,29,3,Referral,,
+BL-10823,2025-11-09,Growth,79,5,Paid ads,,
+BL-10824,2025-11-19,Growth,79,9,Organic search,2026-06-10,Switched to competitor
+BL-10825,2025-11-06,Starter,29,2,Organic search,,
+BL-10826,2025-11-11,Starter,29,1,Paid ads,,
+BL-10827,2025-11-06,Starter,29,3,Paid ads,,
+BL-10828,2025-11-20,Starter,29,1,Paid ads,2026-01-15,Missing integrations
+BL-10829,2025-11-19,Starter,29,2,Organic search,2026-02-14,Not using it enough
+BL-10830,2025-11-26,Starter,29,2,Referral,,
+BL-10831,2025-11-20,Premium,199,14,Organic search,,
+BL-10832,2025-11-21,Growth,79,4,Referral,,
+BL-10833,2025-11-20,Premium,199,23,Paid ads,,
+BL-10834,2025-11-04,Starter,29,3,Referral,,
+BL-10835,2025-11-19,Starter,29,1,Referral,,
+BL-10836,2025-11-05,Starter,29,3,Paid ads,,
+BL-10837,2025-11-28,Growth,79,3,Organic search,2026-01-06,Went out of business
+BL-10838,2025-11-30,Starter,29,2,Events,,
+BL-10839,2025-11-02,Growth,79,4,Outbound sales,,
+BL-10840,2025-11-30,Starter,29,3,Paid ads,2025-12-29,Missing integrations
+BL-10841,2025-11-15,Growth,79,9,Paid ads,2026-07-17,Went out of business
+BL-10842,2025-11-14,Growth,79,7,Events,,
+BL-10843,2025-11-04,Growth,79,8,Paid ads,,
+BL-10844,2025-11-05,Premium,199,11,Paid ads,,
+BL-10845,2025-11-19,Starter,29,2,Organic search,,
+BL-10846,2025-11-09,Starter,29,3,Events,,
+BL-10847,2025-11-03,Growth,79,8,Paid ads,2026-01-04,Went out of business
+BL-10848,2025-11-27,Growth,79,3,Referral,,
+BL-10849,2025-11-05,Starter,29,1,Referral,,
+BL-10850,2025-11-20,Starter,29,2,Paid ads,,
+BL-10851,2025-11-20,Growth,79,8,Paid ads,,
+BL-10852,2025-12-11,Starter,29,3,Referral,,
+BL-10853,2025-12-17,Starter,29,1,Organic search,2026-03-25,Missing integrations
+BL-10854,2025-12-26,Growth,79,10,Referral,,
+BL-10855,2025-12-18,Starter,29,1,Events,,
+BL-10856,2025-12-25,Growth,79,4,Outbound sales,,
+BL-10857,2025-12-11,Premium,199,21,Outbound sales,,
+BL-10858,2025-12-10,Growth,79,3,Organic search,,
+BL-10859,2025-12-03,Growth,79,4,Organic search,2026-05-27,Switched to competitor
+BL-10860,2025-12-19,Premium,199,20,Organic search,,
+BL-10861,2025-12-16,Starter,29,2,Paid ads,2026-02-14,Too expensive
+BL-10862,2025-12-18,Growth,79,6,Outbound sales,,
+BL-10863,2025-12-15,Starter,29,2,Paid ads,2026-02-10,Missing integrations
+BL-10864,2025-12-04,Premium,199,25,Outbound sales,,
+BL-10865,2025-12-25,Growth,79,10,Organic search,,
+BL-10866,2025-12-16,Growth,79,8,Referral,,
+BL-10867,2025-12-05,Starter,29,1,Organic search,2026-06-14,Missing integrations
+BL-10868,2025-12-05,Growth,79,9,Paid ads,,
+BL-10869,2025-12-05,Starter,29,2,Paid ads,,
+BL-10870,2025-12-28,Premium,199,12,Paid ads,,
+BL-10871,2025-12-11,Growth,79,4,Paid ads,,
+BL-10872,2025-12-28,Starter,29,2,Events,,
+BL-10873,2025-12-09,Starter,29,1,Paid ads,2026-02-26,Missing integrations
+BL-10874,2025-12-19,Growth,79,7,Referral,2026-06-08,Went out of business
+BL-10875,2025-12-05,Starter,29,1,Events,2026-05-17,Switched to competitor
+BL-10876,2025-12-10,Starter,29,3,Referral,,
+BL-10877,2025-12-07,Starter,29,1,Paid ads,,
+BL-10878,2025-12-12,Growth,79,5,Referral,,
+BL-10879,2025-12-06,Premium,199,8,Referral,,
+BL-10880,2025-12-21,Starter,29,2,Organic search,,
+BL-10881,2025-12-20,Growth,79,10,Referral,,
+BL-10882,2025-12-28,Starter,29,1,Paid ads,2026-01-27,Not using it enough
+BL-10883,2025-12-02,Starter,29,2,Paid ads,2026-01-18,Missing integrations
+BL-10884,2025-12-24,Premium,199,8,Paid ads,,
+BL-10885,2025-12-14,Starter,29,3,Paid ads,2026-02-27,Switched to competitor
+BL-10886,2025-12-06,Starter,29,2,Organic search,2026-01-20,Missing integrations
+BL-10887,2025-12-24,Growth,79,3,Organic search,,
+BL-10888,2025-12-03,Premium,199,13,Organic search,2026-05-21,Too expensive
+BL-10889,2025-12-08,Starter,29,2,Paid ads,2026-07-23,Missing integrations
+BL-10890,2025-12-14,Starter,29,1,Paid ads,,
+BL-10891,2025-12-17,Starter,29,2,Paid ads,,
+BL-10892,2025-12-22,Starter,29,2,Paid ads,,
+BL-10893,2025-12-04,Growth,79,5,Organic search,,
+BL-10894,2025-12-06,Starter,29,2,Outbound sales,,
+BL-10895,2025-12-19,Starter,29,3,Paid ads,,
+BL-10896,2025-12-08,Starter,29,3,Outbound sales,,
+BL-10897,2025-12-17,Growth,79,6,Paid ads,2026-06-03,Too expensive
+BL-10898,2025-12-15,Growth,79,9,Events,2026-02-05,Missing integrations
+BL-10899,2025-12-06,Starter,29,1,Referral,2026-07-06,Missing integrations
+BL-10900,2025-12-23,Growth,79,6,Paid ads,,
+BL-10901,2025-12-29,Starter,29,2,Paid ads,2026-05-16,Too expensive
+BL-10902,2025-12-29,Premium,199,13,Organic search,,
+BL-10903,2025-12-07,Starter,29,2,Organic search,,
+BL-10904,2025-12-06,Premium,199,20,Referral,,
+BL-10905,2025-12-19,Starter,29,3,Referral,,
+BL-10906,2025-12-26,Growth,79,10,Paid ads,,
+BL-10907,2025-12-03,Growth,79,5,Events,2026-01-31,Went out of business
+BL-10908,2025-12-27,Growth,79,10,Organic search,,
+BL-10909,2025-12-25,Starter,29,1,Paid ads,2026-04-11,Missing integrations
+BL-10910,2025-12-24,Starter,29,1,Organic search,,
+BL-10911,2025-12-20,Starter,29,1,Referral,,
+BL-10912,2025-12-26,Growth,79,4,Paid ads,2026-07-31,Not using it enough
+BL-10913,2025-12-03,Growth,79,9,Paid ads,,
+BL-10914,2025-12-07,Starter,29,2,Paid ads,2026-05-13,Not using it enough
+BL-10915,2025-12-14,Growth,79,6,Organic search,2026-01-14,Switched to competitor
+BL-10916,2025-12-26,Starter,29,3,Referral,2026-03-11,Missing integrations
+BL-10917,2025-12-20,Growth,79,10,Paid ads,2026-06-11,Too expensive
+BL-10918,2025-12-28,Premium,199,23,Organic search,,
+BL-10919,2025-12-07,Growth,79,8,Referral,,
+BL-10920,2025-12-25,Starter,29,2,Paid ads,,
+BL-10921,2025-12-19,Starter,29,2,Outbound sales,,
+BL-10922,2025-12-12,Growth,79,4,Referral,,
+BL-10923,2025-12-30,Growth,79,10,Organic search,2026-04-27,Too expensive
+BL-10924,2025-12-30,Growth,79,4,Organic search,,
+BL-10925,2025-12-24,Premium,199,21,Paid ads,,
+BL-10926,2025-12-18,Premium,199,24,Paid ads,,
+BL-10927,2025-12-29,Starter,29,1,Organic search,,
+BL-10928,2025-12-11,Starter,29,1,Paid ads,2026-03-24,Missing integrations
+BL-10929,2025-12-16,Growth,79,9,Events,,
+BL-10930,2025-12-24,Starter,29,1,Referral,,
+BL-10931,2025-12-05,Starter,29,2,Organic search,,
+BL-10932,2025-12-11,Growth,79,4,Organic search,,
+BL-10933,2025-12-02,Starter,29,1,Organic search,,
+BL-10934,2025-12-15,Growth,79,7,Referral,,
+BL-10935,2025-12-01,Growth,79,7,Organic search,,
+BL-10936,2025-12-17,Growth,79,8,Paid ads,,
+BL-10937,2025-12-07,Starter,29,1,Organic search,,
+BL-10938,2025-12-27,Starter,29,3,Paid ads,2026-04-21,Missing integrations
+BL-10939,2025-12-18,Starter,29,3,Organic search,,
+BL-10940,2025-12-28,Starter,29,1,Outbound sales,,
+BL-10941,2025-12-05,Premium,199,24,Outbound sales,,
+BL-10942,2025-12-16,Growth,79,4,Organic search,2026-07-14,Not using it enough
+BL-10943,2025-12-25,Starter,29,3,Events,2026-05-25,Missing integrations
+BL-10944,2025-12-11,Starter,29,3,Paid ads,,
+BL-10945,2025-12-25,Growth,79,5,Organic search,,
+BL-10946,2025-12-21,Premium,199,25,Referral,,
+BL-10947,2025-12-07,Growth,79,5,Outbound sales,,
+BL-10948,2025-12-14,Growth,79,7,Paid ads,,
+BL-10949,2025-12-19,Starter,29,2,Referral,2026-02-13,Missing integrations
+BL-10950,2025-12-05,Starter,29,2,Paid ads,2026-02-23,Missing integrations
+BL-10951,2025-12-27,Growth,79,8,Organic search,2026-01-14,Not using it enough
+BL-10952,2025-12-07,Starter,29,1,Paid ads,2026-04-06,Missing integrations
+BL-10953,2025-12-16,Growth,79,3,Paid ads,,
+BL-10954,2025-12-18,Starter,29,2,Referral,,
+BL-10955,2025-12-19,Premium,199,14,Paid ads,,
+BL-10956,2025-12-28,Starter,29,3,Paid ads,,
+BL-10957,2025-12-22,Growth,79,7,Referral,,
+BL-10958,2025-12-17,Growth,79,8,Outbound sales,2026-01-14,Went out of business
+BL-10959,2025-12-11,Premium,199,25,Events,,
+BL-10960,2025-12-03,Growth,79,10,Events,,
+BL-10961,2025-12-03,Growth,79,5,Paid ads,2026-07-19,Missing integrations
+BL-10962,2025-12-01,Growth,79,6,Referral,,
+BL-10963,2025-12-29,Premium,199,12,Outbound sales,,
+BL-10964,2025-12-28,Starter,29,2,Organic search,,
+BL-10965,2025-12-31,Starter,29,2,Events,2026-03-28,Switched to competitor
+BL-10966,2025-12-15,Growth,79,10,Referral,,
+BL-10967,2025-12-04,Starter,29,2,Paid ads,,
+BL-10968,2025-12-01,Growth,79,3,Outbound sales,,
+BL-10969,2025-12-23,Growth,79,4,Organic search,2026-04-09,Not using it enough
+BL-10970,2025-12-28,Premium,199,15,Organic search,2026-02-17,Switched to competitor
+BL-10971,2025-12-02,Growth,79,6,Paid ads,,
+BL-10972,2025-12-06,Growth,79,8,Events,,
+BL-10973,2025-12-11,Starter,29,1,Paid ads,2026-02-28,Missing integrations
+BL-10974,2025-12-25,Starter,29,3,Paid ads,2026-03-12,Not using it enough
+BL-10975,2025-12-04,Starter,29,2,Outbound sales,2026-07-16,Missing integrations
+BL-10976,2025-12-22,Premium,199,25,Organic search,,
+BL-10977,2025-12-08,Starter,29,3,Outbound sales,2026-01-04,Switched to competitor
+BL-10978,2025-12-08,Starter,29,1,Paid ads,,
+BL-10979,2025-12-11,Starter,29,2,Events,,
+BL-10980,2025-12-21,Premium,199,9,Organic search,2026-04-16,Too expensive
+BL-10981,2025-12-27,Starter,29,3,Paid ads,,
+BL-10982,2025-12-06,Starter,29,2,Outbound sales,,
+BL-10983,2025-12-01,Growth,79,5,Referral,,
+BL-10984,2025-12-31,Growth,79,5,Outbound sales,2026-07-24,Not using it enough
+BL-10985,2025-12-19,Growth,79,3,Paid ads,,
+BL-10986,2025-12-27,Growth,79,5,Paid ads,2026-05-31,Too expensive
+BL-10987,2025-12-14,Starter,29,2,Paid ads,2026-02-10,Missing integrations
+BL-10988,2025-12-10,Starter,29,1,Paid ads,2026-04-14,Missing integrations
+BL-10989,2025-12-26,Growth,79,6,Organic search,,
+BL-10990,2025-12-24,Starter,29,3,Referral,,
+BL-10991,2025-12-20,Growth,79,10,Paid ads,,
+BL-10992,2025-12-31,Growth,79,3,Events,,
+BL-10993,2025-12-04,Growth,79,4,Organic search,,
+BL-10994,2025-12-28,Starter,29,2,Paid ads,,
+BL-10995,2025-12-16,Starter,29,1,Paid ads,,
+BL-10996,2025-12-28,Growth,79,9,Paid ads,2026-01-04,Switched to competitor
+BL-10997,2025-12-19,Growth,79,4,Outbound sales,,
+BL-10998,2025-12-28,Starter,29,2,Paid ads,,
+BL-10999,2025-12-10,Growth,79,9,Referral,,
+BL-11000,2025-12-15,Starter,29,3,Organic search,,
+BL-11001,2025-12-28,Starter,29,2,Events,,
+BL-11002,2025-12-11,Growth,79,10,Paid ads,,
+BL-11003,2025-12-01,Starter,29,1,Organic search,,
+BL-11004,2025-12-23,Starter,29,3,Organic search,,
+BL-11005,2025-12-29,Premium,199,17,Paid ads,,
+BL-11006,2025-12-23,Starter,29,1,Organic search,2026-05-08,Went out of business
+BL-11007,2025-12-15,Premium,199,21,Referral,,
+BL-11008,2025-12-26,Starter,29,2,Organic search,,
+BL-11009,2026-01-23,Starter,29,1,Events,,
+BL-11010,2026-01-08,Starter,29,3,Events,,
+BL-11011,2026-01-19,Growth,79,9,Referral,,
+BL-11012,2026-01-12,Growth,79,4,Organic search,,
+BL-11013,2026-01-13,Growth,79,6,Organic search,,
+BL-11014,2026-01-22,Starter,29,3,Paid ads,2026-03-20,Missing integrations
+BL-11015,2026-01-25,Growth,79,4,Paid ads,,
+BL-11016,2026-01-21,Starter,29,2,Organic search,,
+BL-11017,2026-01-28,Starter,29,2,Referral,,
+BL-11018,2026-01-21,Starter,29,3,Referral,,
+BL-11019,2026-01-01,Growth,79,3,Organic search,2026-02-13,Too expensive
+BL-11020,2026-01-12,Premium,199,10,Paid ads,,
+BL-11021,2026-01-19,Premium,199,13,Paid ads,,
+BL-11022,2026-01-31,Starter,29,1,Paid ads,,
+BL-11023,2026-01-20,Growth,79,8,Paid ads,,
+BL-11024,2026-01-08,Starter,29,2,Referral,,
+BL-11025,2026-01-04,Growth,79,4,Events,,
+BL-11026,2026-01-15,Starter,29,1,Referral,,
+BL-11027,2026-01-16,Growth,79,7,Referral,,
+BL-11028,2026-01-21,Premium,199,18,Paid ads,,
+BL-11029,2026-01-24,Premium,199,24,Events,,
+BL-11030,2026-01-03,Premium,199,14,Paid ads,,
+BL-11031,2026-01-22,Starter,29,2,Outbound sales,,
+BL-11032,2026-01-29,Starter,29,2,Paid ads,,
+BL-11033,2026-01-27,Starter,29,2,Organic search,2026-07-23,Missing integrations
+BL-11034,2026-01-22,Growth,79,6,Referral,,
+BL-11035,2026-01-23,Growth,79,9,Outbound sales,,
+BL-11036,2026-01-28,Starter,29,2,Organic search,2026-04-16,Missing integrations
+BL-11037,2026-01-06,Starter,29,1,Events,,
+BL-11038,2026-01-25,Starter,29,1,Outbound sales,2026-04-01,Went out of business
+BL-11039,2026-01-30,Starter,29,1,Outbound sales,,
+BL-11040,2026-01-22,Starter,29,3,Organic search,2026-04-08,Too expensive
+BL-11041,2026-01-18,Starter,29,2,Organic search,2026-02-22,Missing integrations
+BL-11042,2026-01-24,Growth,79,5,Organic search,2026-07-01,Switched to competitor
+BL-11043,2026-01-04,Premium,199,15,Paid ads,2026-05-27,Not using it enough
+BL-11044,2026-01-10,Premium,199,20,Paid ads,,
+BL-11045,2026-01-18,Premium,199,19,Organic search,,
+BL-11046,2026-01-10,Growth,79,5,Referral,,
+BL-11047,2026-01-29,Starter,29,2,Referral,,
+BL-11048,2026-01-23,Growth,79,6,Organic search,,
+BL-11049,2026-01-10,Growth,79,6,Referral,,
+BL-11050,2026-01-11,Starter,29,3,Organic search,2026-07-07,Missing integrations
+BL-11051,2026-01-24,Growth,79,5,Organic search,,
+BL-11052,2026-01-20,Growth,79,3,Referral,2026-05-28,Not using it enough
+BL-11053,2026-01-30,Starter,29,2,Organic search,,
+BL-11054,2026-01-23,Premium,199,13,Referral,,
+BL-11055,2026-01-18,Growth,79,10,Organic search,,
+BL-11056,2026-01-29,Starter,29,2,Organic search,,
+BL-11057,2026-01-01,Growth,79,10,Referral,,
+BL-11058,2026-01-05,Starter,29,1,Referral,,
+BL-11059,2026-01-26,Starter,29,2,Paid ads,2026-02-19,Missing integrations
+BL-11060,2026-01-07,Starter,29,3,Events,,
+BL-11061,2026-01-14,Starter,29,2,Referral,2026-02-24,Went out of business
+BL-11062,2026-01-11,Growth,79,3,Paid ads,2026-06-13,Missing integrations
+BL-11063,2026-01-23,Growth,79,7,Referral,,
+BL-11064,2026-01-18,Premium,199,14,Paid ads,,
+BL-11065,2026-01-26,Growth,79,5,Organic search,,
+BL-11066,2026-01-01,Premium,199,18,Organic search,,
+BL-11067,2026-01-04,Growth,79,3,Organic search,,
+BL-11068,2026-01-13,Starter,29,2,Paid ads,,
+BL-11069,2026-01-28,Growth,79,3,Paid ads,,
+BL-11070,2026-01-25,Starter,29,1,Organic search,,
+BL-11071,2026-01-07,Starter,29,2,Paid ads,2026-05-29,Went out of business
+BL-11072,2026-01-03,Starter,29,1,Paid ads,2026-02-12,Not using it enough
+BL-11073,2026-01-14,Starter,29,1,Paid ads,,
+BL-11074,2026-01-20,Premium,199,10,Paid ads,,
+BL-11075,2026-01-24,Growth,79,6,Paid ads,,
+BL-11076,2026-01-28,Premium,199,22,Referral,,
+BL-11077,2026-01-13,Premium,199,19,Paid ads,2026-02-26,Went out of business
+BL-11078,2026-01-31,Premium,199,13,Organic search,,
+BL-11079,2026-01-09,Premium,199,15,Events,,
+BL-11080,2026-01-31,Starter,29,2,Organic search,,
+BL-11081,2026-01-11,Premium,199,17,Paid ads,,
+BL-11082,2026-01-16,Premium,199,10,Referral,,
+BL-11083,2026-01-16,Growth,79,7,Outbound sales,,
+BL-11084,2026-01-19,Premium,199,15,Organic search,,
+BL-11085,2026-01-17,Starter,29,2,Referral,,
+BL-11086,2026-01-12,Growth,79,3,Paid ads,2026-04-12,Not using it enough
+BL-11087,2026-01-09,Growth,79,8,Organic search,,
+BL-11088,2026-01-02,Growth,79,6,Organic search,,
+BL-11089,2026-01-01,Starter,29,3,Organic search,,
+BL-11090,2026-01-11,Starter,29,1,Referral,,
+BL-11091,2026-01-11,Starter,29,3,Organic search,2026-06-14,Too expensive
+BL-11092,2026-01-27,Starter,29,1,Referral,2026-05-17,Missing integrations
+BL-11093,2026-01-03,Growth,79,4,Organic search,,
+BL-11094,2026-01-03,Starter,29,2,Referral,,
+BL-11095,2026-01-25,Starter,29,2,Organic search,2026-03-22,Missing integrations
+BL-11096,2026-01-08,Starter,29,2,Events,2026-02-08,Switched to competitor
+BL-11097,2026-01-05,Premium,199,24,Outbound sales,,
+BL-11098,2026-01-03,Growth,79,3,Referral,,
+BL-11099,2026-01-13,Growth,79,6,Events,2026-03-21,Not using it enough
+BL-11100,2026-01-17,Starter,29,2,Paid ads,2026-02-07,Switched to competitor
+BL-11101,2026-01-29,Starter,29,2,Organic search,,
+BL-11102,2026-01-13,Starter,29,1,Organic search,,
+BL-11103,2026-01-12,Premium,199,22,Events,,
+BL-11104,2026-01-11,Starter,29,1,Organic search,,
+BL-11105,2026-01-26,Growth,79,6,Paid ads,2026-04-01,Switched to competitor
+BL-11106,2026-01-30,Premium,199,8,Outbound sales,,
+BL-11107,2026-01-03,Starter,29,2,Events,2026-03-25,Missing integrations
+BL-11108,2026-01-15,Starter,29,1,Organic search,,
+BL-11109,2026-01-15,Starter,29,3,Paid ads,2026-04-19,Missing integrations
+BL-11110,2026-01-03,Growth,79,9,Organic search,,
+BL-11111,2026-01-25,Starter,29,2,Organic search,,
+BL-11112,2026-01-21,Growth,79,3,Events,,
+BL-11113,2026-01-20,Starter,29,2,Referral,,
+BL-11114,2026-01-06,Growth,79,9,Referral,,
+BL-11115,2026-01-03,Starter,29,3,Outbound sales,,
+BL-11116,2026-01-30,Premium,199,12,Referral,,
+BL-11117,2026-01-03,Starter,29,2,Paid ads,,
+BL-11118,2026-01-22,Premium,199,18,Paid ads,,
+BL-11119,2026-01-14,Starter,29,3,Referral,,
+BL-11120,2026-01-17,Starter,29,1,Paid ads,,
+BL-11121,2026-01-07,Growth,79,3,Outbound sales,2026-02-10,Missing integrations
+BL-11122,2026-01-03,Starter,29,1,Paid ads,,
+BL-11123,2026-01-14,Starter,29,3,Organic search,2026-05-16,Went out of business
+BL-11124,2026-01-09,Growth,79,10,Referral,,
+BL-11125,2026-01-01,Premium,199,20,Referral,,
+BL-11126,2026-01-15,Growth,79,9,Outbound sales,,
+BL-11127,2026-01-01,Starter,29,3,Referral,,
+BL-11128,2026-01-30,Growth,79,3,Referral,,
+BL-11129,2026-01-22,Growth,79,5,Referral,,
+BL-11130,2026-01-10,Starter,29,1,Referral,,
+BL-11131,2026-01-05,Starter,29,3,Organic search,2026-04-16,Missing integrations
+BL-11132,2026-01-17,Growth,79,8,Organic search,,
+BL-11133,2026-01-12,Starter,29,2,Outbound sales,,
+BL-11134,2026-01-18,Growth,79,8,Referral,,
+BL-11135,2026-01-24,Starter,29,3,Referral,2026-05-17,Too expensive
+BL-11136,2026-01-29,Growth,79,5,Organic search,,
+BL-11137,2026-01-21,Starter,29,3,Paid ads,2026-03-22,Missing integrations
+BL-11138,2026-01-03,Growth,79,10,Events,,
+BL-11139,2026-01-02,Starter,29,2,Organic search,2026-02-11,Switched to competitor
+BL-11140,2026-01-30,Starter,29,2,Paid ads,,
+BL-11141,2026-01-25,Premium,199,13,Paid ads,,
+BL-11142,2026-01-25,Growth,79,3,Paid ads,,
+BL-11143,2026-01-31,Starter,29,2,Referral,,
+BL-11144,2026-01-16,Growth,79,8,Paid ads,,
+BL-11145,2026-01-17,Starter,29,1,Organic search,,
+BL-11146,2026-01-09,Growth,79,9,Referral,,
+BL-11147,2026-01-18,Growth,79,8,Paid ads,,
+BL-11148,2026-01-11,Growth,79,5,Paid ads,,
+BL-11149,2026-01-03,Starter,29,2,Organic search,,
+BL-11150,2026-01-18,Growth,79,7,Outbound sales,,
+BL-11151,2026-01-05,Starter,29,1,Referral,,
+BL-11152,2026-01-24,Starter,29,3,Organic search,2026-03-22,Too expensive
+BL-11153,2026-01-20,Starter,29,3,Referral,,
+BL-11154,2026-01-18,Premium,199,18,Organic search,,
+BL-11155,2026-01-09,Growth,79,10,Paid ads,,
+BL-11156,2026-01-22,Starter,29,2,Organic search,,
+BL-11157,2026-01-29,Starter,29,2,Organic search,2026-04-25,Missing integrations
+BL-11158,2026-01-26,Premium,199,24,Referral,,
+BL-11159,2026-01-22,Starter,29,2,Events,,
+BL-11160,2026-01-31,Starter,29,1,Events,2026-07-19,Missing integrations
+BL-11161,2026-01-24,Starter,29,2,Referral,,
+BL-11162,2026-01-21,Starter,29,3,Events,,
+BL-11163,2026-02-18,Starter,29,1,Paid ads,,
+BL-11164,2026-02-14,Premium,199,17,Organic search,,
+BL-11165,2026-02-24,Premium,199,13,Events,,
+BL-11166,2026-02-25,Growth,79,4,Organic search,,
+BL-11167,2026-02-06,Starter,29,1,Paid ads,,
+BL-11168,2026-02-06,Premium,199,9,Referral,,
+BL-11169,2026-02-23,Growth,79,4,Referral,,
+BL-11170,2026-02-16,Starter,29,3,Paid ads,,
+BL-11171,2026-02-19,Growth,79,9,Paid ads,,
+BL-11172,2026-02-12,Starter,29,2,Paid ads,2026-03-29,Missing integrations
+BL-11173,2026-02-11,Starter,29,2,Referral,2026-04-14,Switched to competitor
+BL-11174,2026-02-19,Growth,79,5,Referral,2026-06-08,Went out of business
+BL-11175,2026-02-23,Starter,29,2,Referral,,
+BL-11176,2026-02-12,Growth,79,3,Organic search,,
+BL-11177,2026-02-02,Premium,199,23,Paid ads,2026-07-04,Switched to competitor
+BL-11178,2026-02-01,Growth,79,6,Organic search,,
+BL-11179,2026-02-26,Starter,29,3,Referral,,
+BL-11180,2026-02-17,Growth,79,4,Paid ads,,
+BL-11181,2026-02-25,Growth,79,6,Organic search,,
+BL-11182,2026-02-14,Starter,29,1,Paid ads,,
+BL-11183,2026-02-26,Starter,29,1,Paid ads,,
+BL-11184,2026-02-24,Premium,199,19,Referral,,
+BL-11185,2026-02-17,Starter,29,1,Paid ads,,
+BL-11186,2026-02-14,Starter,29,2,Events,,
+BL-11187,2026-02-09,Growth,79,4,Events,,
+BL-11188,2026-02-18,Starter,29,3,Organic search,,
+BL-11189,2026-02-03,Growth,79,8,Outbound sales,,
+BL-11190,2026-02-10,Starter,29,1,Referral,,
+BL-11191,2026-02-26,Starter,29,1,Organic search,,
+BL-11192,2026-02-14,Growth,79,10,Organic search,,
+BL-11193,2026-02-10,Growth,79,8,Organic search,,
+BL-11194,2026-02-19,Starter,29,1,Organic search,,
+BL-11195,2026-02-19,Premium,199,17,Organic search,,
+BL-11196,2026-02-23,Starter,29,3,Paid ads,2026-03-20,Missing integrations
+BL-11197,2026-02-11,Starter,29,3,Referral,,
+BL-11198,2026-02-08,Premium,199,17,Referral,,
+BL-11199,2026-02-15,Premium,199,12,Organic search,,
+BL-11200,2026-02-21,Starter,29,3,Organic search,,
+BL-11201,2026-02-07,Starter,29,2,Organic search,2026-03-02,Not using it enough
+BL-11202,2026-02-27,Premium,199,23,Referral,,
+BL-11203,2026-02-22,Growth,79,8,Paid ads,,
+BL-11204,2026-02-11,Starter,29,1,Organic search,2026-03-05,Missing integrations
+BL-11205,2026-02-07,Growth,79,5,Outbound sales,,
+BL-11206,2026-02-27,Starter,29,3,Referral,,
+BL-11207,2026-02-19,Starter,29,3,Paid ads,2026-07-31,Switched to competitor
+BL-11208,2026-02-25,Growth,79,10,Paid ads,2026-03-11,Missing integrations
+BL-11209,2026-02-03,Growth,79,10,Outbound sales,,
+BL-11210,2026-02-09,Premium,199,17,Organic search,,
+BL-11211,2026-02-08,Starter,29,2,Organic search,2026-04-02,Went out of business
+BL-11212,2026-02-27,Premium,199,25,Organic search,,
+BL-11213,2026-02-16,Growth,79,6,Paid ads,,
+BL-11214,2026-02-21,Growth,79,6,Organic search,2026-03-14,Missing integrations
+BL-11215,2026-02-01,Growth,79,4,Outbound sales,,
+BL-11216,2026-02-06,Premium,199,19,Organic search,,
+BL-11217,2026-02-28,Premium,199,8,Events,,
+BL-11218,2026-02-17,Growth,79,10,Referral,,
+BL-11219,2026-02-18,Starter,29,2,Events,,
+BL-11220,2026-02-17,Starter,29,3,Referral,,
+BL-11221,2026-02-26,Growth,79,9,Referral,,
+BL-11222,2026-02-22,Premium,199,23,Organic search,,
+BL-11223,2026-02-01,Starter,29,3,Paid ads,,
+BL-11224,2026-02-20,Starter,29,3,Events,,
+BL-11225,2026-02-02,Starter,29,3,Paid ads,,
+BL-11226,2026-02-27,Premium,199,20,Paid ads,,
+BL-11227,2026-02-14,Growth,79,3,Paid ads,2026-03-10,Too expensive
+BL-11228,2026-02-17,Growth,79,4,Events,,
+BL-11229,2026-02-08,Starter,29,1,Events,,
+BL-11230,2026-02-23,Growth,79,7,Paid ads,,
+BL-11231,2026-02-11,Premium,199,16,Organic search,2026-07-29,Too expensive
+BL-11232,2026-02-18,Growth,79,4,Referral,,
+BL-11233,2026-02-28,Growth,79,4,Paid ads,2026-04-07,Not using it enough
+BL-11234,2026-02-27,Starter,29,3,Paid ads,2026-05-17,Not using it enough
+BL-11235,2026-02-27,Growth,79,6,Paid ads,,
+BL-11236,2026-02-19,Starter,29,2,Organic search,,
+BL-11237,2026-02-04,Growth,79,9,Referral,,
+BL-11238,2026-02-23,Premium,199,9,Organic search,,
+BL-11239,2026-02-01,Starter,29,3,Organic search,,
+BL-11240,2026-02-04,Starter,29,2,Paid ads,,
+BL-11241,2026-02-12,Growth,79,6,Organic search,,
+BL-11242,2026-02-06,Starter,29,1,Referral,,
+BL-11243,2026-02-06,Starter,29,2,Organic search,,
+BL-11244,2026-02-28,Starter,29,2,Organic search,,
+BL-11245,2026-02-13,Growth,79,6,Paid ads,,
+BL-11246,2026-02-28,Starter,29,3,Organic search,,
+BL-11247,2026-02-08,Premium,199,25,Organic search,,
+BL-11248,2026-02-11,Starter,29,3,Outbound sales,,
+BL-11249,2026-02-23,Growth,79,7,Referral,,
+BL-11250,2026-02-08,Starter,29,2,Paid ads,2026-03-11,Missing integrations
+BL-11251,2026-02-16,Growth,79,6,Paid ads,,
+BL-11252,2026-02-14,Premium,199,25,Organic search,,
+BL-11253,2026-02-04,Growth,79,3,Organic search,,
+BL-11254,2026-02-08,Premium,199,11,Organic search,,
+BL-11255,2026-02-06,Growth,79,3,Organic search,,
+BL-11256,2026-02-19,Growth,79,7,Organic search,2026-03-23,Too expensive
+BL-11257,2026-02-23,Starter,29,1,Referral,2026-03-04,Went out of business
+BL-11258,2026-02-07,Growth,79,5,Paid ads,2026-05-06,Missing integrations
+BL-11259,2026-02-15,Starter,29,1,Organic search,,
+BL-11260,2026-02-10,Growth,79,9,Events,2026-07-12,Missing integrations
+BL-11261,2026-02-14,Starter,29,1,Events,2026-03-06,Missing integrations
+BL-11262,2026-02-08,Starter,29,3,Organic search,,
+BL-11263,2026-02-19,Premium,199,18,Events,,
+BL-11264,2026-02-26,Starter,29,2,Paid ads,,
+BL-11265,2026-02-03,Growth,79,4,Referral,,
+BL-11266,2026-02-21,Growth,79,5,Referral,,
+BL-11267,2026-02-03,Premium,199,15,Paid ads,,
+BL-11268,2026-02-16,Premium,199,14,Organic search,,
+BL-11269,2026-02-03,Starter,29,3,Paid ads,,
+BL-11270,2026-02-28,Growth,79,3,Paid ads,,
+BL-11271,2026-02-15,Growth,79,8,Events,2026-06-05,Went out of business
+BL-11272,2026-02-26,Starter,29,3,Paid ads,2026-06-27,Missing integrations
+BL-11273,2026-02-10,Growth,79,10,Paid ads,,
+BL-11274,2026-02-02,Starter,29,3,Referral,2026-04-20,Missing integrations
+BL-11275,2026-02-13,Growth,79,8,Events,,
+BL-11276,2026-02-26,Starter,29,2,Referral,,
+BL-11277,2026-02-18,Growth,79,3,Paid ads,2026-04-07,Missing integrations
+BL-11278,2026-02-15,Growth,79,8,Paid ads,2026-04-20,Not using it enough
+BL-11279,2026-02-17,Premium,199,13,Events,,
+BL-11280,2026-02-17,Growth,79,3,Events,,
+BL-11281,2026-02-07,Premium,199,20,Organic search,,
+BL-11282,2026-02-22,Starter,29,2,Referral,,
+BL-11283,2026-02-25,Starter,29,3,Events,,
+BL-11284,2026-02-02,Starter,29,2,Referral,,
+BL-11285,2026-02-13,Premium,199,15,Organic search,,
+BL-11286,2026-02-16,Growth,79,9,Paid ads,,
+BL-11287,2026-02-08,Premium,199,11,Organic search,,
+BL-11288,2026-02-27,Premium,199,9,Referral,,
+BL-11289,2026-02-25,Starter,29,2,Organic search,,
+BL-11290,2026-02-03,Premium,199,11,Events,,
+BL-11291,2026-02-03,Premium,199,14,Organic search,,
+BL-11292,2026-02-03,Starter,29,3,Organic search,,
+BL-11293,2026-02-24,Premium,199,24,Paid ads,2026-04-06,Switched to competitor
+BL-11294,2026-02-19,Starter,29,1,Events,,
+BL-11295,2026-02-09,Growth,79,7,Paid ads,,
+BL-11296,2026-02-20,Growth,79,8,Referral,,
+BL-11297,2026-02-18,Growth,79,7,Organic search,,
+BL-11298,2026-02-24,Starter,29,1,Organic search,,
+BL-11299,2026-02-02,Starter,29,3,Organic search,,
+BL-11300,2026-02-26,Starter,29,2,Organic search,,
+BL-11301,2026-02-14,Starter,29,1,Paid ads,2026-06-29,Missing integrations
+BL-11302,2026-02-03,Starter,29,1,Events,,
+BL-11303,2026-02-11,Growth,79,8,Organic search,,
+BL-11304,2026-02-21,Growth,79,5,Paid ads,,
+BL-11305,2026-02-26,Starter,29,3,Paid ads,,
+BL-11306,2026-02-14,Growth,79,3,Paid ads,,
+BL-11307,2026-02-27,Growth,79,3,Organic search,,
+BL-11308,2026-02-15,Premium,199,16,Paid ads,,
+BL-11309,2026-02-13,Growth,79,7,Paid ads,,
+BL-11310,2026-02-17,Premium,199,17,Organic search,,
+BL-11311,2026-02-25,Growth,79,7,Organic search,,
+BL-11312,2026-02-08,Premium,199,17,Events,,
+BL-11313,2026-02-18,Growth,79,10,Organic search,,
+BL-11314,2026-02-18,Starter,29,3,Organic search,,
+BL-11315,2026-02-22,Premium,199,25,Paid ads,,
+BL-11316,2026-02-05,Premium,199,21,Organic search,,
+BL-11317,2026-02-09,Growth,79,4,Referral,,
+BL-11318,2026-02-14,Starter,29,1,Referral,,
+BL-11319,2026-02-09,Premium,199,14,Paid ads,,
+BL-11320,2026-02-28,Starter,29,1,Events,2026-06-22,Not using it enough
+BL-11321,2026-02-13,Starter,29,1,Referral,,
+BL-11322,2026-02-27,Starter,29,1,Paid ads,2026-03-03,Missing integrations
+BL-11323,2026-02-03,Starter,29,2,Paid ads,2026-04-24,Missing integrations
+BL-11324,2026-02-28,Growth,79,6,Paid ads,2026-07-12,Missing integrations
+BL-11325,2026-02-16,Starter,29,2,Organic search,,
+BL-11326,2026-02-22,Starter,29,1,Events,,
+BL-11327,2026-02-02,Premium,199,13,Outbound sales,,
+BL-11328,2026-02-07,Growth,79,6,Organic search,,
+BL-11329,2026-02-13,Starter,29,1,Referral,,
+BL-11330,2026-02-06,Growth,79,3,Organic search,,
+BL-11331,2026-02-12,Growth,79,9,Paid ads,,
+BL-11332,2026-02-28,Starter,29,3,Outbound sales,,
+BL-11333,2026-02-08,Starter,29,2,Outbound sales,,
+BL-11334,2026-02-22,Growth,79,5,Paid ads,,
+BL-11335,2026-02-04,Growth,79,6,Events,,
+BL-11336,2026-02-15,Growth,79,6,Paid ads,,
+BL-11337,2026-02-11,Growth,79,9,Paid ads,2026-03-08,Switched to competitor
+BL-11338,2026-02-16,Starter,29,3,Paid ads,,
+BL-11339,2026-02-16,Growth,79,6,Referral,2026-07-25,Missing integrations
+BL-11340,2026-02-27,Growth,79,5,Organic search,,
+BL-11341,2026-02-11,Growth,79,10,Organic search,,
+BL-11342,2026-02-19,Premium,199,12,Organic search,,
+BL-11343,2026-02-14,Growth,79,7,Organic search,,
+BL-11344,2026-02-23,Growth,79,6,Outbound sales,,
+BL-11345,2026-02-20,Starter,29,2,Organic search,,
+BL-11346,2026-02-26,Growth,79,3,Paid ads,,
+BL-11347,2026-02-25,Starter,29,3,Organic search,,
+BL-11348,2026-03-16,Growth,79,10,Outbound sales,,
+BL-11349,2026-03-27,Growth,79,5,Organic search,,
+BL-11350,2026-03-01,Growth,79,9,Paid ads,,
+BL-11351,2026-03-28,Premium,199,19,Paid ads,,
+BL-11352,2026-03-06,Starter,29,2,Paid ads,,
+BL-11353,2026-03-15,Starter,29,3,Paid ads,,
+BL-11354,2026-03-22,Starter,29,3,Outbound sales,,
+BL-11355,2026-03-29,Premium,199,11,Paid ads,,
+BL-11356,2026-03-30,Growth,79,10,Referral,,
+BL-11357,2026-03-23,Premium,199,15,Organic search,,
+BL-11358,2026-03-23,Premium,199,20,Organic search,,
+BL-11359,2026-03-01,Premium,199,18,Paid ads,,
+BL-11360,2026-03-17,Starter,29,3,Paid ads,2026-04-27,Missing integrations
+BL-11361,2026-03-02,Growth,79,6,Referral,,
+BL-11362,2026-03-10,Premium,199,10,Organic search,,
+BL-11363,2026-03-29,Growth,79,6,Referral,,
+BL-11364,2026-03-02,Starter,29,1,Events,,
+BL-11365,2026-03-26,Starter,29,1,Outbound sales,2026-04-12,Missing integrations
+BL-11366,2026-03-04,Starter,29,3,Paid ads,2026-06-24,Not using it enough
+BL-11367,2026-03-12,Growth,79,5,Organic search,,
+BL-11368,2026-03-18,Premium,199,21,Outbound sales,,
+BL-11369,2026-03-09,Growth,79,7,Paid ads,,
+BL-11370,2026-03-21,Premium,199,18,Organic search,,
+BL-11371,2026-03-17,Premium,199,12,Organic search,,
+BL-11372,2026-03-30,Premium,199,8,Organic search,,
+BL-11373,2026-03-31,Growth,79,6,Organic search,,
+BL-11374,2026-03-01,Premium,199,18,Organic search,,
+BL-11375,2026-03-10,Starter,29,2,Organic search,,
+BL-11376,2026-03-28,Growth,79,6,Referral,,
+BL-11377,2026-03-05,Starter,29,2,Paid ads,,
+BL-11378,2026-03-07,Premium,199,13,Organic search,,
+BL-11379,2026-03-29,Starter,29,3,Paid ads,2026-04-10,Too expensive
+BL-11380,2026-03-29,Starter,29,1,Paid ads,,
+BL-11381,2026-03-25,Starter,29,2,Paid ads,,
+BL-11382,2026-03-09,Starter,29,3,Referral,,
+BL-11383,2026-03-05,Growth,79,4,Organic search,,
+BL-11384,2026-03-13,Growth,79,3,Paid ads,,
+BL-11385,2026-03-07,Starter,29,2,Paid ads,,
+BL-11386,2026-03-11,Premium,199,13,Outbound sales,,
+BL-11387,2026-03-24,Premium,199,21,Outbound sales,,
+BL-11388,2026-03-06,Growth,79,8,Organic search,,
+BL-11389,2026-03-10,Starter,29,2,Paid ads,,
+BL-11390,2026-03-10,Starter,29,1,Events,,
+BL-11391,2026-03-24,Growth,79,4,Paid ads,,
+BL-11392,2026-03-03,Starter,29,1,Organic search,2026-04-08,Too expensive
+BL-11393,2026-03-30,Growth,79,10,Paid ads,,
+BL-11394,2026-03-17,Premium,199,15,Outbound sales,,
+BL-11395,2026-03-24,Starter,29,1,Paid ads,,
+BL-11396,2026-03-29,Growth,79,10,Outbound sales,,
+BL-11397,2026-03-12,Growth,79,8,Paid ads,,
+BL-11398,2026-03-25,Growth,79,3,Outbound sales,,
+BL-11399,2026-03-19,Premium,199,18,Events,,
+BL-11400,2026-03-28,Growth,79,4,Events,2026-04-05,Switched to competitor
+BL-11401,2026-03-31,Starter,29,3,Outbound sales,,
+BL-11402,2026-03-02,Premium,199,14,Paid ads,,
+BL-11403,2026-03-04,Growth,79,5,Paid ads,,
+BL-11404,2026-03-31,Premium,199,22,Outbound sales,,
+BL-11405,2026-03-13,Growth,79,9,Organic search,,
+BL-11406,2026-03-24,Starter,29,3,Referral,,
+BL-11407,2026-03-14,Starter,29,2,Paid ads,,
+BL-11408,2026-03-04,Premium,199,12,Paid ads,,
+BL-11409,2026-03-05,Growth,79,8,Paid ads,,
+BL-11410,2026-03-27,Starter,29,3,Organic search,,
+BL-11411,2026-03-24,Growth,79,3,Events,,
+BL-11412,2026-03-01,Growth,79,4,Referral,,
+BL-11413,2026-03-13,Growth,79,7,Paid ads,,
+BL-11414,2026-03-05,Growth,79,10,Organic search,,
+BL-11415,2026-03-20,Growth,79,3,Organic search,,
+BL-11416,2026-03-28,Starter,29,2,Organic search,,
+BL-11417,2026-03-21,Starter,29,3,Events,2026-04-23,Switched to competitor
+BL-11418,2026-03-04,Starter,29,1,Organic search,,
+BL-11419,2026-03-29,Growth,79,7,Referral,,
+BL-11420,2026-03-31,Starter,29,1,Events,,
+BL-11421,2026-03-02,Starter,29,1,Organic search,2026-06-01,Switched to competitor
+BL-11422,2026-03-08,Growth,79,4,Referral,,
+BL-11423,2026-03-04,Starter,29,3,Organic search,2026-07-24,Missing integrations
+BL-11424,2026-03-03,Starter,29,1,Organic search,,
+BL-11425,2026-03-27,Starter,29,2,Outbound sales,,
+BL-11426,2026-03-01,Starter,29,1,Paid ads,,
+BL-11427,2026-03-09,Starter,29,2,Referral,2026-04-04,Too expensive
+BL-11428,2026-03-26,Starter,29,1,Outbound sales,,
+BL-11429,2026-03-14,Premium,199,12,Events,,
+BL-11430,2026-03-09,Growth,79,9,Organic search,,
+BL-11431,2026-03-22,Starter,29,2,Paid ads,2026-04-09,Missing integrations
+BL-11432,2026-03-08,Growth,79,4,Organic search,,
+BL-11433,2026-03-22,Growth,79,4,Referral,,
+BL-11434,2026-03-20,Growth,79,10,Paid ads,,
+BL-11435,2026-03-19,Growth,79,10,Organic search,,
+BL-11436,2026-03-04,Starter,29,1,Referral,,
+BL-11437,2026-03-11,Starter,29,2,Organic search,,
+BL-11438,2026-03-20,Growth,79,10,Outbound sales,,
+BL-11439,2026-03-05,Premium,199,8,Outbound sales,,
+BL-11440,2026-03-27,Starter,29,1,Referral,,
+BL-11441,2026-03-18,Premium,199,10,Outbound sales,,
+BL-11442,2026-03-15,Premium,199,12,Paid ads,2026-07-27,Too expensive
+BL-11443,2026-03-30,Growth,79,3,Outbound sales,,
+BL-11444,2026-03-25,Starter,29,1,Organic search,,
+BL-11445,2026-03-17,Growth,79,8,Referral,2026-05-06,Missing integrations
+BL-11446,2026-03-14,Starter,29,2,Paid ads,,
+BL-11447,2026-03-13,Growth,79,4,Organic search,,
+BL-11448,2026-03-06,Premium,199,21,Organic search,,
+BL-11449,2026-03-16,Premium,199,9,Outbound sales,,
+BL-11450,2026-03-04,Starter,29,2,Paid ads,,
+BL-11451,2026-03-18,Growth,79,6,Events,,
+BL-11452,2026-03-21,Premium,199,20,Paid ads,,
+BL-11453,2026-03-13,Starter,29,3,Paid ads,2026-07-15,Missing integrations
+BL-11454,2026-03-05,Starter,29,3,Referral,,
+BL-11455,2026-03-09,Starter,29,3,Paid ads,2026-05-31,Too expensive
+BL-11456,2026-03-18,Growth,79,9,Organic search,,
+BL-11457,2026-03-25,Starter,29,3,Referral,,
+BL-11458,2026-03-27,Starter,29,1,Organic search,,
+BL-11459,2026-03-27,Growth,79,6,Events,,
+BL-11460,2026-03-02,Starter,29,2,Outbound sales,,
+BL-11461,2026-03-31,Premium,199,16,Referral,,
+BL-11462,2026-03-23,Growth,79,7,Events,,
+BL-11463,2026-03-30,Growth,79,4,Events,,
+BL-11464,2026-03-31,Growth,79,3,Paid ads,,
+BL-11465,2026-03-04,Starter,29,1,Paid ads,,
+BL-11466,2026-03-18,Growth,79,6,Paid ads,,
+BL-11467,2026-03-23,Growth,79,4,Paid ads,,
+BL-11468,2026-03-02,Growth,79,10,Paid ads,,
+BL-11469,2026-03-02,Starter,29,1,Paid ads,,
+BL-11470,2026-03-23,Starter,29,3,Referral,,
+BL-11471,2026-03-20,Growth,79,7,Organic search,,
+BL-11472,2026-03-22,Premium,199,16,Outbound sales,,
+BL-11473,2026-03-09,Starter,29,1,Paid ads,2026-04-26,Went out of business
+BL-11474,2026-03-16,Starter,29,2,Events,,
+BL-11475,2026-03-26,Starter,29,3,Organic search,2026-05-05,Missing integrations
+BL-11476,2026-03-13,Growth,79,9,Organic search,,
+BL-11477,2026-03-11,Starter,29,3,Referral,,
+BL-11478,2026-03-06,Starter,29,1,Organic search,,
+BL-11479,2026-03-13,Growth,79,5,Referral,,
+BL-11480,2026-03-12,Growth,79,7,Organic search,,
+BL-11481,2026-03-16,Premium,199,24,Organic search,,
+BL-11482,2026-03-29,Starter,29,2,Paid ads,2026-06-26,Missing integrations
+BL-11483,2026-03-26,Starter,29,2,Paid ads,,
+BL-11484,2026-03-09,Starter,29,1,Organic search,,
+BL-11485,2026-03-18,Growth,79,3,Events,,
+BL-11486,2026-03-05,Premium,199,11,Organic search,,
+BL-11487,2026-03-09,Growth,79,3,Outbound sales,,
+BL-11488,2026-03-28,Growth,79,6,Paid ads,,
+BL-11489,2026-03-18,Premium,199,23,Organic search,,
+BL-11490,2026-03-08,Growth,79,7,Paid ads,,
+BL-11491,2026-03-22,Premium,199,13,Paid ads,2026-07-18,Switched to competitor
+BL-11492,2026-03-13,Premium,199,15,Paid ads,,
+BL-11493,2026-03-11,Premium,199,25,Outbound sales,,
+BL-11494,2026-03-28,Premium,199,11,Organic search,,
+BL-11495,2026-03-12,Premium,199,13,Events,,
+BL-11496,2026-03-27,Starter,29,3,Paid ads,,
+BL-11497,2026-03-21,Growth,79,8,Organic search,,
+BL-11498,2026-03-24,Growth,79,9,Events,,
+BL-11499,2026-03-23,Starter,29,3,Events,2026-04-11,Missing integrations
+BL-11500,2026-03-04,Growth,79,7,Events,,
+BL-11501,2026-03-18,Premium,199,20,Outbound sales,,
+BL-11502,2026-03-17,Starter,29,1,Referral,,
+BL-11503,2026-03-30,Growth,79,5,Organic search,,
+BL-11504,2026-03-30,Starter,29,1,Paid ads,2026-07-08,Missing integrations
+BL-11505,2026-03-17,Starter,29,2,Organic search,2026-07-27,Too expensive
+BL-11506,2026-03-26,Growth,79,10,Paid ads,,
+BL-11507,2026-03-02,Starter,29,3,Organic search,,
+BL-11508,2026-03-02,Starter,29,2,Paid ads,,
+BL-11509,2026-03-19,Starter,29,2,Referral,,
+BL-11510,2026-03-13,Starter,29,1,Events,2026-04-27,Switched to competitor
+BL-11511,2026-03-19,Premium,199,20,Outbound sales,,
+BL-11512,2026-03-14,Premium,199,16,Paid ads,2026-05-21,Too expensive
+BL-11513,2026-03-23,Starter,29,1,Events,,
+BL-11514,2026-03-30,Starter,29,3,Paid ads,2026-06-20,Missing integrations
+BL-11515,2026-03-14,Growth,79,9,Paid ads,,
+BL-11516,2026-03-20,Growth,79,10,Organic search,,
+BL-11517,2026-03-17,Growth,79,10,Organic search,,
+BL-11518,2026-03-19,Starter,29,2,Events,2026-05-20,Missing integrations
+BL-11519,2026-03-14,Starter,29,3,Organic search,,
+BL-11520,2026-03-01,Premium,199,17,Organic search,2026-06-29,Missing integrations
+BL-11521,2026-03-26,Premium,199,22,Outbound sales,,
+BL-11522,2026-03-24,Starter,29,1,Organic search,,
+BL-11523,2026-03-05,Growth,79,7,Paid ads,,
+BL-11524,2026-03-16,Starter,29,2,Paid ads,2026-05-02,Switched to competitor
+BL-11525,2026-03-09,Premium,199,19,Outbound sales,,
+BL-11526,2026-03-11,Growth,79,9,Events,,
+BL-11527,2026-03-23,Starter,29,3,Events,2026-04-24,Missing integrations
+BL-11528,2026-03-23,Growth,79,8,Organic search,,
+BL-11529,2026-03-06,Premium,199,24,Referral,,
+BL-11530,2026-03-17,Starter,29,3,Organic search,,
+BL-11531,2026-03-14,Starter,29,1,Organic search,,
+BL-11532,2026-03-12,Growth,79,3,Organic search,,
+BL-11533,2026-04-22,Premium,199,10,Outbound sales,,
+BL-11534,2026-04-28,Starter,29,2,Outbound sales,2026-05-19,Missing integrations
+BL-11535,2026-04-26,Starter,29,2,Referral,2026-07-16,Missing integrations
+BL-11536,2026-04-03,Growth,79,7,Outbound sales,,
+BL-11537,2026-04-15,Starter,29,2,Paid ads,,
+BL-11538,2026-04-16,Starter,29,1,Organic search,,
+BL-11539,2026-04-16,Growth,79,6,Organic search,,
+BL-11540,2026-04-09,Growth,79,8,Organic search,,
+BL-11541,2026-04-15,Starter,29,2,Organic search,,
+BL-11542,2026-04-27,Starter,29,1,Paid ads,,
+BL-11543,2026-04-14,Growth,79,10,Organic search,,
+BL-11544,2026-04-17,Premium,199,14,Outbound sales,,
+BL-11545,2026-04-21,Premium,199,17,Paid ads,,
+BL-11546,2026-04-09,Starter,29,3,Referral,,
+BL-11547,2026-04-07,Starter,29,3,Referral,,
+BL-11548,2026-04-04,Starter,29,1,Paid ads,,
+BL-11549,2026-04-04,Growth,79,4,Events,,
+BL-11550,2026-04-05,Growth,79,8,Paid ads,,
+BL-11551,2026-04-21,Growth,79,3,Organic search,,
+BL-11552,2026-04-03,Premium,199,13,Organic search,,
+BL-11553,2026-04-29,Premium,199,19,Paid ads,,
+BL-11554,2026-04-03,Premium,199,18,Outbound sales,,
+BL-11555,2026-04-21,Premium,199,16,Outbound sales,,
+BL-11556,2026-04-04,Starter,29,2,Events,,
+BL-11557,2026-04-19,Premium,199,19,Paid ads,,
+BL-11558,2026-04-10,Starter,29,3,Outbound sales,,
+BL-11559,2026-04-05,Starter,29,1,Organic search,,
+BL-11560,2026-04-18,Growth,79,7,Organic search,,
+BL-11561,2026-04-29,Starter,29,1,Paid ads,,
+BL-11562,2026-04-05,Starter,29,1,Paid ads,2026-06-02,Missing integrations
+BL-11563,2026-04-01,Growth,79,3,Outbound sales,,
+BL-11564,2026-04-23,Starter,29,2,Paid ads,2026-06-23,Not using it enough
+BL-11565,2026-04-23,Premium,199,12,Paid ads,,
+BL-11566,2026-04-12,Starter,29,1,Paid ads,2026-05-13,Missing integrations
+BL-11567,2026-04-06,Starter,29,2,Events,,
+BL-11568,2026-04-13,Starter,29,2,Organic search,,
+BL-11569,2026-04-02,Growth,79,5,Organic search,,
+BL-11570,2026-04-04,Starter,29,1,Referral,2026-05-26,Missing integrations
+BL-11571,2026-04-14,Starter,29,3,Events,2026-05-08,Missing integrations
+BL-11572,2026-04-30,Growth,79,9,Paid ads,,
+BL-11573,2026-04-08,Starter,29,1,Referral,2026-06-29,Too expensive
+BL-11574,2026-04-15,Premium,199,18,Outbound sales,,
+BL-11575,2026-04-28,Growth,79,5,Events,,
+BL-11576,2026-04-27,Starter,29,1,Organic search,,
+BL-11577,2026-04-03,Starter,29,2,Paid ads,2026-07-20,Missing integrations
+BL-11578,2026-04-26,Premium,199,19,Organic search,,
+BL-11579,2026-04-26,Premium,199,13,Organic search,,
+BL-11580,2026-04-01,Growth,79,8,Referral,,
+BL-11581,2026-04-18,Starter,29,3,Referral,,
+BL-11582,2026-04-23,Growth,79,4,Referral,,
+BL-11583,2026-04-16,Growth,79,6,Outbound sales,,
+BL-11584,2026-04-06,Premium,199,24,Referral,,
+BL-11585,2026-04-06,Starter,29,3,Paid ads,2026-07-18,Missing integrations
+BL-11586,2026-04-30,Starter,29,1,Organic search,,
+BL-11587,2026-04-21,Starter,29,1,Outbound sales,,
+BL-11588,2026-04-12,Starter,29,3,Outbound sales,2026-07-05,Switched to competitor
+BL-11589,2026-04-21,Growth,79,6,Organic search,,
+BL-11590,2026-04-15,Premium,199,23,Organic search,,
+BL-11591,2026-04-29,Starter,29,1,Organic search,,
+BL-11592,2026-04-27,Starter,29,1,Organic search,,
+BL-11593,2026-04-29,Growth,79,4,Referral,,
+BL-11594,2026-04-03,Growth,79,9,Outbound sales,,
+BL-11595,2026-04-02,Starter,29,1,Events,,
+BL-11596,2026-04-24,Starter,29,3,Organic search,,
+BL-11597,2026-04-07,Growth,79,4,Events,2026-06-02,Too expensive
+BL-11598,2026-04-27,Growth,79,9,Referral,,
+BL-11599,2026-04-23,Premium,199,20,Referral,,
+BL-11600,2026-04-10,Starter,29,2,Referral,,
+BL-11601,2026-04-25,Starter,29,1,Referral,,
+BL-11602,2026-04-07,Growth,79,5,Organic search,,
+BL-11603,2026-04-09,Starter,29,1,Outbound sales,,
+BL-11604,2026-04-11,Premium,199,16,Paid ads,,
+BL-11605,2026-04-24,Premium,199,23,Organic search,,
+BL-11606,2026-04-21,Growth,79,6,Referral,,
+BL-11607,2026-04-08,Growth,79,6,Referral,,
+BL-11608,2026-04-15,Premium,199,13,Organic search,,
+BL-11609,2026-04-27,Starter,29,1,Outbound sales,,
+BL-11610,2026-04-13,Premium,199,8,Paid ads,,
+BL-11611,2026-04-19,Growth,79,7,Outbound sales,,
+BL-11612,2026-04-24,Growth,79,8,Outbound sales,,
+BL-11613,2026-04-13,Growth,79,9,Events,,
+BL-11614,2026-04-09,Starter,29,1,Organic search,,
+BL-11615,2026-04-30,Premium,199,17,Paid ads,,
+BL-11616,2026-04-12,Starter,29,3,Paid ads,,
+BL-11617,2026-04-28,Premium,199,16,Organic search,,
+BL-11618,2026-04-30,Starter,29,2,Referral,,
+BL-11619,2026-04-06,Starter,29,2,Paid ads,,
+BL-11620,2026-04-19,Growth,79,9,Organic search,,
+BL-11621,2026-04-18,Growth,79,4,Organic search,,
+BL-11622,2026-04-24,Premium,199,25,Organic search,,
+BL-11623,2026-04-22,Starter,29,2,Events,,
+BL-11624,2026-04-22,Growth,79,10,Organic search,,
+BL-11625,2026-04-01,Growth,79,9,Events,,
+BL-11626,2026-04-19,Starter,29,2,Referral,,
+BL-11627,2026-04-21,Starter,29,1,Outbound sales,,
+BL-11628,2026-04-01,Starter,29,2,Paid ads,,
+BL-11629,2026-04-05,Premium,199,10,Organic search,,
+BL-11630,2026-04-10,Starter,29,1,Organic search,,
+BL-11631,2026-04-21,Growth,79,4,Paid ads,2026-07-04,Missing integrations
+BL-11632,2026-04-05,Growth,79,9,Referral,,
+BL-11633,2026-04-26,Growth,79,6,Events,,
+BL-11634,2026-04-07,Premium,199,15,Paid ads,,
+BL-11635,2026-04-29,Starter,29,3,Paid ads,,
+BL-11636,2026-04-26,Growth,79,6,Events,,
+BL-11637,2026-04-16,Growth,79,9,Outbound sales,,
+BL-11638,2026-04-26,Starter,29,1,Paid ads,,
+BL-11639,2026-04-04,Starter,29,1,Organic search,,
+BL-11640,2026-04-18,Growth,79,5,Events,,
+BL-11641,2026-04-25,Growth,79,7,Outbound sales,,
+BL-11642,2026-04-05,Starter,29,1,Organic search,,
+BL-11643,2026-04-23,Starter,29,3,Organic search,2026-05-04,Switched to competitor
+BL-11644,2026-04-12,Starter,29,3,Outbound sales,,
+BL-11645,2026-04-28,Growth,79,5,Paid ads,,
+BL-11646,2026-04-11,Premium,199,14,Paid ads,,
+BL-11647,2026-04-28,Growth,79,6,Paid ads,,
+BL-11648,2026-04-04,Growth,79,6,Referral,2026-05-22,Too expensive
+BL-11649,2026-04-25,Premium,199,11,Outbound sales,,
+BL-11650,2026-04-13,Starter,29,3,Referral,,
+BL-11651,2026-04-12,Premium,199,20,Referral,,
+BL-11652,2026-04-26,Starter,29,1,Paid ads,,
+BL-11653,2026-04-19,Growth,79,8,Organic search,,
+BL-11654,2026-04-07,Growth,79,8,Referral,,
+BL-11655,2026-04-01,Premium,199,16,Events,,
+BL-11656,2026-04-05,Premium,199,10,Referral,,
+BL-11657,2026-04-20,Growth,79,9,Outbound sales,,
+BL-11658,2026-04-03,Premium,199,13,Referral,,
+BL-11659,2026-04-15,Premium,199,20,Organic search,,
+BL-11660,2026-04-16,Premium,199,25,Paid ads,,
+BL-11661,2026-04-30,Growth,79,7,Paid ads,,
+BL-11662,2026-04-17,Starter,29,3,Organic search,,
+BL-11663,2026-04-19,Starter,29,1,Organic search,2026-06-12,Missing integrations
+BL-11664,2026-04-19,Starter,29,3,Outbound sales,,
+BL-11665,2026-04-18,Starter,29,2,Referral,,
+BL-11666,2026-04-19,Starter,29,2,Paid ads,,
+BL-11667,2026-04-23,Starter,29,1,Referral,2026-07-08,Missing integrations
+BL-11668,2026-04-02,Growth,79,9,Referral,,
+BL-11669,2026-04-21,Starter,29,3,Organic search,,
+BL-11670,2026-04-19,Starter,29,2,Paid ads,,
+BL-11671,2026-04-07,Starter,29,2,Referral,,
+BL-11672,2026-04-18,Premium,199,18,Paid ads,,
+BL-11673,2026-04-25,Starter,29,2,Outbound sales,,
+BL-11674,2026-04-26,Growth,79,7,Paid ads,,
+BL-11675,2026-04-23,Growth,79,7,Organic search,,
+BL-11676,2026-04-17,Premium,199,25,Organic search,,
+BL-11677,2026-04-24,Starter,29,1,Paid ads,,
+BL-11678,2026-04-09,Growth,79,4,Events,2026-07-29,Not using it enough
+BL-11679,2026-04-06,Starter,29,1,Organic search,,
+BL-11680,2026-04-10,Premium,199,21,Referral,,
+BL-11681,2026-04-02,Starter,29,2,Organic search,,
+BL-11682,2026-04-19,Starter,29,1,Paid ads,,
+BL-11683,2026-04-24,Starter,29,2,Organic search,,
+BL-11684,2026-04-11,Starter,29,3,Referral,2026-07-31,Missing integrations
+BL-11685,2026-04-20,Premium,199,14,Outbound sales,,
+BL-11686,2026-04-13,Starter,29,1,Referral,,
+BL-11687,2026-04-06,Premium,199,14,Organic search,,
+BL-11688,2026-04-15,Premium,199,17,Organic search,,
+BL-11689,2026-04-19,Starter,29,2,Referral,,
+BL-11690,2026-04-02,Premium,199,25,Events,,
+BL-11691,2026-04-09,Premium,199,20,Paid ads,,
+BL-11692,2026-04-16,Starter,29,2,Paid ads,2026-06-09,Missing integrations
+BL-11693,2026-04-11,Starter,29,1,Organic search,,
+BL-11694,2026-04-18,Starter,29,3,Organic search,,
+BL-11695,2026-04-30,Starter,29,1,Events,,
+BL-11696,2026-04-05,Starter,29,2,Organic search,,
+BL-11697,2026-04-09,Starter,29,2,Organic search,,
+BL-11698,2026-04-30,Starter,29,1,Referral,,
+BL-11699,2026-04-08,Starter,29,3,Events,2026-05-09,Too expensive
+BL-11700,2026-04-29,Starter,29,1,Organic search,,
+BL-11701,2026-04-07,Growth,79,7,Organic search,,
+BL-11702,2026-04-26,Starter,29,3,Organic search,,
+BL-11703,2026-04-05,Premium,199,17,Paid ads,,
+BL-11704,2026-04-22,Starter,29,3,Events,,
+BL-11705,2026-04-11,Growth,79,7,Paid ads,,
+BL-11706,2026-04-13,Starter,29,2,Organic search,,
+BL-11707,2026-04-05,Growth,79,8,Referral,,
+BL-11708,2026-04-26,Starter,29,3,Outbound sales,,
+BL-11709,2026-04-05,Premium,199,15,Paid ads,,
+BL-11710,2026-04-05,Starter,29,1,Organic search,,
+BL-11711,2026-04-23,Starter,29,3,Paid ads,,
+BL-11712,2026-04-15,Premium,199,9,Events,,
+BL-11713,2026-04-12,Premium,199,11,Paid ads,,
+BL-11714,2026-04-29,Growth,79,4,Paid ads,,
+BL-11715,2026-04-08,Starter,29,3,Organic search,,
+BL-11716,2026-04-13,Starter,29,3,Referral,,
+BL-11717,2026-04-07,Premium,199,8,Organic search,,
+BL-11718,2026-04-27,Starter,29,1,Events,,
+BL-11719,2026-04-15,Premium,199,8,Organic search,2026-06-12,Missing integrations
+BL-11720,2026-04-12,Starter,29,1,Paid ads,,
+BL-11721,2026-04-29,Growth,79,5,Paid ads,,
+BL-11722,2026-04-08,Growth,79,7,Referral,,
+BL-11723,2026-04-05,Starter,29,1,Referral,,
+BL-11724,2026-04-21,Premium,199,19,Organic search,,
+BL-11725,2026-04-30,Starter,29,2,Outbound sales,,
+BL-11726,2026-04-14,Growth,79,6,Referral,,
+BL-11727,2026-04-22,Premium,199,13,Paid ads,,
+BL-11728,2026-04-18,Growth,79,8,Paid ads,,
+BL-11729,2026-05-19,Premium,199,25,Organic search,,
+BL-11730,2026-05-06,Starter,29,1,Paid ads,,
+BL-11731,2026-05-22,Starter,29,1,Organic search,,
+BL-11732,2026-05-13,Growth,79,7,Paid ads,,
+BL-11733,2026-05-18,Growth,79,3,Organic search,,
+BL-11734,2026-05-02,Premium,199,20,Paid ads,,
+BL-11735,2026-05-16,Growth,79,6,Paid ads,,
+BL-11736,2026-05-10,Premium,199,20,Paid ads,,
+BL-11737,2026-05-10,Starter,29,3,Organic search,,
+BL-11738,2026-05-03,Starter,29,1,Organic search,,
+BL-11739,2026-05-18,Starter,29,1,Paid ads,,
+BL-11740,2026-05-19,Premium,199,11,Outbound sales,,
+BL-11741,2026-05-20,Premium,199,16,Referral,,
+BL-11742,2026-05-24,Growth,79,3,Organic search,,
+BL-11743,2026-05-06,Starter,29,3,Paid ads,2026-06-01,Missing integrations
+BL-11744,2026-05-11,Starter,29,1,Organic search,,
+BL-11745,2026-05-26,Starter,29,1,Organic search,,
+BL-11746,2026-05-12,Growth,79,5,Organic search,,
+BL-11747,2026-05-20,Growth,79,3,Paid ads,,
+BL-11748,2026-05-14,Starter,29,1,Referral,,
+BL-11749,2026-05-17,Premium,199,20,Events,,
+BL-11750,2026-05-24,Premium,199,10,Referral,,
+BL-11751,2026-05-25,Premium,199,20,Outbound sales,,
+BL-11752,2026-05-04,Growth,79,3,Outbound sales,,
+BL-11753,2026-05-08,Growth,79,5,Organic search,,
+BL-11754,2026-05-06,Premium,199,22,Referral,,
+BL-11755,2026-05-25,Growth,79,3,Paid ads,,
+BL-11756,2026-05-25,Starter,29,3,Organic search,,
+BL-11757,2026-05-17,Growth,79,4,Outbound sales,,
+BL-11758,2026-05-20,Starter,29,2,Organic search,,
+BL-11759,2026-05-19,Growth,79,9,Referral,,
+BL-11760,2026-05-16,Growth,79,5,Referral,2026-07-23,Not using it enough
+BL-11761,2026-05-12,Starter,29,3,Referral,,
+BL-11762,2026-05-19,Starter,29,1,Events,,
+BL-11763,2026-05-31,Growth,79,5,Paid ads,,
+BL-11764,2026-05-25,Starter,29,2,Paid ads,,
+BL-11765,2026-05-21,Growth,79,10,Referral,,
+BL-11766,2026-05-25,Premium,199,22,Referral,,
+BL-11767,2026-05-15,Starter,29,2,Paid ads,,
+BL-11768,2026-05-10,Growth,79,9,Events,,
+BL-11769,2026-05-10,Growth,79,4,Paid ads,,
+BL-11770,2026-05-07,Growth,79,9,Paid ads,,
+BL-11771,2026-05-19,Premium,199,25,Organic search,,
+BL-11772,2026-05-29,Growth,79,3,Events,,
+BL-11773,2026-05-05,Premium,199,22,Organic search,,
+BL-11774,2026-05-18,Premium,199,13,Organic search,,
+BL-11775,2026-05-18,Starter,29,3,Organic search,,
+BL-11776,2026-05-22,Starter,29,3,Referral,,
+BL-11777,2026-05-04,Starter,29,3,Events,,
+BL-11778,2026-05-26,Starter,29,2,Outbound sales,,
+BL-11779,2026-05-25,Growth,79,9,Paid ads,,
+BL-11780,2026-05-30,Starter,29,2,Organic search,,
+BL-11781,2026-05-18,Growth,79,7,Events,,
+BL-11782,2026-05-01,Growth,79,4,Paid ads,,
+BL-11783,2026-05-21,Premium,199,14,Organic search,,
+BL-11784,2026-05-10,Starter,29,2,Outbound sales,,
+BL-11785,2026-05-31,Growth,79,9,Paid ads,,
+BL-11786,2026-05-02,Starter,29,2,Referral,,
+BL-11787,2026-05-14,Premium,199,23,Paid ads,,
+BL-11788,2026-05-04,Starter,29,3,Events,2026-06-08,Missing integrations
+BL-11789,2026-05-15,Growth,79,3,Paid ads,,
+BL-11790,2026-05-26,Starter,29,2,Organic search,,
+BL-11791,2026-05-27,Starter,29,1,Events,,
+BL-11792,2026-05-11,Starter,29,3,Organic search,,
+BL-11793,2026-05-01,Premium,199,15,Paid ads,,
+BL-11794,2026-05-23,Premium,199,23,Organic search,,
+BL-11795,2026-05-14,Premium,199,16,Referral,,
+BL-11796,2026-05-22,Starter,29,2,Referral,,
+BL-11797,2026-05-12,Starter,29,1,Paid ads,,
+BL-11798,2026-05-12,Premium,199,10,Referral,,
+BL-11799,2026-05-12,Growth,79,7,Paid ads,,
+BL-11800,2026-05-12,Starter,29,3,Organic search,,
+BL-11801,2026-05-28,Premium,199,17,Paid ads,,
+BL-11802,2026-05-26,Starter,29,3,Referral,,
+BL-11803,2026-05-08,Growth,79,10,Organic search,,
+BL-11804,2026-05-28,Growth,79,4,Referral,,
+BL-11805,2026-05-14,Premium,199,9,Outbound sales,,
+BL-11806,2026-05-12,Premium,199,13,Paid ads,,
+BL-11807,2026-05-11,Starter,29,1,Paid ads,,
+BL-11808,2026-05-11,Premium,199,15,Organic search,,
+BL-11809,2026-05-04,Starter,29,2,Paid ads,,
+BL-11810,2026-05-24,Premium,199,23,Referral,,
+BL-11811,2026-05-03,Premium,199,17,Paid ads,,
+BL-11812,2026-05-13,Growth,79,9,Organic search,,
+BL-11813,2026-05-01,Growth,79,3,Paid ads,,
+BL-11814,2026-05-18,Growth,79,6,Paid ads,,
+BL-11815,2026-05-20,Starter,29,2,Organic search,,
+BL-11816,2026-05-24,Growth,79,7,Referral,,
+BL-11817,2026-05-12,Growth,79,10,Referral,,
+BL-11818,2026-05-21,Growth,79,8,Referral,,
+BL-11819,2026-05-06,Starter,29,1,Paid ads,2026-06-24,Too expensive
+BL-11820,2026-05-29,Growth,79,4,Paid ads,,
+BL-11821,2026-05-15,Growth,79,4,Outbound sales,,
+BL-11822,2026-05-09,Growth,79,8,Outbound sales,,
+BL-11823,2026-05-28,Starter,29,1,Referral,,
+BL-11824,2026-05-21,Starter,29,1,Paid ads,,
+BL-11825,2026-05-03,Premium,199,15,Organic search,,
+BL-11826,2026-05-11,Starter,29,3,Outbound sales,2026-06-27,Missing integrations
+BL-11827,2026-05-28,Growth,79,5,Paid ads,,
+BL-11828,2026-05-28,Starter,29,2,Organic search,,
+BL-11829,2026-05-27,Growth,79,8,Organic search,,
+BL-11830,2026-05-22,Growth,79,8,Paid ads,,
+BL-11831,2026-05-03,Growth,79,3,Paid ads,,
+BL-11832,2026-05-05,Growth,79,8,Referral,,
+BL-11833,2026-05-11,Growth,79,4,Paid ads,,
+BL-11834,2026-05-15,Starter,29,1,Organic search,,
+BL-11835,2026-05-07,Growth,79,9,Paid ads,,
+BL-11836,2026-05-24,Starter,29,3,Referral,,
+BL-11837,2026-05-01,Growth,79,8,Organic search,,
+BL-11838,2026-05-12,Premium,199,17,Referral,,
+BL-11839,2026-05-08,Premium,199,23,Events,,
+BL-11840,2026-05-08,Starter,29,2,Referral,,
+BL-11841,2026-05-16,Premium,199,23,Outbound sales,,
+BL-11842,2026-05-21,Growth,79,9,Outbound sales,,
+BL-11843,2026-05-26,Starter,29,2,Organic search,,
+BL-11844,2026-05-20,Starter,29,3,Events,,
+BL-11845,2026-05-27,Starter,29,3,Paid ads,,
+BL-11846,2026-05-02,Premium,199,14,Outbound sales,,
+BL-11847,2026-05-05,Premium,199,23,Organic search,,
+BL-11848,2026-05-21,Growth,79,7,Organic search,,
+BL-11849,2026-05-26,Growth,79,6,Paid ads,,
+BL-11850,2026-05-09,Starter,29,3,Referral,,
+BL-11851,2026-05-01,Growth,79,5,Paid ads,,
+BL-11852,2026-05-25,Premium,199,16,Paid ads,,
+BL-11853,2026-05-27,Premium,199,18,Organic search,,
+BL-11854,2026-05-29,Growth,79,6,Referral,,
+BL-11855,2026-05-26,Premium,199,11,Outbound sales,,
+BL-11856,2026-05-02,Growth,79,6,Paid ads,,
+BL-11857,2026-05-16,Growth,79,6,Organic search,,
+BL-11858,2026-05-08,Premium,199,14,Organic search,,
+BL-11859,2026-05-23,Premium,199,8,Organic search,,
+BL-11860,2026-05-27,Premium,199,21,Organic search,,
+BL-11861,2026-05-06,Starter,29,1,Organic search,,
+BL-11862,2026-05-03,Premium,199,9,Organic search,,
+BL-11863,2026-05-03,Starter,29,1,Paid ads,2026-06-23,Missing integrations
+BL-11864,2026-05-04,Growth,79,6,Paid ads,,
+BL-11865,2026-05-02,Premium,199,23,Paid ads,,
+BL-11866,2026-05-09,Premium,199,25,Organic search,,
+BL-11867,2026-05-13,Growth,79,7,Organic search,,
+BL-11868,2026-05-16,Starter,29,2,Organic search,,
+BL-11869,2026-05-14,Growth,79,4,Organic search,,
+BL-11870,2026-05-14,Starter,29,1,Referral,,
+BL-11871,2026-05-23,Starter,29,3,Referral,,
+BL-11872,2026-05-25,Starter,29,1,Paid ads,,
+BL-11873,2026-05-14,Starter,29,3,Referral,2026-07-15,Missing integrations
+BL-11874,2026-05-16,Starter,29,1,Organic search,,
+BL-11875,2026-05-07,Starter,29,3,Paid ads,,
+BL-11876,2026-05-03,Growth,79,4,Organic search,,
+BL-11877,2026-05-03,Growth,79,9,Referral,,
+BL-11878,2026-05-30,Premium,199,16,Referral,,
+BL-11879,2026-05-26,Starter,29,1,Organic search,2026-07-09,Missing integrations
+BL-11880,2026-05-05,Starter,29,1,Outbound sales,,
+BL-11881,2026-05-05,Premium,199,10,Organic search,,
+BL-11882,2026-05-25,Starter,29,1,Paid ads,,
+BL-11883,2026-05-10,Growth,79,10,Paid ads,,
+BL-11884,2026-05-06,Growth,79,9,Organic search,,
+BL-11885,2026-05-03,Premium,199,22,Referral,,
+BL-11886,2026-05-09,Premium,199,19,Paid ads,,
+BL-11887,2026-05-04,Starter,29,1,Organic search,,
+BL-11888,2026-05-03,Growth,79,5,Outbound sales,,
+BL-11889,2026-05-20,Growth,79,9,Organic search,,
+BL-11890,2026-05-14,Premium,199,12,Paid ads,,
+BL-11891,2026-05-10,Starter,29,2,Paid ads,,
+BL-11892,2026-05-03,Premium,199,11,Paid ads,,
+BL-11893,2026-05-10,Growth,79,3,Organic search,,
+BL-11894,2026-05-29,Growth,79,6,Events,,
+BL-11895,2026-05-08,Premium,199,16,Paid ads,,
+BL-11896,2026-05-06,Premium,199,11,Organic search,,
+BL-11897,2026-05-23,Starter,29,1,Organic search,,
+BL-11898,2026-05-24,Growth,79,5,Paid ads,,
+BL-11899,2026-05-01,Premium,199,9,Paid ads,2026-06-18,Too expensive
+BL-11900,2026-05-23,Starter,29,2,Organic search,,
+BL-11901,2026-05-25,Starter,29,3,Paid ads,,
+BL-11902,2026-05-31,Growth,79,4,Organic search,,
+BL-11903,2026-05-16,Premium,199,14,Organic search,,
+BL-11904,2026-05-24,Growth,79,10,Paid ads,,
+BL-11905,2026-05-10,Growth,79,4,Paid ads,,
+BL-11906,2026-05-08,Growth,79,3,Organic search,,
+BL-11907,2026-05-22,Premium,199,15,Paid ads,,
+BL-11908,2026-05-03,Premium,199,11,Outbound sales,,
+BL-11909,2026-05-23,Growth,79,7,Paid ads,,
+BL-11910,2026-05-01,Premium,199,14,Organic search,,
+BL-11911,2026-05-25,Starter,29,1,Organic search,,
+BL-11912,2026-05-20,Starter,29,2,Paid ads,,
+BL-11913,2026-05-23,Starter,29,1,Referral,,
+BL-11914,2026-05-05,Growth,79,4,Organic search,,
+BL-11915,2026-05-30,Starter,29,2,Referral,,
+BL-11916,2026-05-17,Starter,29,1,Paid ads,,
+BL-11917,2026-05-12,Growth,79,6,Paid ads,,
+BL-11918,2026-05-01,Starter,29,2,Referral,,
+BL-11919,2026-05-23,Growth,79,8,Organic search,,
+BL-11920,2026-05-21,Starter,29,2,Organic search,2026-07-22,Not using it enough
+BL-11921,2026-05-02,Starter,29,2,Events,,
+BL-11922,2026-05-05,Starter,29,3,Organic search,,
+BL-11923,2026-05-30,Starter,29,1,Events,,
+BL-11924,2026-05-03,Premium,199,19,Paid ads,,
+BL-11925,2026-05-01,Premium,199,23,Paid ads,,
+BL-11926,2026-05-24,Premium,199,16,Paid ads,,
+BL-11927,2026-06-15,Growth,79,9,Events,,
+BL-11928,2026-06-01,Starter,29,1,Events,,
+BL-11929,2026-06-24,Starter,29,3,Referral,,
+BL-11930,2026-06-09,Starter,29,1,Events,,
+BL-11931,2026-06-18,Starter,29,1,Outbound sales,,
+BL-11932,2026-06-27,Starter,29,2,Paid ads,,
+BL-11933,2026-06-13,Growth,79,9,Organic search,,
+BL-11934,2026-06-13,Starter,29,1,Paid ads,,
+BL-11935,2026-06-29,Starter,29,2,Outbound sales,,
+BL-11936,2026-06-28,Growth,79,7,Paid ads,,
+BL-11937,2026-06-06,Growth,79,3,Organic search,,
+BL-11938,2026-06-04,Starter,29,3,Outbound sales,,
+BL-11939,2026-06-05,Premium,199,15,Outbound sales,,
+BL-11940,2026-06-24,Starter,29,2,Organic search,,
+BL-11941,2026-06-05,Growth,79,4,Outbound sales,,
+BL-11942,2026-06-25,Premium,199,19,Paid ads,,
+BL-11943,2026-06-13,Growth,79,7,Organic search,,
+BL-11944,2026-06-22,Starter,29,3,Organic search,,
+BL-11945,2026-06-05,Growth,79,10,Organic search,,
+BL-11946,2026-06-11,Starter,29,3,Referral,,
+BL-11947,2026-06-06,Premium,199,10,Paid ads,,
+BL-11948,2026-06-13,Premium,199,20,Paid ads,,
+BL-11949,2026-06-04,Starter,29,1,Organic search,,
+BL-11950,2026-06-22,Premium,199,16,Referral,,
+BL-11951,2026-06-23,Starter,29,2,Organic search,,
+BL-11952,2026-06-27,Premium,199,15,Referral,,
+BL-11953,2026-06-13,Growth,79,3,Events,,
+BL-11954,2026-06-04,Starter,29,3,Paid ads,,
+BL-11955,2026-06-02,Growth,79,4,Outbound sales,,
+BL-11956,2026-06-30,Premium,199,23,Organic search,,
+BL-11957,2026-06-04,Growth,79,10,Referral,,
+BL-11958,2026-06-29,Starter,29,3,Paid ads,,
+BL-11959,2026-06-12,Starter,29,3,Outbound sales,,
+BL-11960,2026-06-09,Premium,199,11,Paid ads,,
+BL-11961,2026-06-17,Premium,199,18,Referral,,
+BL-11962,2026-06-15,Growth,79,8,Organic search,,
+BL-11963,2026-06-30,Growth,79,5,Organic search,,
+BL-11964,2026-06-01,Premium,199,23,Paid ads,,
+BL-11965,2026-06-15,Growth,79,4,Paid ads,,
+BL-11966,2026-06-04,Starter,29,3,Paid ads,,
+BL-11967,2026-06-20,Starter,29,3,Organic search,,
+BL-11968,2026-06-18,Growth,79,6,Paid ads,,
+BL-11969,2026-06-18,Starter,29,1,Events,,
+BL-11970,2026-06-18,Starter,29,2,Paid ads,,
+BL-11971,2026-06-06,Premium,199,16,Organic search,,
+BL-11972,2026-06-29,Growth,79,9,Organic search,,
+BL-11973,2026-06-02,Premium,199,20,Referral,,
+BL-11974,2026-06-09,Growth,79,9,Events,,
+BL-11975,2026-06-20,Growth,79,4,Organic search,,
+BL-11976,2026-06-24,Premium,199,12,Referral,,
+BL-11977,2026-06-10,Starter,29,1,Referral,,
+BL-11978,2026-06-27,Starter,29,3,Organic search,,
+BL-11979,2026-06-07,Growth,79,4,Organic search,,
+BL-11980,2026-06-28,Growth,79,7,Organic search,,
+BL-11981,2026-06-24,Starter,29,2,Outbound sales,,
+BL-11982,2026-06-08,Premium,199,9,Referral,,
+BL-11983,2026-06-12,Starter,29,3,Referral,,
+BL-11984,2026-06-08,Starter,29,1,Paid ads,,
+BL-11985,2026-06-18,Premium,199,10,Organic search,,
+BL-11986,2026-06-09,Premium,199,23,Events,,
+BL-11987,2026-06-26,Starter,29,3,Paid ads,,
+BL-11988,2026-06-18,Starter,29,2,Referral,,
+BL-11989,2026-06-25,Premium,199,10,Organic search,,
+BL-11990,2026-06-08,Starter,29,3,Organic search,,
+BL-11991,2026-06-09,Growth,79,5,Referral,,
+BL-11992,2026-06-20,Starter,29,2,Paid ads,,
+BL-11993,2026-06-10,Starter,29,2,Organic search,,
+BL-11994,2026-06-25,Starter,29,2,Organic search,,
+BL-11995,2026-06-15,Starter,29,1,Organic search,,
+BL-11996,2026-06-09,Starter,29,3,Referral,,
+BL-11997,2026-06-24,Growth,79,3,Referral,,
+BL-11998,2026-06-01,Starter,29,1,Organic search,,
+BL-11999,2026-06-28,Starter,29,2,Referral,,
+BL-12000,2026-06-06,Starter,29,2,Organic search,,
+BL-12001,2026-06-05,Growth,79,10,Referral,,
+BL-12002,2026-06-14,Starter,29,2,Organic search,,
+BL-12003,2026-06-03,Growth,79,6,Organic search,,
+BL-12004,2026-06-16,Growth,79,9,Outbound sales,,
+BL-12005,2026-06-14,Starter,29,3,Events,,
+BL-12006,2026-06-23,Starter,29,1,Events,,
+BL-12007,2026-06-19,Premium,199,15,Outbound sales,,
+BL-12008,2026-06-09,Growth,79,3,Paid ads,,
+BL-12009,2026-06-07,Growth,79,9,Organic search,,
+BL-12010,2026-06-14,Starter,29,2,Events,,
+BL-12011,2026-06-14,Growth,79,10,Paid ads,,
+BL-12012,2026-06-23,Growth,79,8,Referral,,
+BL-12013,2026-06-28,Premium,199,8,Paid ads,,
+BL-12014,2026-06-16,Starter,29,1,Events,,
+BL-12015,2026-06-06,Starter,29,1,Paid ads,,
+BL-12016,2026-06-04,Growth,79,4,Referral,,
+BL-12017,2026-06-20,Growth,79,4,Referral,,
+BL-12018,2026-06-06,Starter,29,3,Paid ads,,
+BL-12019,2026-06-13,Starter,29,3,Events,,
+BL-12020,2026-06-01,Premium,199,14,Outbound sales,,
+BL-12021,2026-06-24,Starter,29,2,Events,,
+BL-12022,2026-06-29,Growth,79,7,Organic search,,
+BL-12023,2026-06-14,Growth,79,3,Organic search,,
+BL-12024,2026-06-30,Premium,199,14,Paid ads,,
+BL-12025,2026-06-25,Premium,199,9,Referral,,
+BL-12026,2026-06-07,Premium,199,14,Organic search,,
+BL-12027,2026-06-13,Starter,29,3,Outbound sales,,
+BL-12028,2026-06-09,Premium,199,22,Organic search,,
+BL-12029,2026-06-19,Growth,79,3,Paid ads,,
+BL-12030,2026-06-29,Starter,29,2,Organic search,,
+BL-12031,2026-06-23,Premium,199,15,Referral,,
+BL-12032,2026-06-25,Growth,79,10,Organic search,,
+BL-12033,2026-06-27,Starter,29,2,Paid ads,,
+BL-12034,2026-06-27,Starter,29,2,Paid ads,2026-07-27,Missing integrations
+BL-12035,2026-06-11,Starter,29,1,Referral,,
+BL-12036,2026-06-07,Growth,79,10,Referral,,
+BL-12037,2026-06-24,Growth,79,3,Organic search,,
+BL-12038,2026-06-24,Starter,29,2,Organic search,,
+BL-12039,2026-06-02,Premium,199,25,Organic search,2026-07-23,Not using it enough
+BL-12040,2026-06-06,Growth,79,3,Events,,
+BL-12041,2026-06-10,Premium,199,15,Paid ads,,
+BL-12042,2026-06-19,Growth,79,6,Outbound sales,,
+BL-12043,2026-06-06,Premium,199,8,Organic search,,
+BL-12044,2026-06-12,Starter,29,3,Organic search,,
+BL-12045,2026-06-29,Premium,199,15,Organic search,,
+BL-12046,2026-06-02,Growth,79,6,Paid ads,,
+BL-12047,2026-06-10,Premium,199,14,Events,,
+BL-12048,2026-06-10,Starter,29,1,Events,,
+BL-12049,2026-06-18,Starter,29,1,Organic search,,
+BL-12050,2026-06-04,Growth,79,5,Paid ads,,
+BL-12051,2026-06-29,Growth,79,3,Organic search,,
+BL-12052,2026-06-28,Growth,79,5,Referral,,
+BL-12053,2026-06-07,Starter,29,1,Referral,,
+BL-12054,2026-06-30,Starter,29,1,Organic search,,
+BL-12055,2026-06-19,Premium,199,14,Paid ads,,
+BL-12056,2026-06-05,Premium,199,13,Organic search,,
+BL-12057,2026-06-08,Starter,29,3,Referral,,
+BL-12058,2026-06-11,Premium,199,12,Organic search,,
+BL-12059,2026-06-04,Premium,199,12,Organic search,,
+BL-12060,2026-06-25,Starter,29,1,Referral,2026-07-19,Too expensive
+BL-12061,2026-06-29,Growth,79,7,Events,,
+BL-12062,2026-06-04,Starter,29,1,Organic search,,
+BL-12063,2026-06-04,Starter,29,2,Organic search,,
+BL-12064,2026-06-10,Starter,29,1,Paid ads,,
+BL-12065,2026-06-05,Premium,199,16,Referral,,
+BL-12066,2026-06-28,Starter,29,1,Paid ads,,
+BL-12067,2026-06-09,Growth,79,8,Paid ads,,
+BL-12068,2026-06-30,Starter,29,1,Organic search,,
+BL-12069,2026-06-21,Growth,79,9,Referral,,
+BL-12070,2026-06-06,Starter,29,3,Organic search,,
+BL-12071,2026-06-20,Starter,29,1,Referral,,
+BL-12072,2026-06-14,Growth,79,7,Organic search,,
+BL-12073,2026-06-12,Growth,79,6,Paid ads,,
+BL-12074,2026-06-14,Premium,199,23,Referral,,
+BL-12075,2026-06-13,Starter,29,2,Paid ads,,
+BL-12076,2026-06-07,Starter,29,3,Referral,,
+BL-12077,2026-06-06,Starter,29,3,Paid ads,,
+BL-12078,2026-06-18,Starter,29,1,Paid ads,,
+BL-12079,2026-06-25,Premium,199,17,Referral,,
+BL-12080,2026-06-29,Starter,29,1,Paid ads,,
+BL-12081,2026-06-08,Premium,199,16,Paid ads,,
+BL-12082,2026-06-01,Starter,29,3,Organic search,,
+BL-12083,2026-06-02,Starter,29,1,Paid ads,,
+BL-12084,2026-06-19,Starter,29,2,Events,,
+BL-12085,2026-06-02,Growth,79,3,Organic search,,
+BL-12086,2026-06-19,Starter,29,1,Paid ads,,
+BL-12087,2026-06-06,Growth,79,7,Organic search,,
+BL-12088,2026-06-28,Premium,199,8,Organic search,,
+BL-12089,2026-06-15,Starter,29,2,Paid ads,,
+BL-12090,2026-06-22,Starter,29,3,Organic search,,
+BL-12091,2026-06-05,Growth,79,9,Referral,,
+BL-12092,2026-06-01,Growth,79,8,Referral,,
+BL-12093,2026-06-27,Starter,29,2,Organic search,,
+BL-12094,2026-06-28,Growth,79,6,Organic search,,
+BL-12095,2026-06-09,Growth,79,7,Paid ads,,
+BL-12096,2026-06-23,Starter,29,1,Outbound sales,,
+BL-12097,2026-06-24,Premium,199,14,Organic search,,
+BL-12098,2026-06-12,Growth,79,10,Referral,,
+BL-12099,2026-06-23,Growth,79,6,Referral,,
+BL-12100,2026-06-27,Starter,29,2,Outbound sales,,
+BL-12101,2026-06-04,Growth,79,10,Events,2026-07-03,Not using it enough
+BL-12102,2026-06-07,Growth,79,5,Paid ads,,
+BL-12103,2026-06-08,Premium,199,22,Organic search,,
+BL-12104,2026-06-08,Starter,29,2,Referral,,
+BL-12105,2026-06-13,Growth,79,7,Paid ads,,
+BL-12106,2026-06-10,Starter,29,3,Referral,,
+BL-12107,2026-06-18,Premium,199,9,Organic search,,
+BL-12108,2026-06-23,Starter,29,2,Referral,,
+BL-12109,2026-06-11,Starter,29,3,Paid ads,,
+BL-12110,2026-06-13,Premium,199,16,Organic search,,
+BL-12111,2026-06-02,Growth,79,6,Events,,
+BL-12112,2026-06-16,Growth,79,9,Organic search,,
+BL-12113,2026-06-17,Growth,79,7,Outbound sales,,
+BL-12114,2026-06-18,Starter,29,2,Referral,,
+BL-12115,2026-06-29,Starter,29,2,Referral,,
+BL-12116,2026-07-18,Starter,29,1,Organic search,,
+BL-12117,2026-07-17,Starter,29,2,Paid ads,,
+BL-12118,2026-07-31,Growth,79,3,Paid ads,,
+BL-12119,2026-07-19,Growth,79,4,Paid ads,,
+BL-12120,2026-07-27,Starter,29,3,Referral,,
+BL-12121,2026-07-14,Starter,29,2,Organic search,,
+BL-12122,2026-07-08,Premium,199,22,Organic search,,
+BL-12123,2026-07-07,Starter,29,1,Paid ads,,
+BL-12124,2026-07-01,Growth,79,9,Paid ads,,
+BL-12125,2026-07-18,Growth,79,5,Outbound sales,,
+BL-12126,2026-07-28,Starter,29,2,Referral,,
+BL-12127,2026-07-20,Growth,79,3,Paid ads,,
+BL-12128,2026-07-14,Growth,79,8,Paid ads,,
+BL-12129,2026-07-26,Growth,79,3,Paid ads,,
+BL-12130,2026-07-07,Growth,79,7,Paid ads,,
+BL-12131,2026-07-20,Starter,29,3,Paid ads,,
+BL-12132,2026-07-28,Premium,199,18,Organic search,,
+BL-12133,2026-07-28,Growth,79,7,Events,,
+BL-12134,2026-07-15,Starter,29,1,Organic search,,
+BL-12135,2026-07-23,Premium,199,10,Referral,,
+BL-12136,2026-07-01,Starter,29,2,Paid ads,,
+BL-12137,2026-07-03,Starter,29,2,Organic search,,
+BL-12138,2026-07-29,Growth,79,3,Outbound sales,,
+BL-12139,2026-07-06,Premium,199,24,Paid ads,,
+BL-12140,2026-07-27,Starter,29,3,Outbound sales,,
+BL-12141,2026-07-14,Growth,79,8,Paid ads,,
+BL-12142,2026-07-08,Growth,79,10,Paid ads,,
+BL-12143,2026-07-18,Growth,79,9,Outbound sales,,
+BL-12144,2026-07-13,Starter,29,3,Organic search,,
+BL-12145,2026-07-19,Starter,29,3,Paid ads,,
+BL-12146,2026-07-03,Growth,79,6,Outbound sales,,
+BL-12147,2026-07-20,Starter,29,3,Outbound sales,,
+BL-12148,2026-07-15,Growth,79,3,Outbound sales,,
+BL-12149,2026-07-11,Growth,79,10,Organic search,,
+BL-12150,2026-07-17,Starter,29,1,Outbound sales,,
+BL-12151,2026-07-17,Starter,29,3,Paid ads,,
+BL-12152,2026-07-02,Growth,79,5,Organic search,,
+BL-12153,2026-07-03,Growth,79,10,Events,,
+BL-12154,2026-07-28,Starter,29,1,Referral,,
+BL-12155,2026-07-22,Starter,29,1,Paid ads,,
+BL-12156,2026-07-19,Starter,29,1,Paid ads,,
+BL-12157,2026-07-25,Growth,79,5,Organic search,,
+BL-12158,2026-07-01,Growth,79,6,Organic search,,
+BL-12159,2026-07-02,Growth,79,5,Organic search,,
+BL-12160,2026-07-02,Starter,29,1,Referral,,
+BL-12161,2026-07-21,Growth,79,4,Organic search,,
+BL-12162,2026-07-20,Starter,29,2,Paid ads,,
+BL-12163,2026-07-27,Growth,79,7,Paid ads,,
+BL-12164,2026-07-22,Starter,29,1,Outbound sales,,
+BL-12165,2026-07-31,Growth,79,8,Paid ads,,
+BL-12166,2026-07-21,Starter,29,2,Paid ads,,
+BL-12167,2026-07-30,Starter,29,3,Organic search,,
+BL-12168,2026-07-13,Growth,79,4,Events,,
+BL-12169,2026-07-01,Growth,79,3,Referral,,
+BL-12170,2026-07-04,Premium,199,22,Organic search,,
+BL-12171,2026-07-30,Growth,79,9,Organic search,,
+BL-12172,2026-07-09,Premium,199,14,Organic search,,
+BL-12173,2026-07-06,Growth,79,7,Paid ads,,
+BL-12174,2026-07-16,Growth,79,3,Events,,
+BL-12175,2026-07-26,Starter,29,3,Paid ads,,
+BL-12176,2026-07-29,Starter,29,2,Organic search,,
+BL-12177,2026-07-31,Growth,79,5,Paid ads,,
+BL-12178,2026-07-06,Growth,79,7,Organic search,,
+BL-12179,2026-07-23,Starter,29,1,Events,,
+BL-12180,2026-07-01,Starter,29,1,Paid ads,,
+BL-12181,2026-07-05,Starter,29,3,Referral,,
+BL-12182,2026-07-25,Starter,29,2,Organic search,,
+BL-12183,2026-07-27,Growth,79,10,Paid ads,,
+BL-12184,2026-07-01,Growth,79,6,Organic search,,
+BL-12185,2026-07-29,Premium,199,24,Organic search,,
+BL-12186,2026-07-19,Starter,29,2,Events,,
+BL-12187,2026-07-31,Starter,29,3,Referral,,
+BL-12188,2026-07-05,Starter,29,1,Organic search,,
+BL-12189,2026-07-20,Starter,29,3,Events,,
+BL-12190,2026-07-05,Starter,29,2,Paid ads,,
+BL-12191,2026-07-30,Growth,79,5,Referral,,
+BL-12192,2026-07-20,Starter,29,3,Organic search,,
+BL-12193,2026-07-20,Starter,29,1,Referral,,
+BL-12194,2026-07-19,Premium,199,21,Outbound sales,,
+BL-12195,2026-07-19,Premium,199,12,Referral,,
+BL-12196,2026-07-24,Growth,79,6,Paid ads,,
+BL-12197,2026-07-28,Growth,79,9,Paid ads,,
+BL-12198,2026-07-20,Growth,79,5,Referral,,
+BL-12199,2026-07-04,Growth,79,6,Organic search,,
+BL-12200,2026-07-28,Starter,29,2,Paid ads,,
+BL-12201,2026-07-07,Premium,199,24,Organic search,,
+BL-12202,2026-07-05,Premium,199,12,Paid ads,,
+BL-12203,2026-07-10,Starter,29,2,Events,,
+BL-12204,2026-07-30,Premium,199,20,Paid ads,,
+BL-12205,2026-07-03,Growth,79,7,Paid ads,,
+BL-12206,2026-07-28,Growth,79,7,Events,,
+BL-12207,2026-07-04,Growth,79,3,Organic search,,
+BL-12208,2026-07-05,Premium,199,25,Referral,,
+BL-12209,2026-07-14,Starter,29,3,Paid ads,,
+BL-12210,2026-07-24,Growth,79,5,Organic search,,
+BL-12211,2026-07-23,Starter,29,3,Paid ads,,
+BL-12212,2026-07-27,Growth,79,6,Organic search,,
+BL-12213,2026-07-14,Premium,199,11,Outbound sales,,
+BL-12214,2026-07-13,Starter,29,1,Outbound sales,,
+BL-12215,2026-07-25,Growth,79,3,Outbound sales,,
+BL-12216,2026-07-05,Premium,199,8,Referral,,
+BL-12217,2026-07-30,Growth,79,3,Organic search,,
+BL-12218,2026-07-17,Starter,29,2,Organic search,,
+BL-12219,2026-07-25,Premium,199,17,Organic search,,
+BL-12220,2026-07-31,Starter,29,2,Organic search,,
+BL-12221,2026-07-08,Starter,29,1,Organic search,,
+BL-12222,2026-07-28,Growth,79,9,Paid ads,,
+BL-12223,2026-07-07,Starter,29,3,Referral,,
+BL-12224,2026-07-02,Growth,79,6,Outbound sales,,
+BL-12225,2026-07-06,Growth,79,3,Paid ads,,
+BL-12226,2026-07-27,Starter,29,3,Paid ads,,
+BL-12227,2026-07-16,Starter,29,1,Organic search,,
+BL-12228,2026-07-06,Starter,29,2,Organic search,,
+BL-12229,2026-07-10,Starter,29,3,Events,,
+BL-12230,2026-07-01,Growth,79,10,Referral,,
+BL-12231,2026-07-25,Growth,79,6,Events,,
+BL-12232,2026-07-01,Starter,29,3,Outbound sales,,
+BL-12233,2026-07-25,Starter,29,3,Organic search,,
+BL-12234,2026-07-30,Growth,79,8,Organic search,,
+BL-12235,2026-07-06,Growth,79,8,Outbound sales,,
+BL-12236,2026-07-09,Starter,29,1,Organic search,,
+BL-12237,2026-07-17,Starter,29,1,Paid ads,,
+BL-12238,2026-07-24,Growth,79,4,Organic search,,
+BL-12239,2026-07-23,Premium,199,20,Organic search,,
+BL-12240,2026-07-30,Starter,29,2,Paid ads,,
+BL-12241,2026-07-19,Starter,29,1,Organic search,,
+BL-12242,2026-07-11,Premium,199,17,Paid ads,,
+BL-12243,2026-07-25,Starter,29,1,Organic search,,
+BL-12244,2026-07-06,Growth,79,4,Paid ads,,
+BL-12245,2026-07-13,Starter,29,2,Organic search,,
+BL-12246,2026-07-02,Growth,79,6,Paid ads,,
+BL-12247,2026-07-13,Premium,199,16,Paid ads,,
+BL-12248,2026-07-15,Growth,79,3,Organic search,,
+BL-12249,2026-07-11,Starter,29,1,Paid ads,,
+BL-12250,2026-07-23,Starter,29,3,Paid ads,,
+BL-12251,2026-07-24,Starter,29,2,Organic search,,
+BL-12252,2026-07-15,Starter,29,2,Organic search,,
+BL-12253,2026-07-29,Starter,29,1,Outbound sales,,
+BL-12254,2026-07-17,Premium,199,25,Referral,,
+BL-12255,2026-07-02,Premium,199,11,Paid ads,,
+BL-12256,2026-07-24,Growth,79,7,Paid ads,,
+BL-12257,2026-07-28,Starter,29,1,Organic search,,
+BL-12258,2026-07-18,Starter,29,2,Organic search,,
+BL-12259,2026-07-26,Growth,79,9,Referral,,
+BL-12260,2026-07-21,Growth,79,9,Organic search,,
+BL-12261,2026-07-22,Premium,199,13,Paid ads,,
+BL-12262,2026-07-16,Starter,29,3,Paid ads,,
+BL-12263,2026-07-16,Starter,29,3,Organic search,,
+BL-12264,2026-07-22,Growth,79,5,Events,,
+BL-12265,2026-07-25,Premium,199,10,Organic search,,
+BL-12266,2026-07-19,Growth,79,8,Events,,
+BL-12267,2026-07-26,Growth,79,10,Referral,,
+BL-12268,2026-07-14,Premium,199,13,Organic search,,
+BL-12269,2026-07-30,Growth,79,3,Paid ads,,
+BL-12270,2026-07-13,Premium,199,10,Organic search,,
+BL-12271,2026-07-16,Starter,29,3,Organic search,,
+BL-12272,2026-07-17,Starter,29,2,Outbound sales,,
+BL-12273,2026-07-08,Premium,199,9,Organic search,,
+BL-12274,2026-07-12,Starter,29,1,Events,,
+BL-12275,2026-07-21,Growth,79,9,Paid ads,,
+BL-12276,2026-07-04,Starter,29,1,Paid ads,,
+BL-12277,2026-07-06,Growth,79,3,Paid ads,,
+BL-12278,2026-07-12,Starter,29,1,Organic search,,
+BL-12279,2026-07-15,Growth,79,8,Paid ads,,
+BL-12280,2026-07-28,Growth,79,4,Referral,,
+BL-12281,2026-07-02,Premium,199,9,Outbound sales,,
+BL-12282,2026-07-28,Growth,79,10,Organic search,,
+BL-12283,2026-07-10,Premium,199,18,Referral,,
+BL-12284,2026-07-31,Starter,29,1,Paid ads,,
+BL-12285,2026-07-10,Premium,199,18,Organic search,,
+BL-12286,2026-07-21,Starter,29,3,Paid ads,,
+BL-12287,2026-07-21,Growth,79,8,Referral,,
+BL-12288,2026-07-10,Starter,29,2,Events,,
+BL-12289,2026-07-20,Starter,29,3,Events,,
+BL-12290,2026-07-02,Starter,29,2,Paid ads,,
+BL-12291,2026-07-26,Starter,29,2,Organic search,,
+BL-12292,2026-07-18,Starter,29,2,Organic search,,
+BL-12293,2026-07-21,Starter,29,1,Referral,,
+BL-12294,2026-07-05,Premium,199,14,Referral,,
+BL-12295,2026-07-12,Premium,199,8,Referral,,
+BL-12296,2026-07-03,Premium,199,22,Paid ads,,
+BL-12297,2026-07-14,Growth,79,10,Outbound sales,,
+BL-12298,2026-07-17,Starter,29,2,Organic search,,
+BL-12299,2026-07-10,Starter,29,1,Organic search,,
+BL-12300,2026-07-19,Growth,79,7,Referral,,
+BL-12301,2026-07-24,Starter,29,2,Organic search,,
+BL-12302,2026-07-31,Growth,79,10,Referral,,
+BL-12303,2026-07-19,Starter,29,3,Referral,,
+BL-12304,2026-07-19,Growth,79,9,Paid ads,,
+BL-12305,2026-07-23,Growth,79,9,Referral,,
+BL-12306,2026-07-04,Starter,29,3,Referral,,
+BL-12307,2026-07-16,Premium,199,16,Paid ads,,
+BL-12308,2026-07-31,Growth,79,3,Referral,,
+BL-12309,2026-07-08,Growth,79,10,Paid ads,,
+BL-12310,2026-07-09,Premium,199,15,Organic search,,
+BL-12311,2026-07-06,Premium,199,13,Organic search,,
+BL-12312,2026-07-07,Starter,29,1,Referral,,
+BL-12313,2026-07-23,Starter,29,2,Paid ads,,
+BL-12314,2026-07-28,Growth,79,9,Organic search,,
+BL-12315,2026-07-30,Starter,29,1,Events,,
+BL-12316,2026-07-30,Growth,79,10,Events,,
+BL-12317,2026-07-09,Premium,199,13,Paid ads,,
+BL-12318,2026-07-23,Premium,199,13,Paid ads,,
+BL-12319,2026-07-05,Growth,79,3,Referral,,
+BL-12320,2026-07-04,Growth,79,7,Organic search,,
+BL-12321,2026-07-07,Starter,29,1,Referral,,
+BL-12322,2026-07-05,Starter,29,1,Organic search,,
+BL-12323,2026-07-19,Growth,79,5,Organic search,,
+BL-12324,2026-07-11,Starter,29,2,Paid ads,,
+BL-12325,2026-07-11,Starter,29,1,Organic search,,
+BL-12326,2026-07-11,Starter,29,2,Outbound sales,,
+BL-12327,2026-07-18,Growth,79,6,Organic search,,
+BL-12328,2026-07-26,Starter,29,2,Events,,
+BL-12329,2026-07-25,Starter,29,2,Organic search,,

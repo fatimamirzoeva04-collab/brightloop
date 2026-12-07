@@ -1,0 +1,77 @@
+/* tokens.css: Fotima Mirzoeva design system, from DESIGN.md (NYUc folder).
+   Part 1 is the system as written (light, security paper).
+   Part 2 is the dark "wall" variant for screens: near-black ground, paper as ink, NYU violet as the one accent. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo-latin-var.woff2") format("woff2");
+  font-weight: 400 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Martian Mono";
+  src: url("fonts/martian-mono-latin-var.woff2") format("woff2");
+  font-weight: 400 600;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Part 1: colors (DESIGN.md) ---- */
+  --paper: #e7ece2;
+  --paper-2: #dfe6d9;
+  --paper-3: #d3dccd;
+  --ink: #17181a;
+  --ink-2: #3a423c;
+  --muted: #535d55;
+  --rule: #aebbaa;
+  --guilloche: #8fa696;
+  --stamp-red: #a3231b;
+  --stamp-blue: #1f3f7a;
+  --stamp-green: #23463a;
+  --nyu-violet: #57068c;
+  --violet-ink: #3f0466;
+  --white: #ffffff;
+
+  /* ---- Part 1: type ---- */
+  --font-sans: "Archivo", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, monospace;
+  --wdth-display: 125%;
+  --wdth-headline: 112%;
+  --wdth-body: 100%;
+  --wdth-lede: 95%;
+  --wdth-label: 75%;
+  --wdth-place: 62%;
+  --tracking-label: 0.08em;
+  --tracking-mono: 0.05em;
+
+  /* ---- Part 1: spacing & shape ---- */
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 18px;
+  --space-lg: 28px;
+  --space-xl: 32px;
+  --space-section: 96px;
+  --gutter: 32px;
+  --gutter-mobile: 16px;
+  --radius: 0px;
+
+  /* ---- Part 2: dark wall variant ---- */
+  --wall-bg: #0b0c0b;          /* near-black ground, a breath of the sage */
+  --wall-2: #141715;           /* next tone: highlight bleed, lit rows */
+  --wall-3: #1c201d;           /* deepest panel tone */
+  --wall-ink: #e7ece2;         /* paper becomes the ink */
+  --wall-ink-2: #bcc6b9;       /* second ink */
+  --wall-muted: #8a968c;       /* labels, captions */
+  --wall-rule: #2c332e;        /* hairlines */
+  --wall-grid: #1f2420;        /* chart gridlines, one step off the ground */
+  --wall-accent: #57068c;      /* NYU violet: fills behind white text */
+  --wall-accent-ink: #3f0466;
+  --wall-accent-mark: #a87dd8; /* NYU violet lifted for lines, bars and dots on near-black (validated: OKLCH L inside 0.48–0.67, >=3:1 on wall-bg and wall-2) */
+  --wall-neutral-mark: #66706a;/* the comparison series: grey on purpose, so the violet one leads (>=3:1 on wall-bg and wall-2) */
+  --wall-up: #7cc49b;          /* status: good (always with a sign or word) */
+  --wall-down: #ec8174;        /* status: bad (always with a sign or word) */
+}
